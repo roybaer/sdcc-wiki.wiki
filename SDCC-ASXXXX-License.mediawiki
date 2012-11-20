@@ -1,0 +1,110 @@
+2008-07-22 Alan Baldwin, the original asxxxx author, wrote me the following e-mail:
+<pre>
+  I am pleased to give you permission to change the
+sdcc ASxxxx version to the GPL license.  Have you any
+thoughts about which version, 2 or 3, of the GPL is best
+for the project?  I haven't decided upon the GPL version
+for the newest ASxxxx and ASlink at this time.
+
+Alan
+</pre>
+2008-11-17 Ken Hornstein, contributor of the implementation of object libraries in file lklibr.c, wrote me the following e-mail:
+<pre>
+Yes, I give you permission to change the license of any code that I wrote
+for asxxxx to GPL (personally, I actually prefer a BSD-style license, but
+since you've already made the decision to use GPL then it's not a big deal
+for me).
+
+--Ken
+</pre>
+2009-01-03 John Hartman, author of ASXXXX and ASLINK port for 8051, contributor of the implementation of functions required to create a NoICE debug file (lknoice.c), allocated string storage module (lkstore.c) and many other enhancement and fixes:
+<pre>
+Since Alan Baldwin has given his permission, I give my permission as well.
+
+Best regards, John Hartman
+</pre>
+2009-01-03 I, Borut Ražem [user:borutr], took the decision:
+<pre>
+The SDCC branch of asxxxx package will be licensed under GPL
+"either version 2, or (at your option) any later version".
+</pre>
+But... <br>
+2009-01-12 Alan Baldwin sent me the following e-mail, which means that we (I) have to change our decision if we want to be able to merge the code from the original asxxxx.
+<pre>
+Borut,
+
+  I have been giving the licensing selection some thought
+over the last few weeks.  I have decided to use the GPL V3
+for the next release of the ASxxxx Assemblers (V5.0).
+
+  Hopefully this will be a more long term licensing scheme
+rather than starting with GPL V2 and then changing later.
+
+Regards,
+Alan
+</pre>
+'''2009-02-05 Changed sdcc asxxxx license to GPLv3'''
+
+'''2009-04-01 Alan Baldwin released asxxxx Version 5.0 licensed under GPLv3 or later. The legal path to synchronize or re-merge both branches is now open!'''
+
+All sdcc asxxxx contributors have to agree with the license change and to vote which GPL version to use.
+
+{| border=1 class="simple"
+! '''Author:''' 
+! sdcc asxxxx contributor
+|- 
+|  '''GPL version:''' 
+|  "GPLv2 or later", "GPLv3 or later" or ''any'' of them
+|- 
+|  '''Comment:''' 
+|  comment
+|}
+
+
+<br>
+
+{| border=1 class="simple"
+! '''Author''' 
+! '''GPL version''' 
+! '''Comment''' 
+|- 
+|  Alan Baldwin 
+|  "GPLv3 or later" 
+|  decision communicated to Borut Ražem 2009-01-12 
+|- 
+|  Borut Ražem [user:borutr] 
+|  any 
+|  
+|- 
+|  Maarten Brock [user:maartenbrock] 
+|  "GPLv2 or later" 
+|  
+|- 
+|  Jesus Calvino-Fraga [user:jesusc] 
+|  "GPLv2 or later" 
+|  
+|- 
+|  drdani [user:drdani] 
+|  any 
+|  
+|}
+
+
+Developers who committed changes to svn or cvs:
+*bernhardheld [user:bernhardheld]
+*borutr [user:borutr]
+*drdani [user:drdani]
+*epetrich [user:epetrich]
+*jbess [user:jbess]
+*jesusc [user:jesusc]
+*johanknol [user:johanknol]
+*jtvolpe [user:jtvolpe]
+*kbongers [user:kbongers]
+*kvigor [user:kvigor]
+*maartenbrock [user:maartenbrock]
+*michaelh [user:michaelh]
+*pjs [user:pjs]
+*stevewilliams [user:stevewilliams]
+*vav [user:vav]
+
+Borut Ražem [user:borutr]
