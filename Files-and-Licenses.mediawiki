@@ -1,0 +1,79 @@
+Meaning of the fields:
+{| border=1 class="simple"
+! '''File''' 
+! File path, relative to device/ 
+|- 
+|  '''Author''' 
+|  Author - copyright holder of the file 
+|- 
+|  '''Old<br>license''' 
+|  Old license type (GPL, LGPL, BSD, Public domain, None, ...) 
+|- 
+|  '''Can change<br>license to<br>GPL+LE''' 
+|  Marked with 'Yes' it the license can be changed<br>Marked with 'No' it the license can not be changed<br>Empty if status is not known yet 
+|- 
+|  '''License<br>changed to<br>GPL+LE''' 
+|  Marked with 'Yes' once the license comment in the file is changed 
+|- 
+|  '''Comment''' 
+|  Guess what ;-) 
+|}
+
+
+<br>
+
+*[[Generic Files and Licenses]]
+*[[mcs51 Files and Licenses]]
+*[[ds390 Files and Licenses]]
+*[[ds400 Files and Licenses]]
+*[[z80 Files and Licenses]]
+*[[gbz80 Files and Licenses]]
+*[[hc08 Files and Licenses]]
+*[[pic Files and Licenses]]
+*[[pic16 Files and Licenses]]
+*[[xa51 Files and Licenses]]
+
+<br>
+
+== Missing confirmations for license change 2010-08-05 ==
+{| border=1 class="simple"
+! '''Author''' 
+! '''File''' 
+! '''Contact status''' 
+|- 
+|  Omar Espinosa 
+|   
+|  2010-08-03 e-mail sent to <opiedrahita2003 AT yahoo.com>; resent 2010-09-22 
+|- 
+|   
+|  ./include/mcs51/P89c51RD2.h 
+|   
+|- 
+|   
+|  ./include/mcs51/P89LPC901.h 
+|   
+|- 
+|   
+|  ./include/mcs51/P89LPC922.h 
+|   
+|- 
+|   
+|  ./include/mcs51/P89LPC932.h 
+|   
+|- 
+|  Pravin Angolkar 
+|   
+|  2010-08-04 Maarten sent him a mail; 2010-09-13 sent him a message on http://e2e.ti.com 
+|- 
+|   
+|  ./include/mcs51/cc1110.h 
+|   
+|- 
+|  Microchip 
+|  
+|  2010-08-29 e-mail sent; resent 2010-09-18; communication in progress 
+|- 
+|   
+|  pic & pic16 device source and header files, generated from Microchip MPLAB include files 
+|  For pic device libraries and header files which are derived from Microchip header (.inc) and linker script (.lkr) files Microchip requires that "The header files should state that they are only to be used with authentic Microchip devices" which makes them incompatible with the GPL. Pic device libraries and header files are located at non-free/lib and non-free/include directories respectively. Sdcc should be run with the --use-non-free command line option in order to include non-free header files and libraries. 
+|}
