@@ -1,0 +1,7 @@
+=== Bugs: ===
+* Solve as many as possible ;-)
+
+=== Packaging: ===
+* Win32 setup: include library lib files,
+* Win32 setup: create a working makefile,
+* Win32 setup: and document it
