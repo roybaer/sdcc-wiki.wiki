@@ -1,0 +1,8 @@
+=== PIC14 port ===
+* provide support routines for long arithmetics
+* add support for #pragma code and #pragma udata
+* remove 'duplicate' warnings a la "WARNING: Ignoring Out of Range register assignment at fixed address 114, WSAVE"
+
+=== PIC16 port ===
+* fix bugs ;-)
+* no further plans
