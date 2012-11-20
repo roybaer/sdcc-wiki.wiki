@@ -1,0 +1,7 @@
+= Current Development =
+
+Current tasks under development can be seen on [https://sourceforge.net/tracker/?atid=350599&group_id=599 Feature Request] page: <tt>Status == Open && Assigned To != nobody</tt>
+
+=== Dear SDCC developer ===
+
+when you start working on extensive tasks, please submit a [https://sourceforge.net/tracker/?atid=350599&group_id=599 Feature Request] (if it is not already there) and assign it to yourself.
