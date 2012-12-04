@@ -1,0 +1,220 @@
+= hc08 (and related ports) code size =
+
+A history of code size in sdcc and a comparison to other compilers.
+
+== HC08 code size comparison (bytes): ==
+{| border=1 class="simple"
+! File 
+! ByteCraft C6808¹ hc08 
+! Cosmic C² hc08 
+! sdcc #7660 hc08 
+! sdcc #7670 hc08
+|- 
+|  cvu_vinb.c 
+|  fails 
+|  '''6''' 
+|  7 
+|  7
+|- 
+|  galois_lfsr.c 
+|  16 
+|  '''11''' 
+|  31 
+|  23
+|- 
+|  get_tile.c 
+|  fails 
+|  '''103''' 
+|  138 
+|  130
+|- 
+|  huffman_iterative.c 
+|  fails 
+|  '''198''' 
+|  490 
+|  325
+|- 
+|  huffman_recursive.c 
+|  fails 
+|  '''222''' 
+|  713 
+|  433
+|- 
+|  init_loop.c 
+|  '''22''' 
+|  '''22''' 
+|  26 
+|  31
+|- 
+|  insertion_sort.c 
+|  '''73''' 
+|  83 
+|  162 
+|  180
+|- 
+|  memcpy_compression.c 
+|  fails 
+|  '''78''' 
+|  111 
+|  101
+|- 
+|  memtovmemcpy.c 
+|  fails 
+|  '''57''' 
+|  66 
+|  66
+|- 
+|  play_music.c 
+|  fails 
+|  '''546''' 
+|  1257 
+|  734
+|- 
+|  sdcc_mullong.c 
+|  fails 
+|  '''146''' 
+|  735 
+|  561
+|- 
+|  set_screen_mode.c 
+|  fails 
+|  '''40''' 
+|  67 
+|  59
+|- 
+|  set_sprite_x.c 
+|  fails 
+|  '''89''' 
+|  171 
+|  137
+|- 
+|  z88dk-mktime.c 
+|  fails 
+|  '''321''' 
+|  845 
+|  726
+|- 
+|  total 
+|  fails 
+|  '''1922''' 
+|  4819 
+|  3513 
+|}
+
+== S08 code size comparison (bytes): ==
+{| border=1 class="simple"
+! File 
+! Code Warrior³ s08 
+!sdcc #7753 s08
+|- 
+|  cvu_vinb.c 
+|  '''6''' 
+|  '''6'''
+|- 
+|  galois_lfsr.c 
+|  '''17''' 
+|  23
+|- 
+|  get_tile.c 
+|  '''96''' 
+|  121
+|- 
+|  huffman_iterative.c 
+|  '''177''' 
+|  270
+|- 
+|  huffman_recursive.c 
+|  '''180''' 
+|  305
+|- 
+|  init_loop.c 
+|  '''17''' 
+|  31
+|- 
+|  insertion_sort.c 
+|  '''88''' 
+|  164
+|- 
+|  memcpy_compression.c 
+|  '''71''' 
+|  90
+|- 
+|  memtovmemcpy.c 
+|  57 
+|  '''52'''
+|- 
+|  play_music.c 
+|  '''466''' 
+|  622
+|- 
+|  sdcc_mullong.c 
+|  '''148''' 
+|  471
+|- 
+|  set_screen_mode.c 
+|  '''50''' 
+|  64
+|- 
+|  set_sprite_x.c 
+|  '''59''' 
+|  100
+|- 
+|  z88dk-mktime.c 
+|  '''308''' 
+|  641
+|- 
+|  total 
+|  '''1740''' 
+|  2960
+|}
+
+
+http://sdcc.sourceforge.net/wiki_images/graph-hc08.png
+
+The benchmark files can be found at http://colecovision.eu/stuff/testbench.tar.gz
+
+¹ C6808 "C" COMPILER 3.0.0.17 - Current evaluation version as of 2012-5-12
+
+² C Compiler for M68HC08 (COSMIC Software); Generator V4.6.3 - 05 Aug 2008; Optimizer V4.5.9 - 05 Aug 2008 - Current evaluation version as of 2012-5-12
+
+³ ANSI-C/cC++ Compiler for HC08 V-5.0.39 Build 11346, Dec 13 2011 - Current evaluation version as of 2012-5-12
+
+This is a list of feature requests, that combined will probably get code size down near to the level of the non-free compilers.
+
+{| border=1 class="simple"
+! '''Request ID''' 
+! '''Summary''' 
+|- 
+|  [https://sourceforge.net/tracker/?func=detail&aid=3526527&group_id=599&atid=350599 3526527] 
+|  Pointer analysis 
+|- 
+|  [https://sourceforge.net/tracker/?func=detail&aid=3526526&group_id=599&atid=350599 3526526] 
+|  Generalized constant propagation 
+|- 
+|  [https://sourceforge.net/tracker/?func=detail&aid=3526292&group_id=599&atid=350599 3526292] 
+|  Direct assignment / clear 
+|- 
+|  [https://sourceforge.net/tracker/?func=detail&aid=3526285&group_id=599&atid=350599 3526285] 
+|  Non-destructive and for ifx (hc08) 
+|- 
+|  [https://sourceforge.net/tracker/?func=detail&aid=3526278&group_id=599&atid=350599 3526278] 
+|  Multibyte constant assignment 
+|- 
+|  [https://sourceforge.net/tracker/?func=detail&aid=3526274&group_id=599&atid=350599 3526274] 
+|  Tail call optimization 
+|- 
+|  [https://sourceforge.net/tracker/?func=detail&aid=3526270&group_id=599&atid=350599 3526270] 
+|  Eliminate untargeted labels 
+|- 
+|  [https://sourceforge.net/tracker/?func=detail&aid=3526269&group_id=599&atid=350599 3526269] 
+|  Right operand for setting value at address 
+|- 
+|  [https://sourceforge.net/tracker/?func=detail&aid=3526268&group_id=599&atid=350599 3526268] 
+|  Right operand for GET_VALUE_AT_ADDRESS 
+|- 
+|  [https://sourceforge.net/tracker/?func=detail&aid=3525464&group_id=599&atid=350599 3525464] 
+|  lospre 
+|- 
+|  [https://sourceforge.net/tracker/?func=detail&aid=3528282&group_id=599&atid=350599 3528282] 
+|  notUsed() 
+|}
