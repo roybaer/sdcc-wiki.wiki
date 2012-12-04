@@ -1,0 +1,55 @@
+I verified the following steps on Linux FC6 and Fedora 7 machines:
+* create the sdcc-builder account
+* log in as sdcc-builder
+<pre>
+su -l sdcc-builder
+</pre>
+* checkout the sdcc-cf subproject to the sdcc-builder home directory:
+<pre>
+svn co https://sdcc.svn.sourceforge.net/svnroot/sdcc/trunk/sdcc-cf ~
+</pre>
+* backup the original .profile:
+<pre>
+mv ~/.profile ~/.profile.orig
+</pre>
+* add the line '. ~/.sdcc_builder/profile' at the end of ~/.profile file:
+<pre>
+( echo; echo '. ~/.sdcc_builder/profile' ) | cat ~/.profile.orig - > ~/.profile
+</pre>
+* update the environment:
+<pre>
+. .profile
+</pre>
+* install gputils in order to be able to compile pic and pic16 libraries: run make from ~/packages/build.gputils directory:
+<pre>
+make -C ~/packages/build.gputils
+</pre>
+* create the build/sdcc-build directory
+<pre>
+mkdir -p ~/build/sdcc-build
+</pre>
+* checkout sdcc-build subproject into it and make an executable copy of sdcc-build-bootstrap.sh:
+<pre>
+svn co https://sdcc.svn.sourceforge.net/svnroot/sdcc/trunk/sdcc-build ~/build/sdcc-build/
+cp ~/build/sdcc-build/sdcc-build-bootstrap.sh ~/build
+chmod +x ~/build/sdcc-build-bootstrap.sh
+</pre>
+* create the local machine makefile in the ~/.sdcc-build/local directory, usually by copying and modifying one of the existing ~/build/sdcc-build/local/*.mk. The local machine makefile has to be named <hostname>.mk. The <hostname> is the string returned by the "hostname" command up to the (excluding) first dot.
+<pre>
+mkdir -p ~/.sdcc_builder/local
+cp ~/build/sdcc-build/local/<one of existing>.mk ~/.sdcc_builder/local/${HOSTNAME}.mk
+</pre>
+* run the sdcc-build/sdcc-build-bootstrap.sh script:
+<pre>
+~/build/sdcc-build-bootstrap.sh crontab-spawn 2>&1 | tee ~/build/log.txt
+</pre>
+or if you want to have a detailed log:
+<pre>
+~/build/sdcc-build-bootstrap.sh crontab-spawn MAKESILENTFLAG="" 2>&1 | tee ~/build/log.txt
+</pre>
+* view ~/build/log.txt to see all the errors...
+And where are the built packages? You'll find them in ~/build/htdocs/snapshots/<platform> directory. Regression test results are in ~/build/htdocs/regression_test_results/<platform> directory.
+
+If you have additional questions / comments / improvements about the topic, please send a mail to sdcc-devel mailing list <sdcc-devel AT lists.sourceforge.net>.
+
+[https://sourceforge.net/users/borutr/ Borut]
