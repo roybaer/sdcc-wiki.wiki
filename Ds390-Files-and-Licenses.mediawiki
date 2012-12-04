@@ -1,0 +1,85 @@
+{| border=1 class="simple"
+! '''File''' 
+! '''Author''' 
+! '''Old<br>license''' 
+! '''Can change<br>license to<br>GPL+LE''' 
+! '''License<br>changed to<br>GPL+LE''' 
+! '''Comment''' 
+|- 
+|  '''include''' 
+|  ----- 
+|  ----- 
+|  ----- 
+|  ----- 
+|  ----- 
+|- 
+|  ./include/ds80c390.h 
+|  Johan Knol 
+|  GPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./include/ds390/serial390.h 
+|  Johan Knol 
+|  None 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./include/asm/ds390/features.h 
+|  Maarten Brock 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  '''lib''' 
+|  ----- 
+|  ----- 
+|  ----- 
+|  ----- 
+|  ----- 
+|- 
+|  ./lib/ds390/i2c390.c 
+|  Johan Knol 
+|  None 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/ds390/lcd390.c 
+|  Johan Knol 
+|  GPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/ds390/memcpyx.c 
+|  Kevin Vigor 
+|  None 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/ds390/putchar.c 
+|  Maarten Brock 
+|  GPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/ds390/rtc390.c 
+|  Johan Knol 
+|  GPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/ds390/tinibios.c 
+|  Johan Knol 
+|  GPL 
+|  Yes 
+|  Yes 
+|   
+|}
