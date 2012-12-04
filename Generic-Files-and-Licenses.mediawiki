@@ -1,0 +1,1079 @@
+{| border=1 class="simple"
+! '''File''' 
+! '''Author''' 
+! '''Old<br>license''' 
+! '''Can change<br>license to<br>GPL+LE''' 
+! '''License<br>changed to<br>GPL+LE''' 
+! '''Comment''' 
+|- 
+|  '''include''' 
+|  ----- 
+|  ----- 
+|  ----- 
+|  ----- 
+|  ----- 
+|- 
+|  ./include/asm/default/features.h 
+|  Michael Hope 
+|  None 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./include/assert.h 
+|  Sandeep Dutta 
+|  GPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./include/ctype.h 
+|  Sandeep Dutta 
+|  GPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./include/errno.h 
+|  Jesus Calvino-Fraga 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./include/float.h 
+|  Sandeep Dutta 
+|  GPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./include/limits.h 
+|  Sandeep Dutta 
+|  GPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./include/malloc.h 
+|  Dimitri S. Obukhov 
+|  GPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./include/math.h 
+|  Jesus Calvino-Fraga 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./include/tinibios.h 
+|  Johan Knol 
+|  None 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./include/sdcc-lib.h 
+|  Maarten Brock 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./include/setjmp.h 
+|  Sandeep Dutta 
+|  GPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./include/stdarg.h 
+|  Michael Hope 
+|  None 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./include/stdbool.h 
+|  Maarten Brock 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./include/stddef.h 
+|  Maarten Brock 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./include/stdint.h 
+|  Maarten Brock 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./include/stdio.h 
+|  Sandeep Dutta 
+|  GPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./include/stdlib.h 
+|  Sandeep Dutta 
+|  GPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./include/string.h 
+|  Philipp Klaus Krause 
+|  LGPL+LE 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./include/time.h 
+|  Johan Knol 
+|  None 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./include/typeof.h 
+|  Sandeep Dutta 
+|  GPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  '''lib''' 
+|  ----- 
+|  ----- 
+|  ----- 
+|  ----- 
+|  ----- 
+|- 
+|  ./lib/abs.c 
+|  Maarten Brock 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/acosf.c 
+|  Jesus Calvino-Fraga 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/asincosf.c 
+|  Jesus Calvino-Fraga 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/asinf.c 
+|  Jesus Calvino-Fraga 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/assert.c 
+|  Michael Hope 
+|  None 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/atan2f.c 
+|  Jesus Calvino-Fraga 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/atanf.c 
+|  Jesus Calvino-Fraga 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/_atof.c 
+|  Jesus Calvino-Fraga 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/_atoi.c 
+|  Sandeep Dutta 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/_atol.c 
+|  Sandeep Dutta 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/_autobaud.c 
+|  Sandeep Dutta 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/_bp.c 
+|  Sandeep Dutta 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/bpx.c 
+|  Sandeep Dutta 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/_calloc.c 
+|  Maarten Brock 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/ceilf.c 
+|  Jesus Calvino-Fraga 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/cosf.c 
+|  Jesus Calvino-Fraga 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/coshf.c 
+|  Jesus Calvino-Fraga 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/cotf.c 
+|  Jesus Calvino-Fraga 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/_decdptr.c 
+|  Jean-Louis Vern 
+|  GPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/_divsint.c 
+|  Sandeep Dutta 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/_divslong.c 
+|  Sandeep Dutta 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/_divuint.c 
+|  Jean-Louis Vern 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/_divulong.c 
+|  Jean-Louis Vern 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/errno.c 
+|  Jesus Calvino-Fraga 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/expf.c 
+|  Jesus Calvino-Fraga 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/fabsf.c 
+|  Jesus Calvino-Fraga 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/floorf.c 
+|  Jesus Calvino-Fraga 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/_free.c 
+|  Maarten Brock 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/frexpf.c 
+|  Jesus Calvino-Fraga 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/_fs2schar.c 
+|  Paul Stoffregen 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/_fs2sint.c 
+|  Paul Stoffregen 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/_fs2slong.c 
+|  Paul Stoffregen 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/_fs2uchar.c 
+|  Paul Stoffregen 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/_fs2uint.c 
+|  Paul Stoffregen 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/_fs2ulong.c 
+|  Paul Stoffregen 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/_fsadd.c 
+|  Paul Stoffregen 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/_fscmp.c 
+|  Paul Stoffregen 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/_fsdiv.c 
+|  Paul Stoffregen 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/_fseq.c 
+|  Paul Stoffregen 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/_fsget1arg.c 
+|  Paul Stoffregen 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/_fsget2args.c 
+|  Paul Stoffregen 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/_fsgt.c 
+|  Paul Stoffregen 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/_fslt.c 
+|  Paul Stoffregen 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/_fsmul.c 
+|  Paul Stoffregen 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/_fsneq.c 
+|  Paul Stoffregen 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/_fsnormalize.c 
+|  Paul Stoffregen 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/_fsreturnval.c 
+|  Paul Stoffregen 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/_fsrshift.c 
+|  Paul Stoffregen 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/_fssub.c 
+|  Paul Stoffregen 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/_fsswapargs.c 
+|  Paul Stoffregen 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/gets.c 
+|  Johan Knol 
+|  None 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/_gptrget.c 
+|  Sandeep Dutta 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/_gptrgetc.c 
+|  Sandeep Dutta 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/_gptrput.c 
+|  andeep Dutta 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/_heap.c 
+|  Maarten Brock 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/_iscntrl.c 
+|  Sandeep Dutta 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/_isdigit.c 
+|  Sandeep Dutta 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/_isgraph.c 
+|  Sandeep Dutta 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/_islower.c 
+|  Sandeep Dutta 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/_isprint.c 
+|  Sandeep Dutta 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/_ispunct.c 
+|  Sandeep Dutta 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/_isspace.c 
+|  Sandeep Dutta 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/_isupper.c 
+|  Sandeep Dutta 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/_isxdigit.c 
+|  Sandeep Dutta 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/_itoa.c 
+|  Bela Torok 
+|  None 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/labs.c 
+|  Maarten Brock 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/ldexpf.c 
+|  Jesus Calvino-Fraga 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/log10f.c 
+|  Jesus Calvino-Fraga 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/_logexpf.c 
+|  Paul Stoffregen 
+|  None 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/logf.c 
+|  Jesus Calvino-Fraga 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/_ltoa.c 
+|  Bela Torok 
+|  None 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/_malloc.c 
+|  Maarten Brock 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/_memchr.c 
+|  Philipp Klaus Krause 
+|  LGPL+LE 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/_memcmp.c 
+|  Sandeep Dutta 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/_memcpy.c 
+|  Sandeep Dutta 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/_memmove.c 
+|  Sandeep Dutta 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/_memset.c 
+|  Sandeep Dutta 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/modff.c 
+|  Jesus Calvino-Fraga 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/_modsint.c 
+|  Sandeep Dutta 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/_modslong.c 
+|  Sandeep Dutta 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/_moduint.c 
+|  Sandeep Dutta 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/_modulong.c 
+|  Sandeep Dutta 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/_mulint.c 
+|  Sandeep Dutta 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/_mullong.c 
+|  Sandeep Dutta 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/powf.c 
+|  Jesus Calvino-Fraga 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/printf_fast.c 
+|  Paul Stoffregen 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/printf_fast_f.c 
+|  Paul Stoffregen 
+|  None 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/printfl.c 
+|  Sandeep Dutta 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/printf_large.c 
+|  Martijn van Balen 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/printf_tiny.c 
+|  Paul Stoffregen 
+|  None 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/puts.c 
+|  Sandeep Dutta 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/rand.c 
+|  Maarten Brock 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/_realloc.c 
+|  Maarten Brock 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/_schar2fs.c 
+|  Paul Stoffregen 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/_ser.c 
+|  Sandeep Dutta 
+|  None 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/serial.c 
+|  Dmitry S. Obukhov 
+|  None 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/ser_ir.c 
+|  Josef Wolf 
+|  GPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/ser_ir_cts_rts.c 
+|  Josef Wolf 
+|  GPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/_setjmp.c 
+|  Sandeep Dutta 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/sincosf.c 
+|  Jesus Calvino-Fraga 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/sincoshf.c 
+|  Jesus Calvino-Fraga 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/sinf.c 
+|  Jesus Calvino-Fraga 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/sinhf.c 
+|  Jesus Calvino-Fraga 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/_sint2fs.c 
+|  Paul Stoffregen 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/_slong2fs.c 
+|  Paul Stoffregen 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/sprintf.c 
+|  Martijn van Balen 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/_spx.c 
+|  Sandeep Dutta 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/sqrtf.c 
+|  Jesus Calvino-Fraga 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/_startup.c 
+|  Sandeep Dutta 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/_strcat.c 
+|  Sandeep Dutta 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/_strchr.c 
+|  Sandeep Dutta 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/_strcmp.c 
+|  Sandeep Dutta 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/_strcpy.c 
+|  Sandeep Dutta 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/_strcspn.c 
+|  Sandeep Dutta 
+|  LGPL+LE 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/_strlen.c 
+|  Sandeep Dutta 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/_strncat.c 
+|  Sandeep Dutta 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/_strncmp.c 
+|  Sandeep Dutta 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/_strncpy.c 
+|  Sandeep Dutta 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/_strpbrk.c 
+|  Sandeep Dutta 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/_strrchr.c 
+|  Sandeep Dutta 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/_strspn.c 
+|  Sandeep Dutta 
+|  LGPL+LE 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/_strstr.c 
+|  Sandeep Dutta 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/_strtok.c 
+|  Sandeep Dutta 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/tancotf.c 
+|  Jesus Calvino-Fraga 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/tanf.c 
+|  Jesus Calvino-Fraga 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/tanhf.c 
+|  Jesus Calvino-Fraga 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/time.c 
+|  Johan Knol 
+|  GPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/_uchar2fs.c 
+|  Paul Stoffregen 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/_uint2fs.c 
+|  Paul Stoffregen 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/_ulong2fs.c 
+|  Paul Stoffregen 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/vprintf.c 
+|  Martijn van Balen 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|}
