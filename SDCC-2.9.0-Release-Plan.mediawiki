@@ -1,0 +1,59 @@
+== Release manager ==
+Borut Ražem [user:borutr]
+
+== Target platforms ==
+SDCC binaries will be built for the following platforms, called also "official SDCC platforms":
+* Microsoft Windows 2000 and above (win32) 32bit x86
+ It is was reported that [http://sourceforge.net/tracker/index.php?func=detail&aid=1631528&group_id=599&atid=100599 SDCC Hangs on Win98 SE], but I [user:borutr] could't reproduce it. This means that SDCC runs on Windows 95/98/ME platforms too, but they are not officially supported.
+* glibc based Linux (linux) 32bit x86
+* Mac OS X 10.4.8 (darwin) 32bit ppc and i386 universal binaries
+
+gcc and command line tools will be used to build ports on all platforms. Windows port will be cross-compiled on Linux host.
+
+== Processor targets ==
+Some targets are not ready or are no longer maintained. Any mature targets must be included and must pass the regression tests. Any others may be disabled in the binary to meet the acceptance criteria.
+
+* Mature, on-going maintenance: mcs51, ds390, z80 and hc08
+* Preliminary, in development: pic14, pic16
+* No longer maintained: avr, gbz80
+* Unknown status: TININative, xa51, ds400
+
+== Deliverables ==
+The final deliverables will be:
+* A source archive that can rebuild all binaries
+* A documentation archive
+* An executable, NSIS based installer for Windows
+* A tarball that installs in /usr/local for Linux
+* A tarball that installs in /Developer/SDCC for Mac OS X
+
+== Acceptance criteria ==
+The release needs to at minimum:
+* Have an updated README
+* Compile without warnings or errors on all platforms
+* Pass regression tests on all "Mature" targets: mcs51, ds390, z80 and hc08 on Linux, Windows and Mac OS X
+
+== Schedule ==
+This schedule has no dates attached due to the volunteer nature of the project, however the release manager will try to keep things moving.
+
+The schedule and approximate timings are:
+# Announce intention to do a release '''(DONE 2009-02-10)'''
+# Take feedback and wish list items '''(DONE)'''
+# Announce a code freeze '''(DONE 2009-03-01)'''
+# Change the version number in .version, sdcc.spec, doc/sdccman.lyx, doc/INSTALL.txt and everywhere else it appears '''(DONE 2009-03-01)'''
+## The release candidate RC1 svn tag will be created '''(DONE 2009-03-01)'''
+## The release manager will make a release candidate RC1 '''(DONE 2009-03-01)'''
+## RC1 deliverables will be released to the staging area so that people can test the installers. '''(DONE 2009-03-01)'''
+## Bugs (packaging, documentation, ...) found in RC1 will be fixed '''(DONE)'''
+## The release candidate RC2 svn tag will be created '''(DONE 2009-03-15)'''
+## The release manager will make a release candidate RC2 '''(DONE 2009-03-15)'''
+## RC2 deliverables will be released to the staging area so that people can test the installers. '''(DONE 2009-03-15)'''
+# The release svn tag will be created '''(DONE 2009-03-22)'''
+# The release manager will make the release deliverables '''(DONE 2009-03-22)'''
+# Quick test of the installers '''(DONE 2009-03-22)'''
+# Deliverables will be blessed and released '''(DONE 2009-03-22)'''
+# The release will be announced on !SourceForge News, sdcc-devel and sdcc-user mailing lists '''(DONE 2009-03-22)'''
+
+== Tasks ==
+Random set of tasks that someone might want to do:
+* Update the web page before and after the release
+* Update the documentation
