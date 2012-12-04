@@ -1,0 +1,8 @@
+== [[Terminology]] ==
+
+== C program [[flow | compilation flow]] ==
+* see in [[flow]]
+
+== Links ==
+* a porting - retargeting HOWTO by Kim Lux [http://sourceforge.net/mailarchive/message.php?msg_id=1132766600.14511.42.camel%40localhost.localdomain 1] - for a starter. See also thread [http://sourceforge.net/forum/forum.php?thread_id=1634214&forum_id=1864 2]
+* iCode table from Sandeep Dutta's article in Circuit Cellar - [ftp://ftp.circuitcellar.com/pub/Circuit_Cellar/2000/121/dutta.ZIP 3]
