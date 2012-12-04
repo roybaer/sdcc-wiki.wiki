@@ -1,0 +1,99 @@
+{| border=1 class="simple"
+! '''File''' 
+! '''Author''' 
+! '''Old<br>license''' 
+! '''Can change<br>license to<br>GPL+LE''' 
+! '''License<br>changed to<br>GPL+LE''' 
+! '''Comment''' 
+|- 
+|  '''include''' 
+|  ----- 
+|  ----- 
+|  ----- 
+|  ----- 
+|  ----- 
+|- 
+|  ./include/asm/gbz80/features.h 
+|  Michael Hope 
+|  None 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  '''lib''' 
+|  ----- 
+|  ----- 
+|  ----- 
+|  ----- 
+|  ----- 
+|- 
+|  ./lib/gbz80/crt0.s 
+|  Michael Hope 
+|  None 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/gbz80/crt0_rle.s 
+|  Michael Hope 
+|  None 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/gbz80/div.s 
+|  Michael Hope 
+|  None 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/gbz80/fstubs.s 
+|  Michael Hope 
+|  None 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/gbz80/heap.s 
+|  Michael Hope 
+|  None 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/gbz80/mul.s 
+|  Michael Hope 
+|  None 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/gbz80/printf.c 
+|  Michael Hope 
+|  None 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/gbz80/putchar.s 
+|  Michael Hope 
+|  None 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/gbz80/shift.s 
+|  Michael Hope 
+|  None 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/gbz80/stubs.s 
+|  Michael Hope 
+|  None 
+|  Yes 
+|  Yes 
+|   
+|}
