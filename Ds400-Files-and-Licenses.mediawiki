@@ -1,0 +1,50 @@
+{| border=1 class="simple"
+! '''File''' 
+! '''Author''' 
+! '''Old<br>license''' 
+! '''Can change<br>license to<br>GPL+LE''' 
+! '''License<br>changed to<br>GPL+LE''' 
+! '''Comment''' 
+|- 
+|  '''include''' 
+|  ----- 
+|  ----- 
+|  ----- 
+|  ----- 
+|  ----- 
+|- 
+|  ./include/ds400/ds400rom.h 
+|  Kevin Vigor 
+|  None 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  '''lib''' 
+|  ----- 
+|  ----- 
+|  ----- 
+|  ----- 
+|  ----- 
+|- 
+|  ./lib/ds400/tinibios.c 
+|  Johan Knol 
+|  GPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/ds400/memcpyx.c 
+|  Kevin Vigor 
+|  None 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/ds400/ds400rom.c 
+|  Kevin Vigor 
+|  Dallas Semiconductor Corporation 
+|  Yes 
+|  Yes 
+|   
+|}
