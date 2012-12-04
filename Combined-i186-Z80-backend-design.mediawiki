@@ -1,0 +1,255 @@
+= Combined i186/Z80 backend design =
+
+<div class="author_info">
+
+'''Michael Hope michaelh@earthling.net.nz'''
+
+</div>
+
+=== Abstract: ===
+
+<div class="ABSTRACT"> There is much similarity between the Zilog Z80, Nintendo GBZ80, Intel i186, and Toshiba TLCS-900Hprocessors. This document describes the design of a backend consisting of a register allocator and set of extendable code generators for SDCC which can target all of these processors. </div>
+
+= <span class="arabic">1</span> Motivation =
+
+The primary motivation is to add a i186 backend to SDCC, and in the process come to understand register allocation. The secondary goal is to attempt to combine the common parts from the Z80 and i186 backends to make both easier to maintain. In the 'would be nice' category is adding support for the Toshiba TLCS-900H.
+
+= <span class="arabic">2</span> Processor descriptions =
+
+== <span class="arabic">2</span>.<span class="arabic">1</span> Zilog Z80 ==
+
+{| border="1" cellpadding="3"
+| align="LEFT" | Name
+| align="LEFT" | Parts
+| align="LEFT" | Notes
+|-
+| align="LEFT" | AF
+| align="LEFT" | A
+| align="LEFT" | Accumulator and flags. Unusable as a pair.
+|-
+| align="LEFT" | BC
+| align="LEFT" | B, C
+| align="LEFT" |
+|-
+| align="LEFT" | DE
+| align="LEFT" | D, E
+| align="LEFT" |
+|-
+| align="LEFT" | HL
+| align="LEFT" | H, L
+| align="LEFT" |
+|-
+| align="LEFT" | IX
+| align="LEFT" | None
+| align="LEFT" | Index register.
+|-
+| align="LEFT" | IY
+| align="LEFT" | None
+| align="LEFT" | Index register.
+|}
+
+The Z80 also has a switchable alternate register set AF', BC', DE', and HL' which are not accessible directly. It is assumed that it is too hard to track these to make it worthwhile. IX and IY can be split at the byte level by using undocumented instructions. While this would make them more usable as general purpose registers, it is ignored for compatibility.
+
+== <span class="arabic">2</span>.<span class="arabic">2</span> Nintendo GBZ80 ==
+
+The GBZ80 is basically a Z80 less the index registers and the alternate register set. <br />
+
+{| border="1" cellpadding="3"
+| align="LEFT" | Name
+| align="LEFT" | Parts
+| align="LEFT" | Notes
+|-
+| align="LEFT" | AF
+| align="LEFT" | A
+| align="LEFT" | Accumulator and flags. Unusable as a pair.
+|-
+| align="LEFT" | BC
+| align="LEFT" | B, C
+| align="LEFT" |
+|-
+| align="LEFT" | DE
+| align="LEFT" | D, E
+| align="LEFT" |
+|-
+| align="LEFT" | HL
+| align="LEFT" | H, L
+| align="LEFT" |
+|}
+
+== <span class="arabic">2</span>.<span class="arabic">3</span> Intel i186 ==
+
+{| border="1" cellpadding="3"
+| align="LEFT" | Name
+| align="LEFT" | Parts
+| align="LEFT" | Notes
+|-
+| align="LEFT" | AX
+| align="LEFT" | AH, AL
+| align="LEFT" | Accumulator.
+|-
+| align="LEFT" | BX
+| align="LEFT" | BH, BL
+| align="LEFT" |
+|-
+| align="LEFT" | CX
+| align="LEFT" | CH, CL
+| align="LEFT" |
+|-
+| align="LEFT" | DX
+| align="LEFT" | DH, DL
+| align="LEFT" |
+|-
+| align="LEFT" | DI
+| align="LEFT" | None
+| align="LEFT" | Destination Index.
+|-
+| align="LEFT" | SI
+| align="LEFT" | None
+| align="LEFT" | Source Index.
+|-
+| align="LEFT" | BP
+| align="LEFT" | None
+| align="LEFT" | Base pointer.
+|}
+
+Note that the segment registers CS, DS, ES, and SS are not listed. For simplicity only tiny mode is supported. Tiny mode is where both the data and code exist in one segment, such that CS = DS. This allows constant data stored in the code segment to be accessed in the same method as data. This may cause trouble later if far mode is needed.
+
+== <span class="arabic">2</span>.<span class="arabic">4</span> Toshiba TLCS-900H ==
+
+The 900H seems to be inspired by the Z80. It is listed as a 16 bit device, but most of the registers are 32 bits wide. <br />
+
+{| border="1" cellpadding="3"
+| align="LEFT" | Name
+| align="LEFT" | Parts
+| align="LEFT" | Notes
+|-
+| align="LEFT" | XWA
+| align="LEFT" | WA, W, A
+| align="LEFT" | Accumulator
+|-
+| align="LEFT" | XBC
+| align="LEFT" | BC, B, C
+| align="LEFT" |
+|-
+| align="LEFT" | XDE
+| align="LEFT" | DE, D, E
+| align="LEFT" |
+|-
+| align="LEFT" | XHL
+| align="LEFT" | HL, H, L
+| align="LEFT" |
+|-
+| align="LEFT" | XIX
+| align="LEFT" | IX
+| align="LEFT" |
+|-
+| align="LEFT" | XIY
+| align="LEFT" | IY
+| align="LEFT" |
+|-
+| align="LEFT" | XIZ
+| align="LEFT" | IZ
+| align="LEFT" |
+|}
+
+All registers can act as either an index base or an index offset. The offset is limited to sixteen bits. Apparently XIX, XIY, and XIZ can be split at the byte level. For simplicity this is ignored.
+
+= <span class="arabic">3</span> Common features =
+
+== <span class="arabic">3</span>.<span class="arabic">1</span> Stack ==
+
+The stack grows downwards. All push operations are pre-decrement. All but the GBZ80 have a base pointer register that can be used along with an offset to access local variables and parameters. The GBZ80 and Z80 both have problems with more than 127 bytes of local variables due to their offset being a INT8.
+
+== <span class="arabic">3</span>.<span class="arabic">2</span> Registers ==
+
+All contain a reasonable but small number of registers. All have some special purpose registers which can either be handled separately or ignored. All general purpose registers can be split at the byte and word level, but doing so may make the rest of the register unavailable.
+
+== <span class="arabic">3</span>.<span class="arabic">3</span> Memory ==
+
+All have a 64k address space. However this should not be assumed to make far support easier later.
+
+= <span class="arabic">4</span> Design =
+
+== <span class="arabic">4</span>.<span class="arabic">1</span> Basics ==
+
+The design is mainly stack based, such that all local variables and parameters go onto the stack. Compare with the mcs51 backend which overlays variables onto a shared static area.
+
+All stack access goes through the base pointer register (BP). The stack frame consists of the parameters pushed right to left, the return context, and then local variables. SP points to the base of the local variables. BP points to the bottom of the return context and hence to just above the top of the local variables. Note that as the stack grows down the parameters appear with the left most parameter at the lowest address.
+
+A scratch register will be available for any sub operation to use and will be valid only within that sub operation. The accumulator is also unavailable. Return values are normally returned in the scratch register and accumulator.
+
+{| border="1" cellpadding="3"
+| align="LEFT" | Name
+| align="LEFT" | i186
+| align="LEFT" | Z80
+| align="LEFT" | GBZ80
+| align="LEFT" | 900H
+|-
+| align="LEFT" | Base pointer
+| align="LEFT" | BP
+| align="LEFT" | IX
+| align="LEFT" | HL
+| align="LEFT" | XIX
+|-
+| align="LEFT" | Scratch
+| align="LEFT" | BX
+| align="LEFT" | HL
+| align="LEFT" | DE
+| align="LEFT" | XHL
+|-
+| align="LEFT" | Return
+| align="LEFT" | BX, AX
+| align="LEFT" | HL, IY
+| align="LEFT" | DE, HL
+| align="LEFT" | XHL
+|-
+| align="LEFT" | Available
+| align="LEFT" | CX, DX
+| align="LEFT" | BC, DE
+| align="LEFT" | BC
+| align="LEFT" | XBC, XDE
+|-
+| align="LEFT" | Ignored
+| align="LEFT" | SI, DI
+| align="LEFT" | IY
+| align="LEFT" | None
+| align="LEFT" | XIY, XIZ
+|}
+
+== <span class="arabic">4</span>.<span class="arabic">2</span> Register allocator ==
+
+The current Z80 and mcs51 register allocators perform these steps:
+
+# Pack each basic block by removing straight assignments and marking remat. iTemps.
+# Set the number of registers required for each live range based on the type and size of the live range.
+# Assign registers to each segment by deassigning registers and stack locations for any just expired iTemps, skipping any instructions which don't need registers, and spilling and assigning registers to the result of this tuple.
+# Create the register mask for this segment.
+
+Optimisations include assigning into the accumulator or the scratch register where possible. This requires knowledge of what the code generator touches for a given instruction.
+
+The first generation register allocator will only pack assignments and mark remat. variables. Only the register management is processor specific. The allocator may ask for a given size register or if a given size register is available. Note that only whole registers may be returned. For example, allocation will fail if a sixteen bit register is requested and no pair is available, even two eight bit registers are available. Note that on the Z80, GBZ80, and i186 a request for a 32 bit register will always fail.
+
+== <span class="arabic">4</span>.<span class="arabic">3</span> Code generator ==
+
+The possible operations are:
+
+* NOT - Logical not. 0 -&gt; 1, others -&gt; 0.
+* CPL - Bitwise complement.
+* UMINUS - Unary minus. result = 0 - left.
+* IPUSH - Push immediate onto the stack.
+* CALL - Call a function.
+* PCALL - Call via pointer.
+* FUNCTION - Emit the function prelude.
+* ENDFUNCTION - Emit the function prologue.
+* RET - Load the return value and jump to end of function.
+* LABEL - Generate a local label.
+* GOTO - Jump to a local label.
+* Arithmitic - , -, *, /, %.
+* Comparison - LT, GT, LEQ, GEQ, !=, =.
+* Logical - &amp;&amp;, ||
+* Binary - AND, OR, XOR.
+* Shift - RRC, RLC, LSR, LSL.
+* Pointer - Set and Get.
+* Assign.
+* IF jump.
+* Misc - Jump table, cast, address of.
