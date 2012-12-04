@@ -1,0 +1,783 @@
+= <center>CDB File Format</center> =
+
+<div>
+
+<center>'''Lenny Story'''</center>
+
+<center>'''2003-03-21'''</center>
+
+</div><div><center> SDCC Development Team </center></div><div><center></center></div>
+
+<br />
+
+= 1 Overview =
+
+The CDB File is used to record all of the information that describes the variables, functions, lines, and memory items. These records provide the critical information that allows external utilities to properly locate and interpret variables, functions, and types. Development tools such as simulators debuggers and profilers use these records to analyze and describe the code in terms of the high level language in which it was written. The CDB file is therefore the critical link to bridging the compiled code image to the source files from which it was built.
+
+= 2 Usage =
+
+CDB files are created when the -debug option is used. Each source file will have its own CDB file associated with it. When the -debug flag is used during the link process, the CDB file of the FIRST source module will contain all the records from all the source modules linked as well as the linker records.
+
+Code and variables that are removed during the optimization phase will not be present in the debug file. Images created for debugging purposes should always disable as much optimization as possible. The following options are critical for the completeness of the resulting debugging file.
+
+* [-debug] Mandatory to produce a debugging file.
+* [-noinduction] Induction processing occurs at the very latest stages of compilation. This results in the inability to report the location of the resulting variables. Including this option disables the loop induction optimization.
+* [-nooverlay] Overlay variables will not show up in the debug file. Including this option will force variables to the data segment.
+
+= 3 Conventions =
+
+The record examples and grammar shown in this document are displayed on multiple lines only for the purposes of readability. The records contained within the CDB files are always encoded on a single line.
+
+Record grammar is indicated here using a custom format of the following specifications:
+
+* Record Elements are surrounded using the characters `&lt;' and '&gt;'.
+* Alternation is indicated using the `|' character.
+* Non-mandatory items are surrounded using the characters `{` and `}'.
+
+= 4 Record Formats =
+
+== 4.1 Basic Record Format ==
+
+; '''&lt;RecordType&gt;&lt;:&gt;&lt;RecordSpec&gt;'''
+:
+
+{| border="1" cellpadding="3"
+! align="center" | '''Type'''
+! align="left" | '''Description'''
+! align="left" | '''Form'''
+|-
+| align="center" | M
+| align="left" | Module Record
+| align="left" | Compiler
+|-
+| align="center" | F
+| align="left" | Function Record
+| align="left" | Compiler
+|-
+| align="center" | S
+| align="left" | Symbol Record
+| align="left" | Compiler
+|-
+| align="center" | T
+| align="left" | Structure (Complex Type) Record
+| align="left" | Compiler
+|-
+| align="center" | L
+| align="left" | Linker Record
+| align="left" | Assembler / Linker
+|}
+
+All records are ASCII text, with one record per line. The record type is the first character, followed by a single colon :. Sub types are often included as part of the record specific format.
+
+== 4.2 Module Record ==
+
+; '''&lt;M&gt;&lt;:&gt;&lt;Filename&gt;'''
+:
+
+{| border="1" cellpadding="3"
+| align="center" | M
+| align="left" | Module record type indicator
+|-
+| align="center" | Filename
+| align="left" | The filename of the module that this CDB file represents.
+|}
+
+'''Purpose'''
+
+The module record is used to define a source module. It is usually used at the beginning of each of the module specific CDB files, and will occur several times in the final CDB file produced by the linker to represent each of the source modules. The location of this record within the file does not necessarily indicate the scope of the variables that follow. Those variables that have module specific scope have an indication encoded within their respective symbol entry.
+
+'''Examples'''
+
+<tt>M:Timer0</tt> <br /><tt>M:_bp</tt>
+
+== 4.3 Symbol Records ==
+
+{| border="1" cellpadding="3"
+| align="center" | S
+| width="281" align="left" valign="top" | Symbol record type indicator
+|-
+| align="center" | G
+| width="281" align="left" valign="top" | Scope is global
+|-
+| align="center" | F &lt;Filename&gt;
+| width="281" align="left" valign="top" | Scope is file
+|-
+| align="center" | L &lt;Function&gt;
+| width="281" align="left" valign="top" | Scope is local
+|-
+| align="center" | &lt;Name&gt;
+| width="281" align="left" valign="top" | Symbol name
+|-
+| align="center" | &lt;Level&gt;
+| width="281" align="left" valign="top" | Scope level (see below)
+|-
+| align="center" | &lt;Block&gt;
+| width="281" align="left" valign="top" | Scope block (see below)
+|-
+| align="center" | &lt;TypeChain&gt;
+| width="281" align="left" valign="top" | Type chain record (see type record below)
+|-
+| align="center" | &lt;Address Space&gt;
+| width="281" align="left" valign="top" | Address space code (see table below)
+|-
+| align="center" | &lt;On Stack&gt;
+| width="281" align="left" valign="top" | Is this symbol on the stack? Indicates if the next parameter is valid.
+|-
+| align="center" | &lt;Stack&gt;
+| width="281" align="left" valign="top" | <nowiki>The stack Offsetorelative to the ``bp'' variable. (The libraries may have to be recompiled to include the --debug option for this variable to appear in the debug file).</nowiki>
+|-
+| align="center" | &lt;Reg&gt;
+| width="281" align="left" valign="top" | If the address space is 'R', this field indicates the register that the symbol is allocated. The register name is in its native form: R1, AX, etc.
+|}
+
+; '''&lt;S&gt;&lt;:&gt;'''
+: <br />'''{ G | F&lt;Filename&gt; | L { &lt;function&gt; | ``-null-`` }}'''<br />'''&lt;$&gt;&lt;Name&gt;'''<br />'''&lt;$&gt;&lt;Level&gt;'''<br />'''&lt;$&gt;&lt;Block&gt;'''<br />'''&lt;(&gt;&lt;TypeRecord&gt;&lt;)&gt;'''<br />'''&lt;,&gt;&lt;AddressSpace&gt;'''<br />'''&lt;,&gt;&lt;OnStack&gt;'''<br />'''&lt;,&gt;&lt;Stack&gt;'''<br />'''&lt;,&gt;&lt;[&gt;&lt;Reg&gt;&lt;,&gt;{&lt;Reg&gt;&lt;,&gt;}&lt;]&gt;'''
+
+A symbol record is generated for each named symbol in the source file; this includes local, global and parameter symbols.
+
+'''Blocks and Levels'''
+
+The level &amp; block are used to further scope local variables since C allows unique definitions across different scope blocks. When using the symbol records, it is always important to include the level and block information as part of the identification. It is possible to have two symbols that share the same name, but have different scope information.
+
+The linker address records contain not only the name of the symbol, but the Scope information as well, which is instrumental in determining the correct instantiation of the symbol.
+
+Linker C line records also contain the Scope information (see below).
+
+The following code fragment illustrates a simple scope example:
+
+<pre>
+foo()
+{
+  int c; /* block #1, level #1 */
+  {
+    int c; /* block #2, level #2 */
+    ...
+  }
+  {
+  int c; /* block #3, level #2 */
+  ...
+  }
+}
+</pre>
+
+{| border="1" cellpadding="3"
+| align="center" | A
+| align="left" | External stack
+|-
+| align="center" | B
+| align="left" | Internal stack
+|-
+| align="center" | C
+| align="left" | Code
+|-
+| align="center" | D
+| align="left" | Code / static segment
+|-
+| align="center" | E
+| align="left" | Internal ram (lower 128) bytes
+|-
+| align="center" | F
+| align="left" | External ram
+|-
+| align="center" | G
+| align="left" | Internal ram
+|-
+| align="center" | H
+| align="left" | Bit addressable
+|-
+| align="center" | I
+| align="left" | SFR space
+|-
+| align="center" | J
+| align="left" | SBIT space
+|-
+| align="center" | R
+| align="left" | Register space
+|-
+| align="center" | Z
+| align="left" | Used for function records, or any undefined space code
+|}
+
+== 4.4 Type Chain Record ==
+
+; '''&lt;{&gt;&lt;Size&gt;&lt;}&gt;'''
+: '''&lt;DCLType&gt; &lt;,&gt; {&lt;DCLType&gt; &lt;,&gt;} &lt;:&gt; &lt;Sign&gt;'''
+
+{| border="1" cellpadding="3"
+| align="center" | &lt;Size&gt;
+| align="left" | The size of the item in decimal.
+|-
+| align="center" | &lt;DCLType&gt;
+| align="left" | The type encoded using the table below.
+|-
+| align="center" | &lt;Sign&gt;
+| align="left" | The sign of the item. Encoded as 'U' or 'S'.
+|}
+
+'''Purpose'''
+
+The C programming language allows arbitrarily complex type constructions. Because of this, the CDB file type designations are organized as a list of basic primitive types.
+
+{| border="1" cellpadding="3"
+| align="center" | DA &lt;n&gt;
+| align="left" | Array of n elements
+|-
+| align="center" | DF
+| align="left" | Function
+|-
+| align="center" | DG
+| align="left" | Generic pointer
+|-
+| align="center" | DC
+| align="left" | Code pointer
+|-
+| align="center" | DX
+| align="left" | External ram pointer
+|-
+| align="center" | DD
+| align="left" | Internal ram pointer
+|-
+| align="center" | DP
+| align="left" | Paged pointer
+|-
+| align="center" | DI
+| align="left" | Upper 128 byte pointer
+|-
+| align="center" | SL
+| align="left" | long
+|-
+| align="center" | SI
+| align="left" | int
+|-
+| align="center" | SC
+| align="left" | char
+|-
+| align="center" | SS
+| align="left" | short
+|-
+| align="center" | SV
+| align="left" | void
+|-
+| align="center" | SF
+| align="left" | float
+|-
+| align="center" | ST &lt;name&gt;
+| align="left" | Structure of name &lt;name&gt;
+|-
+| align="center" | SX
+| align="left" | sbit
+|-
+| align="center" | SB &lt;n&gt;
+| align="left" | Bit field of &lt;n&gt; bits
+|}
+
+'''Examples'''
+
+<tt><small>S:LcheckSerialPort$pstBuffer$1$1({3}DG,STTTinyBuffer:S),R,0,0,[r2,r3,r4]</small></tt> <br /><tt><small>S:Ltimer0LoadExtended$count$1$1({2}SI:S),B,1,-4</small></tt> <br /><tt><small>S:G$T2CON_7$0$0({1}SX:S),J,0,0</small></tt> <br /><tt><small>S:LAdcInitialize$a$1$1({2}SI:S),B,1,1</small></tt> <br /><tt><small>S:G$ScanCount$0$0({2}SI:S),F,0,0</small></tt>
+
+== 4.5 Function Records ==
+
+; '''&lt;F&gt;&lt;:&gt;'''
+: <br />'''{ G | F&lt;Filename&gt; | L { &lt;function&gt; | ``-null-``}}'''<br />'''&lt;$&gt;&lt;Name&gt;'''<br />'''&lt;$&gt;&lt;Level&gt;'''<br />'''&lt;$&gt;&lt;Block&gt;'''<br />'''&lt;(&gt;&lt;TypeRecord&gt;&lt;)&gt;'''<br />'''&lt;,&gt;&lt;AddressSpace&gt;'''<br />'''&lt;,&gt;&lt;OnStack&gt;'''<br />'''&lt;,&gt;&lt;Stack&gt;'''<br />'''&lt;,&gt;&lt;Interrupt&gt;'''<br />'''&lt;,&gt;&lt;Interrupt Num&gt;'''<br />'''&lt;,&gt;&lt;Register Bank&gt;'''
+
+{| border="1" cellpadding="3"
+| align="center" | F
+| width="281" align="left" valign="top" | Symbol record type indicator
+|-
+| align="center" | G
+| width="281" align="left" valign="top" | Scope is global
+|-
+| align="center" | F &lt;Filename&gt;
+| width="281" align="left" valign="top" | Scope is file
+|-
+| align="center" | L &lt;Function&gt;
+| width="281" align="left" valign="top" | Scope is local
+|-
+| align="center" | &lt;Name&gt;
+| width="281" align="left" valign="top" | Symbol name
+|-
+| align="center" | &lt;Level&gt;
+| width="281" align="left" valign="top" | Scope level (see below)
+|-
+| align="center" | &lt;Block&gt;
+| width="281" align="left" valign="top" | Scope block (see below)
+|-
+| align="center" | &lt;TypeChain&gt;
+| width="281" align="left" valign="top" | Type chain record (see type record below)
+|-
+| align="center" | &lt;Address Space&gt;
+| width="281" align="left" valign="top" | Address space code &lt;see table below&gt;
+|-
+| align="center" | &lt;On Stack&gt;
+| width="281" align="left" valign="top" | Indicates if this is a stack variable
+|-
+| align="center" | &lt;Stack&gt;
+| width="281" align="left" valign="top" | <nowiki>If stack variable, the stack offset relative to the ``bp'' variable. (Libraries will have to be compiled using the --debug option for this to be available)</nowiki>
+|-
+| align="center" | &lt;Is Interrupt&gt;
+| width="281" align="left" valign="top" | Indicates if this is an interrupt handler.
+|-
+| align="center" | &lt;Interrupt Num&gt;
+| width="281" align="left" valign="top" | If interrupt handler, this indicates the interrupt number.
+|-
+| align="center" | &lt;Register Bank&gt;
+| width="281" align="left" valign="top" | If interrupt handler, this ist he register bank number.
+|}
+
+'''Purpose'''
+
+The Function record defines any Source File function. Its construction is the same as the symbol record, with the addition of 3 extra parameters for indicating interrupt handlers.
+
+'''Example'''
+
+<tt>F:G$main$0$0({2}DF,SV:S),C,0,0,0,0,0</tt> <br /><tt>F:G$SioISR$0$0({2}DF,SV:S),Z,0,0,1,4,0</tt>
+
+== 4.6 Type Records ==
+
+; '''&lt;T&gt;&lt;:&gt;'''
+: <br />'''&lt;F&gt;&lt;Filename&gt;&lt;$&gt;'''<br />'''&lt;Name&gt;'''<br />'''&lt;[&gt;&lt;TypeMember&gt; {&lt;TypeMember&gt;} &lt;]&gt;'''
+
+{| border="1" cellpadding="3"
+| align="center" | T
+| align="left" | Type record type indicator
+|-
+| align="center" | &lt;Filename&gt;
+| align="left" | The filename where this type is declared
+|-
+| align="center" | &lt;Name&gt;
+| align="left" | The name of this type
+|-
+| align="center" | &lt;TypeMember&gt;
+| align="left" | (see below)
+|}
+
+== 4.7 Type Member ==
+
+; '''&lt;(&gt;&lt;{&gt;&lt;Offset&gt;&lt;}&gt;&lt;SymbolRecord&gt;&lt;)&gt;'''
+:
+
+{| border="1" cellpadding="3"
+| align="center" | &lt;Offset&gt;
+| width="281" align="left" valign="top" | The offset of this type member in decimal.
+|-
+| align="center" | &lt;SymbolRecord&gt;
+| width="281" align="left" valign="top" | <nowiki>A complete symbol record describing this Member. (See ``Symbol Records'' above.</nowiki>
+|}
+
+'''Purpose'''
+
+Type records describe the complex types within the source file. These include structure and union types.
+
+'''Examples'''
+
+<tt>T:Fcmdas$TTinyBuffer[</tt> <br /><tt>({0}S:S$pNext$0$0({3}DG,STTTinyBuffer:S),Z,0,0)</tt> <br /><tt>({3}S:S$length$0$0({1}SC:U),Z,0,0)</tt> <br /><tt>({4}S:S$maxLength$0$0({1}SC:U),Z,0,0)</tt> <br /><tt>({5}S:S$rindex$0$0({1}SC:U),Z,0,0)</tt> <br /><tt>({6}S:S$windex$0$0({1}SC:U),Z,0,0)</tt> <br /><tt>({7}S:S$buffer$0$0({64}DA64,SC:U),Z,0,0)</tt> <br /><tt>]</tt>
+
+== 4.8 Link Address of Symbol ==
+
+; '''&lt;L&gt;&lt;:&gt;'''
+: <br />'''{ &lt;G&gt; | F&lt;filename&gt; | L&lt;function&gt; }'''<br />'''&lt;$&gt;&lt;name&gt;'''<br />'''&lt;$&gt;&lt;level&gt;'''<br />'''&lt;$&gt;&lt;block&gt;'''<br />'''&lt;:&gt;&lt;address&gt;'''
+
+{| border="1" cellpadding="3"
+| align="center" | L
+| width="281" align="left" valign="top" | Link record type indicator
+|-
+| align="center" | G
+| width="281" align="left" valign="top" | Symbol has file scope.
+|-
+| align="center" | F &lt;Filename&gt;
+| width="281" align="left" valign="top" | Symbol has file scope.
+|-
+| align="center" | L &lt;Function&gt;
+| width="281" align="left" valign="top" | Symbol has function scope
+|-
+| align="center" | &lt;Name&gt;
+| width="281" align="left" valign="top" | Symbol name
+|-
+| align="center" | &lt;Level&gt;
+| width="281" align="left" valign="top" | Symbol level
+|-
+| align="center" | &lt;Block&gt;
+| width="281" align="left" valign="top" | Symbol block
+|-
+| align="center" | &lt;Address&gt;
+| width="281" align="left" valign="top" | Symbol address in hex, relative to the address space code, in the matching symbol record.
+|}
+
+'''Purpose'''
+
+The link address record is used to bind a memory location to a symbol record.
+
+'''Example'''
+
+<tt>L:G$P0$0$0:80</tt> <br /><tt>L:G$ScanCount$0$0:0</tt> <br /><tt>L:Fcmdas$_str_0$0$0:195</tt>
+
+== 4.9 Linker Symbol End Address Record ==
+
+; '''&lt;L&gt;&lt;:&gt;&lt;X&gt;'''
+: <br />'''{ &lt;G&gt; | F&lt;filename&gt; | L&lt;functionName&gt; }'''<br />'''&lt;$&gt;&lt;name&gt;'''<br />'''&lt;$&gt;&lt;level&gt;'''<br />'''&lt;$&gt;&lt;block&gt;'''<br />'''&lt;:&gt;&lt;Address&gt;'''
+
+{| border="1" cellpadding="3"
+| align="center" | L
+| width="281" align="left" valign="top" | Link record type indicator
+|-
+| align="center" | X
+| width="281" align="left" valign="top" | Link end address sub type indicator
+|-
+| align="center" | G
+| width="281" align="left" valign="top" | Symbol has file scope.
+|-
+| align="center" | F &lt;Filename&gt;
+| width="281" align="left" valign="top" | Symbol has file scope.
+|-
+| align="center" | L &lt;Function&gt;
+| width="281" align="left" valign="top" | Symbol has function scope.
+|-
+| align="center" | &lt;Name&gt;
+| width="281" align="left" valign="top" | Symbol name
+|-
+| align="center" | &lt;Level&gt;
+| width="281" align="left" valign="top" | Symbol level
+|-
+| align="center" | &lt;Block&gt;
+| width="281" align="left" valign="top" | Symbol block
+|-
+| align="center" | &lt;Address&gt;
+| width="281" align="left" valign="top" | Symbol end address in hex, relative to the address space code contained in the matching symbol record.
+|}
+
+'''Purpose'''
+
+The Linker Symbol end address record is primarily used to indicate the Ending address of functions. This is because function records do not contain a size value, as symbol records do.
+
+'''Example'''
+
+<tt>L:XG$sysClearError$0$0:194</tt> <br /><tt>L:XG$SioISR$0$0:A09</tt>
+
+== 4.10 Linker ASM Line Record ==
+
+; '''&lt;L&gt;'''
+: '''&lt;:&gt; &lt;A&gt;'''<br />'''&lt;$&gt;&lt;Filename&gt;'''<br />'''&lt;$&gt;&lt;Line&gt;'''<br />'''&lt;:&gt;&lt;EndAddress&gt;'''
+
+{| border="1" cellpadding="3"
+| align="center" | L
+| width="281" align="left" valign="top" | Link record type indicator
+|-
+| align="center" | A
+| width="281" align="left" valign="top" | Link assembly file line record sub type indicator
+|-
+| align="center" | &lt;Filename&gt;
+| width="281" align="left" valign="top" | Filename of the assembly file.
+|-
+| align="center" | &lt;Line&gt;
+| width="281" align="left" valign="top" | Line number in the above filename.{}These numbers start at 1 (not 0).
+|-
+| align="center" | &lt;EndAdress&gt;
+| width="281" align="left" valign="top" | End address
+|}
+
+'''Purpose'''
+
+The linker Asm Line record is used to bind the execution address with a source file and line number.
+
+'''Example'''
+
+<tt>L:A$TinyBuffer$2320:A13</tt> <br /><tt>L:A$max1270$391:CA4</tt>
+
+== 4.11 Linker C-Line Record ==
+
+; '''&lt;L&gt;'''
+: '''&lt;:&gt; &lt;C&gt;'''<br />'''&lt;$&gt;&lt;Filename&gt;'''<br />'''&lt;$&gt;&lt;Line&gt;'''<br />'''&lt;$&gt;&lt;Level&gt;'''<br />'''&lt;$&gt;&lt;Block&gt;'''<br />'''&lt;:&gt;&lt;EndAddress&gt;'''
+
+{| border="1" cellpadding="3"
+| align="center" | L
+| width="281" align="left" valign="top" | Link record type indicator
+|-
+| align="center" | C
+| width="281" align="left" valign="top" | Link assembly file line record sub type indicator
+|-
+| align="center" | &lt;Filename&gt;
+| width="281" align="left" valign="top" | Filename of the assembly file.
+|-
+| align="center" | &lt;Line&gt;
+| width="281" align="left" valign="top" | Line number in the above filename. These numbers start at 1 (not 0).
+|-
+| align="center" | &lt;Level&gt;
+| width="281" align="left" valign="top" | Current level at this line and address.
+|-
+| align="center" | &lt;Block&gt;
+| width="281" align="left" valign="top" | Current block at this line and address.
+|-
+| align="center" | &lt;EndAddress&gt;
+| width="281" align="left" valign="top" | End address
+|}
+
+'''Purpose'''
+
+The linker C-Line record is used to bind the execution address with a source file, line number and the level, block information.
+
+The following is an example source module with its lines showing the corresponding C-Line Records. You will notice in this example that there are no line entries for lines 18, 19. This is because the code was optimized and removed.
+
+{| cellpadding="3"
+| align="center" | 01
+| align="left" |
+| align="left" |
+|-
+| align="center" | 02
+| align="left" |
+| align="left" | <tt>struct complex</tt>
+|-
+| align="center" | 03
+| align="left" |
+| align="left" | <tt>{</tt>
+|-
+| align="center" | 04
+| align="left" |
+| align="left" | <tt>  int count;</tt>
+|-
+| align="center" | 05
+| align="left" |
+| align="left" | <tt>  int Max;</tt>
+|-
+| align="center" | 06
+| align="left" |
+| align="left" | <tt>};</tt>
+|-
+| align="center" | 07
+| align="left" |
+| align="left" |
+|-
+| align="center" | 08
+| align="left" | L:C$vars.c$8$0$0:38
+| align="left" | <tt>void main(void)</tt>
+|-
+| align="center" | 09
+| align="left" |
+| align="left" | <tt>{</tt>
+|-
+| align="center" | 10
+| align="left" |
+| align="left" | <tt>  int iterA;</tt>
+|-
+| align="center" | 11
+| align="left" |
+| align="left" | <tt>  int iterB;</tt>
+|-
+| align="center" | 12
+| align="left" |
+| align="left" | <tt>  struct complex myStruct;</tt>
+|-
+| align="center" | 13
+| align="left" |
+| align="left" |
+|-
+| align="center" | 14
+| align="left" | L:C$vars.c$14$1$1:C1
+| align="left" | <tt>  for(iterA = 0; iterA &lt; 10; iterA )</tt>
+|-
+| align="center" | 15
+| align="left" |
+| align="left" | <tt>  {</tt>
+|-
+| align="center" | 16
+| align="left" | L:C$vars.c$16$2$2:B9
+| align="left" | <tt>    for(iterB = 0; iterB &lt; 10; iterB )</tt>
+|-
+| align="center" | 17
+| align="left" |
+| align="left" | <tt>    {</tt>
+|-
+| align="center" | 18
+| align="left" |
+| align="left" | <tt>      int iterA = 6 iterB;</tt>
+|-
+| align="center" | 19
+| align="left" |
+| align="left" | <tt>      iterA ;</tt>
+|-
+| align="center" | 20
+| align="left" |
+| align="left" |
+|-
+| align="center" | 21
+| align="left" | L:C$vars.c$21$1$1:69
+| align="left" | <tt>      myStruct.count ;</tt>
+|-
+| align="center" | 22
+| align="left" |
+| align="left" |
+|-
+| align="center" | 23
+| align="left" | L:C$vars.c$23$3$3:83
+| align="left" | <tt>      if(myStruct.count &gt; myStruct.Max)</tt>
+|-
+| align="center" | 24
+| align="left" | L:C$vars.c$24$3$3:A3
+| align="left" | <tt>        myStruct.Max = mystruct.count;</tt>
+|-
+| align="center" | 25
+| align="left" |
+| align="left" | <tt>    }</tt>
+|-
+| align="center" | 26
+| align="left" |
+| align="left" | <tt>  }</tt>
+|-
+| align="center" | 27
+| align="left" | L:C$vars.c$27$1$1:CE
+| align="left" | <tt>}</tt>
+|}
+
+'''Example'''
+
+<tt>L:C$max1270.c$35$1$1:CA9</tt> <br /><tt>L:C$Timer0.c$20$1$1:D9D</tt>
+
+= 5 Source File Example =
+
+<pre>
+sfr IM = 0x90;
+struct complex
+{
+  int count;
+  int Max;
+};
+void main(void)
+{
+  int iterA;
+  int iterB;
+  struct complex myStruct;
+  for(iterA = 0; iterA &lt; 10; iterA)
+  {
+    for(iterB = 0; iterB &lt; 10; iterB)
+    {
+      int iterA = 6   iterB;
+      iterA ;
+      myStruct.count ;
+
+      IM = iterA;
+      if(myStruct.count &gt; myStruct.Max)
+        myStruct.Max = myStruct.count;
+    }
+  }
+}
+</pre>
+
+= 6 CDB File Example =
+
+<tt>M:vars</tt> <br />
+<tt>F:G$main$0$0({2}DF,SV:S),C,0,0,0,0,0</tt> <br />
+<tt>T:Fvars$complex[({0}S:S$count$0$0({2}SI:S),Z,0,0)({2}S:S$Max$0$0({2}SI:S),Z,0,0)]</tt> <br />
+<tt>S:Lmain$iterA$1$1({2}SI:S),R,0,0,[r0,r1]</tt> <br />
+<tt>S:Lmain$iterB$1$1({2}SI:S),R,0,0,[r4,r5]</tt> <br />
+<tt>S:Lmain$myStruct$1$1({4}STcomplex:S),E,0,0</tt> <br />
+<tt>S:Lmain$iterA$3$3({2}SI:S),R,0,0,[r6,r7]</tt> <br />
+<tt>S:G$IM$0$0({1}SC:U),I,0,0</tt> <br />
+<tt>S:G$main$0$0({2}DF,SV:S),C,0,0</tt> <br />
+<tt>L:G$IM$0$0:90</tt> <br />
+<tt>L:Lmain$myStruct$1$1:8</tt> <br />
+<tt>L:A$vars$64:0</tt> <br />
+<tt>L:A$vars$65:3</tt> <br />
+<tt>L:A$vars$67:B</tt> <br />
+<tt>L:A$vars$69:13</tt> <br />
+<tt>L:A$vars$71:1B</tt> <br />
+<tt>L:A$vars$73:23</tt> <br />
+<tt>L:A$vars$75:2B</tt> <br />
+<tt>L:A$vars$129:33</tt> <br />
+<tt>L:A$vars$131:36</tt> <br />
+<tt>L:A$vars$158:38</tt> <br />
+<tt>L:C$vars.c$10$0$0:38</tt> <br />
+<tt>L:G$main$0$0:38</tt> <br />
+<tt>L:A$vars$159:3A</tt> <br />
+<tt>L:A$vars$163:3C</tt> <br />
+<tt>L:A$vars$164:3D</tt> <br />
+<tt>L:A$vars$165:3E</tt> <br />
+<tt>L:A$vars$166:40</tt> <br />
+<tt>L:A$vars$167:41</tt> <br />
+<tt>L:A$vars$168:43</tt> <br />
+<tt>L:A$vars$170:45</tt> <br />
+<tt>L:A$vars$171:47</tt> <br />
+<tt>L:A$vars$176:4A</tt> <br />
+<tt>L:A$vars$177:4C</tt> <br />
+<tt>L:A$vars$181:4E</tt> <br />
+<tt>L:A$vars$182:4F</tt> <br />
+<tt>L:A$vars$183:50</tt> <br />
+<tt>L:A$vars$184:52</tt> <br />
+<tt>L:A$vars$185:53</tt> <br />
+<tt>L:A$vars$186:55</tt> <br />
+<tt>L:A$vars$191:57</tt> <br />
+<tt>L:A$vars$196:59</tt> <br />
+<tt>L:C$vars.c$20$3$3:59</tt> <br />
+<tt>L:A$vars$197:5B</tt> <br />
+<tt>L:A$vars$198:5D</tt> <br />
+<tt>L:A$vars$200:5E</tt> <br />
+<tt>L:A$vars$201:5F</tt> <br />
+<tt>L:A$vars$202:61</tt> <br />
+<tt>L:A$vars$207:62</tt> <br />
+<tt>L:C$vars.c$21$3$3:62</tt> <br />
+<tt>L:A$vars$208:63</tt> <br />
+<tt>L:A$vars$209:66</tt> <br />
+<tt>L:A$vars$216:67</tt> <br />
+<tt>L:C$vars.c$23$3$3:67</tt> <br />
+<tt>L:A$vars$217:69</tt> <br />
+<tt>L:A$vars$220:6B</tt> <br />
+<tt>L:A$vars$221:6C</tt> <br />
+<tt>L:A$vars$222:6F</tt> <br />
+<tt>L:A$vars$227:70</tt> <br />
+<tt>L:A$vars$228:72</tt> <br />
+<tt>L:A$vars$232:74</tt> <br />
+<tt>L:C$vars.c$25$3$3:74</tt> <br />
+<tt>L:A$vars$238:76</tt> <br />
+<tt>L:C$vars.c$27$3$3:76</tt> <br />
+<tt>L:A$vars$239:77</tt> <br />
+<tt>L:A$vars$240:79</tt> <br />
+<tt>L:A$vars$241:7A</tt> <br />
+<tt>L:A$vars$242:7C</tt> <br />
+<tt>L:A$vars$243:7E</tt> <br />
+<tt>L:A$vars$244:80</tt> <br />
+<tt>L:A$vars$245:83</tt> <br />
+<tt>L:A$vars$248:85</tt> <br />
+<tt>L:A$vars$256:87</tt> <br />
+<tt>L:C$vars.c$28$3$3:87</tt> <br />
+<tt>L:A$vars$257:8A</tt> <br />
+<tt>L:A$vars$263:8D</tt> <br />
+<tt>L:C$vars.c$18$2$2:8D</tt> <br />
+<tt>L:A$vars$264:8E</tt> <br />
+<tt>L:A$vars$265:91</tt> <br />
+<tt>L:A$vars$268:92</tt> <br />
+<tt>L:A$vars$274:94</tt> <br />
+<tt>L:C$vars.c$16$1$1:94</tt> <br />
+<tt>L:A$vars$275:95</tt> <br />
+<tt>L:A$vars$276:98</tt> <br />
+<tt>L:A$vars$278:99</tt> <br />
+<tt>L:A$vars$282:9C</tt> <br />
+<tt>L:C$vars.c$31$1$1:9C</tt> <br />
+<tt>L:XG$main$0$0:9C</tt> <br />
+<tt>L:A$vars$84:A1</tt> <br />
+<tt>L:A$vars$85:A4</tt> <br />
+<tt>L:A$vars$86:A7</tt> <br />
+<tt>L:A$vars$87:A9</tt> <br />
+<tt>L:A$vars$88:AB</tt> <br />
+<tt>L:A$vars$91:AE</tt> <br />
+<tt>L:A$vars$92:B0</tt> <br />
+<tt>L:A$vars$93:B2</tt> <br />
+<tt>L:A$vars$94:B4</tt> <br />
+<tt>L:A$vars$95:B6</tt> <br />
+<tt>L:A$vars$96:B8</tt> <br />
+<tt>L:A$vars$97:B9</tt> <br />
+<tt>L:A$vars$98:BB</tt> <br />
+<tt>L:A$vars$99:BD</tt> <br />
+<tt>L:A$vars$100:BE</tt> <br />
+<tt>L:A$vars$101:C1</tt> <br />
+<tt>L:A$vars$102:C3</tt> <br />
+<tt>L:A$vars$103:C6</tt> <br />
+<tt>L:A$vars$104:C7</tt> <br />
+<tt>L:A$vars$105:C8</tt> <br />
+<tt>L:A$vars$106:C9</tt> <br />
+<tt>L:A$vars$107:CA</tt> <br />
+<tt>L:A$vars$108:CB</tt> <br />
+<tt>L:A$vars$109:CE</tt> <br />
+<tt>L:A$vars$110:D0</tt> <br />
+<tt>L:A$vars$111:D2</tt> <br />
+<tt>L:A$vars$112:D5</tt> <br />
+<tt>L:A$vars$113:D7</tt> <br />
+<tt>L:A$vars$114:DA</tt> <br />
+<tt>L:A$vars$118:DD</tt>
