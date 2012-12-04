@@ -1,0 +1,3220 @@
+For pic device libraries and header files which are derived from Microchip header (.inc) and linker script (.lkr) files Microchip requires that "The header files should state that they are only to be used with authentic Microchip devices" which makes them incompatible with the GPL. Pic device libraries and header files are located at non-free/lib and non-free/include directories respectively. Sdcc should be run with the --use-non-free command line option in order to include
+non-free header files and libraries.
+
+{| border=1 class="simple"
+! '''File''' 
+! '''Author''' 
+! '''Old<br>license''' 
+! '''Can change<br>license to<br>GPL+LE''' 
+! '''License<br>changed to<br>GPL+LE''' 
+! '''Comment''' 
+|- 
+|  '''include''' 
+|  ----- 
+|  ----- 
+|  ----- 
+|  ----- 
+|  ----- 
+|- 
+|  ./include/pic16/adc.h 
+|  Vangelis Rokas 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./include/pic16/ctype.h 
+|  Sandeep Dutta 
+|  GPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./include/pic16/delay.h 
+|  Vangelis Rokas 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./include/pic16/errno.h 
+|  Jesus Calvino-Fraga 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./include/pic16/float.h 
+|  Sandeep Dutta 
+|  GPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./include/pic16/gstack.h 
+|  Vangelis Rokas 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./include/pic16/i2c.h 
+|  Vangelis Rokas 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./include/pic16/limits.h 
+|  Sandeep Dutta 
+|  GPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./include/pic16/malloc.h 
+|  Vangelis Rokas 
+|  GPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./include/pic16/math.h 
+|  Jesus Calvino-Fraga 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./include/pic16/p18fxxx.inc 
+|  Vangelis Rokas 
+|  None 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./include/pic16/sdcc-lib.h 
+|  Vangelis Rokas 
+|  None 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./include/pic16/signal.h 
+|  Vangelis Rokas 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./include/pic16/stdarg.h 
+|  Sandeep Dutta 
+|  GPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./include/pic16/stddef.h 
+|  Maarten Brock 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./include/pic16/stdint.h 
+|  Maarten Brock 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./include/pic16/stdio.h 
+|  Sandeep Dutta 
+|  GPL+LE 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./include/pic16/stdlib.h 
+|  Sandeep Dutta 
+|  GPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./include/pic16/string.h 
+|  Sandeep Dutta 
+|  GPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./include/pic16/usart.h 
+|  Vangelis Rokas 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./include/pic16/pic18f2220.h 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./include/pic16/pic18f242.h 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./include/pic16/pic18f2682.h 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./include/pic16/pic18f8622.h 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./include/pic16/pic18f66j60.h 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./include/pic16/pic18f4450.h 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./include/pic16/pic18f8585.h 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./include/pic16/pic18f2455.h 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./include/pic16/pic18f67j50.h 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./include/pic16/pic18f25j50.h 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./include/pic16/pic18f4585.h 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./include/pic16/pic18f26j50.h 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./include/pic16/pic18f6720.h 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./include/pic16/pic18f6627.h 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./include/pic16/pic18f2450.h 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./include/pic16/pic18f8680.h 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./include/pic16/pic18f45j50.h 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./include/pic16/pic18f8720.h 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./include/pic16/pic18f66j65.h 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./include/pic16/pic18f86j60.h 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./include/pic16/pic18f24j50.h 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./include/pic16/pic18f1220.h 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./include/pic16/pic18f4221.h 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./include/pic16/pic18f24j10.h 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./include/pic16/pic18fregs.h 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./include/pic16/pic18f6622.h 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./include/pic16/pic18f96j60.h 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./include/pic16/pic18f4420.h 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./include/pic16/pic18f6585.h 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./include/pic16/pic18f86j65.h 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./include/pic16/pic18f2515.h 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./include/pic16/pic18f4620.h 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./include/pic16/pic18f4220.h 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./include/pic16/pic18f6520.h 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./include/pic16/pic18f4523.h 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./include/pic16/pic18f452.h 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./include/pic16/pic18f4320.h 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./include/pic16/pic18f45j10.h 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./include/pic16/pic18f2525.h 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./include/pic16/pic18f97j60.h 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./include/pic16/pic18f44j10.h 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./include/pic16/pic18f8527.h 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./include/pic16/pic18f2510.h 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./include/pic16/pic18f6680.h 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./include/pic16/pic18f2480.h 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./include/pic16/pic18f4423.h 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./include/pic16/pic18f2221.h 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./include/pic16/pic18f86j50.h 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./include/pic16/pic18f8627.h 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./include/pic16/pic18f66j55.h 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./include/pic16/pic18f2610.h 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./include/pic16/pic18f25k20.h 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./include/pic16/pic18f65j50.h 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./include/pic16/pic18f25j10.h 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./include/pic16/pic18f458.h 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./include/pic16/pic18f6620.h 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./include/pic16/pic18f2410.h 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./include/pic16/pic18f26k20.h 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./include/pic16/pic18f23k20.h 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./include/pic16/pic18f442.h 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./include/pic16/pic18f2331.h 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./include/pic16/pic18f2580.h 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./include/pic16/pic18f85j50.h 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./include/pic16/pic18f87j60.h 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./include/pic16/pic18f4515.h 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./include/pic16/pic18f8722.h 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./include/pic16/pic18f67j60.h 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./include/pic16/pic18f1320.h 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./include/pic16/pic18f2520.h 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./include/pic16/pic18f448.h 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./include/pic16/pic18f4580.h 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./include/pic16/pic18f2320.h 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./include/pic16/pic18f2523.h 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./include/pic16/pic18f8520.h 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./include/pic16/pic18f2685.h 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./include/pic16/pic18f13k50.h 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./include/pic16/pic18f96j65.h 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./include/pic16/pic18f4321.h 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./include/pic16/pic18f4431.h 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./include/pic16/pic18f45k20.h 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./include/pic16/pic18f14k50.h 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./include/pic16/pic18f2680.h 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./include/pic16/pic18f87j50.h 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./include/pic16/pic18f4525.h 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./include/pic16/pic18f4510.h 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./include/pic16/pic18f2620.h 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./include/pic16/pic18f4682.h 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./include/pic16/pic18f4610.h 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./include/pic16/pic18f46j50.h 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./include/pic16/pic18f44j50.h 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./include/pic16/pic18f44k20.h 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./include/pic16/pic18f4410.h 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./include/pic16/pic18f4455.h 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./include/pic16/pic18f4680.h 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./include/pic16/pic18f4480.h 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./include/pic16/pic18f2423.h 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./include/pic16/pic18f46k20.h 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./include/pic16/pic18f86j55.h 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./include/pic16/pic18f8620.h 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./include/pic16/pic18f2321.h 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./include/pic16/pic18f24k20.h 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./include/pic16/pic18f2550.h 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./include/pic16/pic18f258.h 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./include/pic16/pic18f6527.h 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./include/pic16/pic18f2585.h 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./include/pic16/pic18f2420.h 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./include/pic16/pic18f4331.h 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./include/pic16/pic18f252.h 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./include/pic16/pic18f4550.h 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./include/pic16/pic18f2431.h 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./include/pic16/pic18f248.h 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./include/pic16/pic18f6722.h 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./include/pic16/pic18f4685.h 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./include/pic16/pic18f4520.h 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./include/pic16/pic18f66j50.h 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./include/pic16/pic18f43k20.h 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./include/asm/pic16/features.h 
+|  Vangelis Rokas 
+|  None 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./include/pic16/pic16devices.txt 
+|  Raphael Neider 
+|  GPL 
+|   
+|   
+|  This file is not a part of sdcc library 
+|- 
+|  '''lib''' 
+|  ----- 
+|  ----- 
+|  ----- 
+|  ----- 
+|  ----- 
+|- 
+|  ./lib/pic16/debug/gstack/gstack.c 
+|  Vangelis Rokas 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libc/ctype/iscntrl.c 
+|  Sandeep Dutta  
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libc/ctype/isdigit.c 
+|  Sandeep Dutta  
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libc/ctype/isgraph.c 
+|  Sandeep Dutta  
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libc/ctype/islower.c 
+|  Sandeep Dutta  
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libc/ctype/isprint.c 
+|  Sandeep Dutta  
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libc/ctype/ispunct.c 
+|  Sandeep Dutta  
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libc/ctype/isspace.c 
+|  Sandeep Dutta  
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libc/ctype/isupper.c 
+|  Sandeep Dutta  
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libc/ctype/isxdigit.c 
+|  Sandeep Dutta  
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libc/delay/delay100ktcy.S 
+|  Vangelis Rokas 
+|  None 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libc/delay/delay100tcy.S 
+|  Vangelis Rokas 
+|  None 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libc/delay/delay10ktcy.S 
+|  Vangelis Rokas 
+|  None 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libc/delay/delay10tcy.S 
+|  Vangelis Rokas 
+|  None 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libc/delay/delay1ktcy.S 
+|  Vangelis Rokas 
+|  None 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libc/delay/delay1mtcy.S 
+|  Vangelis Rokas 
+|  None 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libc/stdio/fprintf.c 
+|  Vangelis Rokas 
+|  LGPL+LE 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libc/stdio/printf.c 
+|  Vangelis Rokas 
+|  LGPL+LE 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libc/stdio/printf_small.c 
+|  Sandeep Dutta 
+|  LGPL+LE 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libc/stdio/printf_tiny.c 
+|  Sandeep Dutta 
+|  LGPL+LE 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libc/stdio/putchar.c 
+|  Vangelis Rokas 
+|  LGPL+LE 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libc/stdio/sprintf.c 
+|  Vangelis Rokas 
+|  LGPL+LE 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libc/stdio/streams.c 
+|  Vangelis Rokas 
+|  LGPL+LE 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libc/stdio/strmgpsim.c 
+|  Vangelis Rokas 
+|  LGPL+LE 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libc/stdio/strmmssp.c 
+|  Vangelis Rokas 
+|  LGPL+LE 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libc/stdio/strmputchar.c 
+|  Vangelis Rokas 
+|  LGPL+LE 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libc/stdio/strmusart.c 
+|  Vangelis Rokas 
+|  LGPL+LE 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libc/stdio/vfprintf.c 
+|  Sandeep Dutta 
+|  LGPL+LE 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libc/stdio/vprintf.c 
+|  Vangelis Rokas 
+|  LGPL+LE 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libc/stdio/vsprintf.c 
+|  Vangelis Rokas 
+|  LGPL+LE 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libc/stdlib/atof.c 
+|  Jesus Calvino-Fraga 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libc/stdlib/atoi.c 
+|  Sandeep Dutta 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libc/stdlib/atol.c 
+|  Sandeep Dutta 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libc/stdlib/calloc.c 
+|  Vangelis Rokas 
+|  GPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libc/stdlib/crc16.c 
+|  Vangelis Rokas 
+|  GPL+LE 
+|   
+|   
+|   
+|- 
+|  ./lib/pic16/libc/stdlib/free.c 
+|  Vangelis Rokas 
+|  GPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libc/stdlib/g_ftoa.S 
+|  George Gallant 
+|  None 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libc/stdlib/itoa.c 
+|  Raphael Neider 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libc/stdlib/ltoa.c 
+|  Bela Torok 
+|  None 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libc/stdlib/malloc.c 
+|  Vangelis Rokas 
+|  GPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libc/stdlib/memfree.c 
+|  Vangelis Rokas 
+|  GPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libc/stdlib/memfreemax.c 
+|  Vangelis Rokas 
+|  GPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libc/stdlib/memmisc.c 
+|  Vangelis Rokas 
+|  GPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libc/stdlib/rand.c 
+|  Vangelis Rokas 
+|  GPL+LE 
+|   
+|   
+|   
+|- 
+|  ./lib/pic16/libc/stdlib/realloc.c 
+|  Vangelis Rokas 
+|  BSD 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libc/stdlib/x_ftoa.c 
+|  Vangelis Rokas 
+|  GPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libc/string/memccpy.c 
+|  Sandeep Dutta, Vangelis Rokas 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libc/string/memchr.c 
+|  Sandeep Dutta, Vangelis Rokas 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libc/string/memchrpgm.c 
+|  Sandeep Dutta, Vangelis Rokas 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libc/string/memchrram.c 
+|  Sandeep Dutta, Vangelis Rokas 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libc/string/memcmp.c 
+|  Sandeep Dutta 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libc/string/memcpy.c 
+|  Sandeep Dutta 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libc/string/memcpypgm2ram.c 
+|  Sandeep Dutta 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libc/string/memcpyram2ram.c 
+|  Sandeep Dutta 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libc/string/memmove.c 
+|  Sandeep Dutta 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libc/string/memrchr.c 
+|  Sandeep Dutta, Vangelis Rokas 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libc/string/memset.c 
+|  Sandeep Dutta 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libc/string/strcat.c 
+|  Sandeep Dutta 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libc/string/strchr.c 
+|  Sandeep Dutta 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libc/string/strcmp.c 
+|  Sandeep Dutta 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libc/string/strcpy.c 
+|  Sandeep Dutta 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libc/string/strcspn.c 
+|  Sandeep Dutta 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libc/string/strlen.c 
+|  Sandeep Dutta 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libc/string/strlwr.c 
+|  Vangelis Rokas 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libc/string/strncat.c 
+|  Sandeep Dutta 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libc/string/strncmp.c 
+|  Sandeep Dutta 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libc/string/strncpy.c 
+|  Sandeep Dutta 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libc/string/strpbrk.c 
+|  Sandeep Dutta 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libc/string/strrchr.c 
+|  Sandeep Dutta 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libc/string/strspn.c 
+|  Sandeep Dutta 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libc/string/strstr.c 
+|  Sandeep Dutta 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libc/string/strtok.c 
+|  Sandeep Dutta 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libc/string/strupr.c 
+|  Sandeep Dutta 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libc/utils/cnvfrac.S 
+|  Vangelis Rokas 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libc/utils/cnvint.S 
+|  Vangelis Rokas 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libc/utils/cvtdec.S 
+|  George Gallant 
+|  None 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libdev/pic18f4331.c 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./lib/pic16/libdev/pic18f2682.c 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./lib/pic16/libdev/pic18f45j50.c 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./lib/pic16/libdev/pic18f8527.c 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./lib/pic16/libdev/pic18f4480.c 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./lib/pic16/libdev/pic18f4585.c 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./lib/pic16/libdev/pic18f2510.c 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./lib/pic16/libdev/pic18f25j50.c 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./lib/pic16/libdev/pic18f24k20.c 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./lib/pic16/libdev/pic18f4520.c 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./lib/pic16/libdev/pic18f4423.c 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./lib/pic16/libdev/pic18f85j50.c 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./lib/pic16/libdev/pic18f4431.c 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./lib/pic16/libdev/pic18f2423.c 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./lib/pic16/libdev/pic18f2685.c 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./lib/pic16/libdev/pic18f6720.c 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./lib/pic16/libdev/pic18f96j65.c 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./lib/pic16/libdev/pic18f2455.c 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./lib/pic16/libdev/pic18f448.c 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./lib/pic16/libdev/pic18f45k20.c 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./lib/pic16/libdev/pic18f2331.c 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./lib/pic16/libdev/pic18f2321.c 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./lib/pic16/libdev/pic18f4550.c 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./lib/pic16/libdev/pic18f2550.c 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./lib/pic16/libdev/pic18f458.c 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./lib/pic16/libdev/pic18f8720.c 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./lib/pic16/libdev/pic18f6680.c 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./lib/pic16/libdev/pic18f2320.c 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./lib/pic16/libdev/pic18f2410.c 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./lib/pic16/libdev/pic18f2525.c 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./lib/pic16/libdev/pic18f6520.c 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./lib/pic16/libdev/pic18f86j55.c 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./lib/pic16/libdev/pic18f2221.c 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./lib/pic16/libdev/pic18f46j50.c 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./lib/pic16/libdev/pic18f44j50.c 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./lib/pic16/libdev/pic18f4680.c 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./lib/pic16/libdev/pic18f26j50.c 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./lib/pic16/libdev/pic18f4320.c 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./lib/pic16/libdev/pic18f86j60.c 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./lib/pic16/libdev/pic18f6622.c 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./lib/pic16/libdev/pic18f23k20.c 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./lib/pic16/libdev/pic18f25k20.c 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./lib/pic16/libdev/pic18f44k20.c 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./lib/pic16/libdev/pic18f67j50.c 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./lib/pic16/libdev/pic18f67j60.c 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./lib/pic16/libdev/pic18f4410.c 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./lib/pic16/libdev/pic18f4525.c 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./lib/pic16/libdev/pic18f66j65.c 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./lib/pic16/libdev/pic18f8620.c 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./lib/pic16/libdev/pic18f4221.c 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./lib/pic16/libdev/pic18f87j60.c 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./lib/pic16/libdev/pic18f4450.c 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./lib/pic16/libdev/pic18f13k50.c 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./lib/pic16/libdev/pic18f2220.c 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./lib/pic16/libdev/pic18f2480.c 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./lib/pic16/libdev/pic18f4682.c 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./lib/pic16/libdev/pic18f14k50.c 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./lib/pic16/libdev/pic18f258.c 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./lib/pic16/libdev/pic18f86j65.c 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./lib/pic16/libdev/pic18f2431.c 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./lib/pic16/libdev/pic18f6627.c 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./lib/pic16/libdev/pic18f2680.c 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./lib/pic16/libdev/pic18f45j10.c 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./lib/pic16/libdev/pic18f8627.c 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./lib/pic16/libdev/pic18f87j50.c 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./lib/pic16/libdev/pic18f8520.c 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./lib/pic16/libdev/pic18f66j50.c 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./lib/pic16/libdev/pic18f46k20.c 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./lib/pic16/libdev/pic18f2620.c 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./lib/pic16/libdev/pic18f4420.c 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./lib/pic16/libdev/pic18f252.c 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./lib/pic16/libdev/pic18f2450.c 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./lib/pic16/libdev/pic18f8622.c 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./lib/pic16/libdev/pic18f26k20.c 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./lib/pic16/libdev/pic18f1220.c 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./lib/pic16/libdev/pic18f43k20.c 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./lib/pic16/libdev/pic18f24j10.c 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./lib/pic16/libdev/pic18f8722.c 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./lib/pic16/libdev/pic18f66j55.c 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./lib/pic16/libdev/pic18f25j10.c 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./lib/pic16/libdev/pic18f2520.c 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./lib/pic16/libdev/pic18f8680.c 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./lib/pic16/libdev/pic18f4220.c 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./lib/pic16/libdev/pic18f248.c 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./lib/pic16/libdev/pic18f2523.c 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./lib/pic16/libdev/pic18f4515.c 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./lib/pic16/libdev/pic18f4580.c 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./lib/pic16/libdev/pic18f44j10.c 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./lib/pic16/libdev/pic18f6527.c 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./lib/pic16/libdev/pic18f452.c 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./lib/pic16/libdev/pic18f4510.c 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./lib/pic16/libdev/pic18f242.c 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./lib/pic16/libdev/pic18f2515.c 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./lib/pic16/libdev/pic18f4321.c 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./lib/pic16/libdev/pic18f6585.c 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./lib/pic16/libdev/pic18f4685.c 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./lib/pic16/libdev/pic18f2610.c 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./lib/pic16/libdev/pic18f4620.c 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./lib/pic16/libdev/pic18f2420.c 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./lib/pic16/libdev/pic18f65j50.c 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./lib/pic16/libdev/pic18f2585.c 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./lib/pic16/libdev/pic18f96j60.c 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./lib/pic16/libdev/pic18f8585.c 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./lib/pic16/libdev/pic18f4455.c 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./lib/pic16/libdev/pic18f97j60.c 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./lib/pic16/libdev/pic18f2580.c 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./lib/pic16/libdev/pic18f6620.c 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./lib/pic16/libdev/pic18f4523.c 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./lib/pic16/libdev/pic18f66j60.c 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./lib/pic16/libdev/pic18f86j50.c 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./lib/pic16/libdev/pic18f1320.c 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./lib/pic16/libdev/pic18f442.c 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./lib/pic16/libdev/pic18f4610.c 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./lib/pic16/libdev/pic18f6722.c 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./lib/pic16/libdev/pic18f24j50.c 
+|   
+|   
+|   
+|   
+|   
+|- 
+|  ./lib/pic16/libio/dummy.c 
+|   
+|   
+|   
+|   
+|   
+|}
+
+
+{| border=1 class="simple"
+! ./lib/pic16/libio/adc/adcbusy.c 
+! Vangelis Rokas 
+! LGPL 
+! Yes 
+! Yes 
+!  
+|- 
+|  ./lib/pic16/libio/adc/adcclose.c 
+|  Vangelis Rokas 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libio/adc/adcconv.c 
+|  Vangelis Rokas 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libio/adc/adcopen.c 
+|  Vangelis Rokas 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libio/adc/adcread.c 
+|  Vangelis Rokas 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libio/adc/adcsetch.c 
+|  Vangelis Rokas 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libio/i2c/i2cack.c 
+|  Vangelis Rokas 
+|  None 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libio/i2c/i2cclose.c 
+|  Vangelis Rokas 
+|  None 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libio/i2c/i2cdrdy.c 
+|  Vangelis Rokas 
+|  None 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libio/i2c/i2cidle.c 
+|  Vangelis Rokas 
+|  None 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libio/i2c/i2cnack.c 
+|  Vangelis Rokas 
+|  None 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libio/i2c/i2copen.c 
+|  Vangelis Rokas 
+|  None 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libio/i2c/i2creadc.c 
+|  Vangelis Rokas 
+|  None 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libio/i2c/i2creads.c 
+|  Vangelis Rokas 
+|  None 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libio/i2c/i2crestart.c 
+|  Vangelis Rokas 
+|  None 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libio/i2c/i2cstart.c 
+|  Vangelis Rokas 
+|  None 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libio/i2c/i2cstop.c 
+|  Vangelis Rokas 
+|  None 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libio/i2c/i2cwritec.c 
+|  Vangelis Rokas 
+|  None 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libio/i2c/i2cwrites.c 
+|  Vangelis Rokas 
+|  None 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libio/usart/ubaud.c 
+|  Vangelis Rokas 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libio/usart/ubusy.c 
+|  Vangelis Rokas 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libio/usart/uclose.c 
+|  Vangelis Rokas 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libio/usart/udrdy.c 
+|  Vangelis Rokas 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libio/usart/ugetc.c 
+|  Vangelis Rokas 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libio/usart/ugets.c 
+|  Vangelis Rokas 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libio/usart/uopen.c 
+|  Vangelis Rokas 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libio/usart/uputc.c 
+|  Vangelis Rokas 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libio/usart/uputs.c 
+|  Vangelis Rokas 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libio/usart/usartd.c 
+|  Vangelis Rokas 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libm/acosf.c 
+|  Jesus Calvino-Fraga 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libm/asincosf.c 
+|  Jesus Calvino-Fraga 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libm/asinf.c 
+|  Jesus Calvino-Fraga 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libm/atan2f.c 
+|  Jesus Calvino-Fraga 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libm/atanf.c 
+|  Jesus Calvino-Fraga 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libm/ceilf.c 
+|  Jesus Calvino-Fraga 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libm/cosf.c 
+|  Jesus Calvino-Fraga 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libm/coshf.c 
+|  Jesus Calvino-Fraga 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libm/cotf.c 
+|  Jesus Calvino-Fraga 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libm/errno.c 
+|  Vangelis Rokas 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libm/expf.c 
+|  Jesus Calvino-Fraga 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libm/fabsf.c 
+|  Jesus Calvino-Fraga 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libm/floorf.c 
+|  Jesus Calvino-Fraga 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libm/frexpf.c 
+|  Jesus Calvino-Fraga 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libm/ldexpf.c 
+|  Jesus Calvino-Fraga 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libm/log10f.c 
+|  Jesus Calvino-Fraga 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libm/logf.c 
+|  Jesus Calvino-Fraga 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libm/modff.c 
+|  Jesus Calvino-Fraga 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libm/powf.c 
+|  Jesus Calvino-Fraga 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libm/sincoshf.c 
+|  Jesus Calvino-Fraga 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libm/sinf.c 
+|  Jesus Calvino-Fraga 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libm/sinhf.c 
+|   Jesus Calvino-Fraga 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libm/sqrtf.c 
+|  Jesus Calvino-Fraga 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libm/tancotf.c 
+|  Jesus Calvino-Fraga 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libm/tanf.c 
+|  Jesus Calvino-Fraga 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libm/tanhf.c 
+|  Jesus Calvino-Fraga 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libsdcc/char/divschar.c 
+|  Sandeep Dutta 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libsdcc/char/divuchar.c 
+|  Jean-Louis Vern 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libsdcc/char/modschar.c 
+|  Sandeep Dutta 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libsdcc/char/moduchar.c 
+|  Sandeep Dutta 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libsdcc/fixed16x16/fps16x16_add.c 
+|  Raphael Neider 
+|  None 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libsdcc/fixed16x16/fps16x16_div.c 
+|  Raphael Neider 
+|  None 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libsdcc/fixed16x16/fps16x16_eq.c 
+|  Raphael Neider 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libsdcc/fixed16x16/fps16x16_gt.c 
+|  Raphael Neider 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libsdcc/fixed16x16/fps16x16_gteq.c 
+|  Raphael Neider 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libsdcc/fixed16x16/fps16x16_lt.c 
+|  Raphael Neider 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libsdcc/fixed16x16/fps16x16_lteq.c 
+|  Raphael Neider 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libsdcc/fixed16x16/fps16x16_mul.c 
+|  Raphael Neider 
+|  None 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libsdcc/fixed16x16/fps16x16_neq.c 
+|  Raphael Neider 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libsdcc/fixed16x16/fps16x16_sub.c 
+|  Raphael Neider 
+|  None 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libsdcc/fixed16x16/fps16x162schar.S 
+|  Vangelis Rokas 
+|  None 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libsdcc/fixed16x16/fps16x162sfloat.c 
+|  Raphael Neider 
+|  None 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libsdcc/fixed16x16/fps16x162sint.S 
+|  Vangelis Rokas 
+|  None 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libsdcc/fixed16x16/fps16x162slong.S 
+|  Vangelis Rokas 
+|  None 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libsdcc/fixed16x16/fps16x162uchar.S 
+|  Vangelis Rokas 
+|  None 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libsdcc/fixed16x16/fps16x162uint.S 
+|  Vangelis Rokas 
+|  None 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libsdcc/fixed16x16/fps16x162ulong.S 
+|  Vangelis Rokas 
+|  None 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libsdcc/fixed16x16/schar2fps16x16.S 
+|  Vangelis Rokas 
+|  None 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libsdcc/fixed16x16/sint2fps16x16.S 
+|  Vangelis Rokas 
+|  None 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libsdcc/fixed16x16/slong2fps16x16.S 
+|  Vangelis Rokas 
+|  None 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libsdcc/fixed16x16/uchar2fps16x16.S 
+|  Vangelis Rokas 
+|  None 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libsdcc/fixed16x16/uint2fps16x16.S 
+|  Vangelis Rokas 
+|  None 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libsdcc/fixed16x16/ulong2fps16x16.S 
+|  Vangelis Rokas 
+|  None 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libsdcc/float/fs2schar.c 
+|  Vangelis Rokas 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libsdcc/float/fs2sint.c 
+|  Vangelis Rokas 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libsdcc/float/fs2slong.c 
+|  Vangelis Rokas 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libsdcc/float/fs2uchar.c 
+|  Vangelis Rokas 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libsdcc/float/fs2uint.c 
+|  Vangelis Rokas 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libsdcc/float/fs2ulong.c 
+|  Pipeline Associates, Inc 
+|  None 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libsdcc/float/fsadd.c 
+|  Pipeline Associates, Inc 
+|  None 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libsdcc/float/fsdiv.c 
+|  Pipeline Associates, Inc 
+|  None 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libsdcc/float/fseq.c 
+|  Pipeline Associates, Inc 
+|  None 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libsdcc/float/fsgt.c 
+|  Pipeline Associates, Inc 
+|  None 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libsdcc/float/fslt.c 
+|  Pipeline Associates, Inc 
+|  None 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libsdcc/float/fsmul.c 
+|  Pipeline Associates, Inc 
+|  None 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libsdcc/float/fsneq.c 
+|  Pipeline Associates, Inc 
+|  None 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libsdcc/float/fssub.c 
+|  Pipeline Associates, Inc 
+|  None 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libsdcc/float/schar2fs.c 
+|  Vangelis Rokas 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libsdcc/float/sint2fs.c 
+|  Vangelis Rokas 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libsdcc/float/slong2fs.c 
+|  Vangelis Rokas 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libsdcc/float/uchar2fs.c 
+|  Vangelis Rokas 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libsdcc/float/uint2fs.c 
+|  Vangelis Rokas 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libsdcc/float/ulong2fs.c 
+|  Pipeline Associates, Inc 
+|  None 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libsdcc/gptr/gptrget1.c 
+|  Sandeep Dutta 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libsdcc/gptr/gptrget2.c 
+|  Sandeep Dutta 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libsdcc/gptr/gptrget3.c 
+|  Sandeep Dutta 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libsdcc/gptr/gptrget4.c 
+|  Sandeep Dutta 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libsdcc/gptr/gptrput1.c 
+|  Sandeep Dutta 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libsdcc/gptr/gptrput2.c 
+|  Sandeep Dutta 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libsdcc/gptr/gptrput3.c 
+|  Sandeep Dutta 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libsdcc/gptr/gptrput4.c 
+|  Sandeep Dutta 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libsdcc/int/divsint.c 
+|  Sandeep Dutta 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libsdcc/int/divuint.c 
+|  Jean-Louis Vern 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libsdcc/int/moduint.c 
+|  Sandeep Dutta 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libsdcc/int/modsint.c 
+|  Sandeep Dutta 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libsdcc/int/mulint.c 
+|  Sandeep Dutta 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libsdcc/long/divslong.c 
+|  Sandeep Dutta 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libsdcc/long/divulong.c 
+|  Jean-Louis Vern 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libsdcc/long/modslong.c 
+|  Sandeep Dutta 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libsdcc/long/modulong.c 
+|  Sandeep Dutta 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libsdcc/long/mullong.c 
+|  Sandeep Dutta, Jean-Louis Vern 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libsdcc/lregs/lrrest.c 
+|  Vangelis Rokas 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libsdcc/lregs/lrst.c 
+|  Vangelis Rokas 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/libsdcc/stack/stack.S 
+|  Vangelis Rokas 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/startup/crt0.c 
+|  Vangelis Rokas 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/startup/crt0i.c 
+|  Vangelis Rokas 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/pic16/startup/crt0iz.c 
+|  Vangelis Rokas 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|}
