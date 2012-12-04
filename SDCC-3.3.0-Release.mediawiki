@@ -1,0 +1,252 @@
+== SDCC 3.3.0 Release schedule ==
+
+{| border=1 class="simple"
+! '''Delivery''' 
+! '''Planned date''' 
+! '''Actual date'''
+|- 
+|  SDCC 3.3.0 RC1 
+|   
+|   
+|- 
+|  SDCC 3.3.0 RC2 
+|   
+|   
+|- 
+|  SDCC 3.3.0 Release 
+|   
+|   
+|}
+
+
+'''See the [[SDCC 3.3.0 Release Plan]].'''
+
+== SDCC 3.3.0 Tasks ==
+
+If you think there is a functionality that should be included or a bug that needs to be fixed in the SDCC 3.3.0 release, please submit it to the Feature Requests at http://sourceforge.net/tracker/?group_id=599&atid=350599 or Bugs at http://sourceforge.net/tracker/?group_id=599&atid=100599 and copy Request ID and Summary fields to the following table, where:
+
+{| border=1 class="simple"
+! '''Request ID:''' 
+! Request ID from Feature Requests or Bugs
+|- 
+|  '''Summary:''' 
+|  Summary from Feature Requests or Bugs
+|- 
+|  '''Proposed by:''' 
+|  Who proposed the feature or bug fix
+|- 
+|  '''Time:''' 
+|  Estimate of the implementation time
+|- 
+|  '''Developer:''' 
+|  Who will implement the feature or bug fix
+|- 
+|  '''Status:''' 
+|  Current status
+|}
+
+
+<br>
+
+{| border=1 class="simple"
+! '''Request ID''' 
+! '''Summary''' 
+! '''Proposed by''' 
+! '''Time''' 
+! '''Developer''' 
+! '''Status''' 
+|- 
+|  [https://sourceforge.net/tracker/?func=detail&aid=2870755&group_id=599&atid=350599 2870755] 
+|  Accessing the stack 
+|  spth 
+|   
+|   
+|    
+|- 
+|   
+|  sdas merge with asxxxx 5.0 
+|  borutr 
+|  quite some 
+|  borutr 
+|   
+|- 
+|  [https://sourceforge.net/tracker/?func=detail&aid=2933889&group_id=599&atid=100599 2933889] 
+|  _Bool won't work in structs 
+|  spth 
+|   
+|  spth 
+|  QUASIDONE 
+|- 
+|  [https://sourceforge.net/tracker/?func=detail&aid=1710546&group_id=599&atid=350599 1710546] 
+|  struct: aggregate assignment 
+|  spth 
+|  
+|  
+|    
+|- 
+|  [https://sourceforge.net/tracker/?func=detail&aid=674638&group_id=599&atid=350599 674638] 
+|  structures cannot be passed as function parameters 
+|  spth 
+|  
+|  
+|   
+|- 
+|  [https://sourceforge.net/tracker/?func=detail&aid=3400613&group_id=599&atid=100599 3400613] 
+|  Performance and code size regression 
+|  spth 
+|  
+|  spth 
+|  DONE 
+|- 
+|  [https://sourceforge.net/tracker/?func=detail&aid=3326880&group_id=599&atid=350599 3326880] 
+|  float classification macros 
+|  spth 
+|  
+|  
+|    
+|- 
+|  [https://sourceforge.net/tracker/?func=detail&aid=3486540&group_id=599&atid=100599 3486540] 
+|  gcc-torture-execute-pr38212 fails 
+|  spth 
+|  
+|  
+|    
+|- 
+|  [https://sourceforge.net/tracker/?func=detail&aid=3486535&group_id=599&atid=100599 3486535] 
+|  gcc-torture-execute-pr20466-1 fails 
+|  spth 
+|  
+|  
+|    
+|- 
+|  [https://sourceforge.net/tracker/?func=detail&aid=3502632&group_id=599&atid=100599 3502632] 
+|  gcc-torture-execute-20010224-1 fails for z80-related 
+|  spth 
+|  
+|  
+|    
+|- 
+|  [https://sourceforge.net/tracker/?func=detail&aid=3502631&group_id=599&atid=100599 3502631] 
+|  gcc-torture-execute-20030408-1 fails for auto variables on s 
+|  spth 
+|  
+|  
+|    
+|- 
+|  [https://sourceforge.net/tracker/?func=detail&aid=3513256&group_id=599&atid=100599 3513256] 
+|  long long integer constants 
+|  spth 
+|  
+|  
+|    
+|- 
+|  [https://sourceforge.net/tracker/?func=detail&aid=3486538&group_id=599&atid=100599 3486538] 
+|  gcc-torture-execute-pr28982a fails on r2k 
+|  spth 
+|  
+|  
+|    
+|- 
+|  [https://sourceforge.net/tracker/?func=detail&aid=3531687&group_id=599&atid=100599 3531687] 
+|  Comparisons between bool and char broken 
+|  spth 
+|  
+|  maarten 
+|  DONE 
+|- 
+|  [https://sourceforge.net/tracker/?func=detail&aid=3539508&group_id=599&atid=100599 3539508] 
+|  Non-literal pointer expression treated as literal 
+|  spth 
+|  
+|  epetrich 
+|  DONE 
+|- 
+|  [https://sourceforge.net/tracker/?func=detail&aid=3537338&group_id=599&atid=100599 3537338] 
+|  Error 9 FATAL Compiler Internal Error 
+|  spth 
+|  
+|  epetrich 
+|  DONE 
+|- 
+|  [https://sourceforge.net/tracker/?func=detail&aid=3537139&group_id=599&atid=100599 3537139] 
+|  Wrong type in argument 
+|  spth 
+|  
+|  epetrich 
+|  DONE 
+|- 
+|  [https://sourceforge.net/tracker/?func=detail&aid=3525464&group_id=599&atid=350599 3525464] 
+|  lospre 
+|  spth 
+|  
+|  spth 
+|  DONE 
+|- 
+|  [https://sourceforge.net/tracker/?func=detail&aid=3540054&group_id=599&atid=100599 3540054] 
+|  Compiler error with string initializer constants 
+|  spth 
+|  
+|  
+|    
+|- 
+|  [https://sourceforge.net/tracker/?func=detail&aid=3289630&group_id=599&atid=350599 3289630] 
+|  variable length arrays 
+|  spth 
+|  
+|  
+|    
+|- 
+|  [https://sourceforge.net/tracker/?func=detail&aid=3495899&group_id=599&atid=100599 3495899] 
+|  CSE ignores pointer aliasing problems. 
+|  spth 
+|  
+|  
+|    
+|- 
+|  [https://sourceforge.net/tracker/?func=detail&aid=3512525&group_id=599&atid=100599 3512525] 
+|  Macros in float.h 
+|  spth 
+|  
+|  
+|    
+|- 
+|  [https://sourceforge.net/tracker/?func=detail&aid=3575227&group_id=599&atid=100599 3575227] 
+|  Initialized data stored twice in the output (string lit.) 
+|  spth 
+|  
+|  
+|    
+|- 
+|  [https://sourceforge.net/tracker/?func=detail&aid=3513308&group_id=599&atid=100599 3513308] 
+|  Wrong variable used due to deferred symbol binding 
+|  spth 
+|  
+|  
+|    
+|- 
+|  [https://sourceforge.net/tracker/?func=detail&aid=3573141&group_id=599&atid=350599 3573141] 
+|  Handle static vars like global ones in initialization 
+|  spth 
+|  
+|  
+|    
+|- 
+|  [https://sourceforge.net/tracker/?func=detail&aid=3577669&group_id=599&atid=100599 3577669] 
+|  Broken compile-time int division (gcc-torture-execute-20021) 
+|  spth 
+|  
+|  epetrich 
+|  DONE 
+|}
+
+
+== SDCC 3.3.0 Feature List ==
+
+There is always a problem to create a list of new features when a new SDCC release is announced. The following list is an attempt to create such a list "on the fly". Every time a new feature which is visible or interesting for the SDCC users is implemented, it should be added to the following list.
+
+*Many small improvements in code generation for the z80-related ports - merged smallopts branch
+*lospre (currently enabled for z80-related and hc08-related ports only) - merged lospre branch
+*More efficient initialization of globals in z80, z180, r2k and r3ka ports.
+*Inclusion of tests from the gcc test suite into the sdcc regression test suite led to many bugs being found and fixed.
+*Split sdas390 from sdas8051
+*Merged big parts of ASxxxx v5 into sdas
