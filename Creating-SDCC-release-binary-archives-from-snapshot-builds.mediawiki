@@ -1,0 +1,63 @@
+== Linux i386 ==
+
+* download the linux i386 snaphot binary archive sdcc-snapshot-i386-unknown-linux2.5-yyyymmdd-xxxx.tar.bz2
+* unpack the binary archive:
+<pre>
+tar -xjvf sdcc-snapshot-i386-unknown-linux2.5-yyyymmdd-xxxx.tar.bz2
+</pre>
+* remove the sdcc/share/doc directory
+<pre>
+rm -rf sdcc/share/doc
+</pre>
+* remove the sdcc/share/sdcc/doc directory
+<pre>
+rm -rf sdcc/share/sdcc/doc
+</pre>
+* download the linux i386 snaphot documentation archive sdcc-doc-yyyymmdd-xxxx.tar.bz2
+* unpack the docummentation archive into sdcc/share/sdcc directory
+<pre>
+tar -xjvf sdcc-doc-yyyymmdd-xxxx.tar.bz2 -C sdcc/share/sdcc
+</pre>
+* copy INSTALL.txt and README.txt to the sdcc directory
+<pre>
+cp sdcc/share/sdcc/doc/INSTALL.txt sdcc/share/sdcc/doc/README.txt sdcc
+</pre>
+* create the Linux i386 release archive
+<pre>
+tar -cjvf sdcc-x.x.x-i386-unknown-linux2.5.tar.bz2 sdcc
+</pre>
+
+== Mac OS X universal ==
+
+* download the linux i386 snaphot binary archive sdcc-snapshot-universal-apple-macosx-yyyymmdd-xxxx.tar.bz2
+* unpack the binary archive:
+<pre>
+tar -xjvf sdcc-snapshot-universal-apple-macosx-yyyymmdd-xxxx.tar.bz2
+</pre>
+* repeat steps from 3 to 7 from linux i386
+* create the Mac OS X release archive
+<pre>
+tar -cjvf sdcc-x.x.x-universal-apple-macosx.tar.bz2 sdcc
+</pre>
+
+== Windows ==
+
+* unpack WIN32 mingw daily snapshot sdcc-snapshot-i586-mingw32msvc-yyyymmdd-rrrr.zip to a clean directory (the option to create directories should be enabled). A sub directory sdcc is created (referenced as PKGDIR in continuation).
+* remove the PKGDIR/doc/ directory
+<pre>
+rm -rf sdcc/doc/
+</pre>
+* unpack sdcc-doc-yyyymmdd-rrrr.zip to the PKGDIR/doc/ directory
+* copy files sdcc/support/scripts/sdcc.ico and sdcc/support/scripts/sdcc.nsi (this file) from the sdcc Subversion snapshot to the PKGDIR directory
+* copy file COPYING from the sdcc Subversion snapshot to the PKGDIR directory, rename it to COPYING.txt and it to DOS format:
+<pre>
+unix2dos COPYING.txt
+</pre>
+* copy readline5.dll to PKGDIR/bin/readline5.dll
+* run NSIS installer from PKGDIR directory:
+<pre>
+"c:\Program Files\NSIS\makensis.exe" -DFULL_DOC -DVER_MAJOR=<VER_MAJOR> -DVER_MINOR=<VER_MINOR> -DVER_REVISION=<VER_PATCH> -DVER_BUILD=<REVISION> sdcc.nsi
+</pre>
+* A setup file setup.exe is created in PKGDIR directory. Rename it to sdcc-x.x.x-setup.exe and upload it to sdcc download repository at sourceforge.net
+
+[https://sourceforge.net/users/borutr/ Borut]
