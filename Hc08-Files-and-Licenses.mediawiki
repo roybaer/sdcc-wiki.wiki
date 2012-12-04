@@ -1,0 +1,92 @@
+{| border=1 class="simple"
+! '''File''' 
+! '''Author''' 
+! '''Old<br>license''' 
+! '''Can change<br>license to<br>GPL+LE''' 
+! '''License<br>changed to<br>GPL+LE''' 
+! '''Comment''' 
+|- 
+|  '''include''' 
+|  ----- 
+|  ----- 
+|  ----- 
+|  ----- 
+|  ----- 
+|- 
+|  ./include/hc08/mc68hc908jkjl.h 
+|  Lucas Loizaga 
+|  GPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./include/hc08/mc68hc908qy.h 
+|  Erik Petrich 
+|  GPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./include/hc08/mc68hc908jb8.h 
+|  Bjorn Bringert 
+|  GPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./include/hc08/mc68hc908gp32.h 
+|  Juan Gonzalez 
+|  GPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./include/hc08/mc68hc908apxx.h 
+|  Lucas Loizaga 
+|  GPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  '''lib''' 
+|  ----- 
+|  ----- 
+|  ----- 
+|  ----- 
+|  ----- 
+|- 
+|  ./lib/hc08/_divuint.c 
+|  Jean-Louis Vern 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/hc08/_divulong.c 
+|   Jean-Louis Vern
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/hc08/_mulint.c 
+|  Sandep Dutta 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/hc08/_mullong.c 
+|  Jean-Louis Vern 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/hc08/_ret.c 
+|  Erik Petrich 
+|  None 
+|  Yes 
+|  Yes 
+|   
+|}
