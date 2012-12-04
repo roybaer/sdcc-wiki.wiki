@@ -1,0 +1,603 @@
+{| border=1 class="simple"
+! '''File''' 
+! '''Author''' 
+! '''Old<br>license''' 
+! '''Can change<br>license to<br>GPL+LE''' 
+! '''License<br>changed to<br>GPL+LE''' 
+! '''Comment''' 
+|- 
+|  '''include''' 
+|  ----- 
+|  ----- 
+|  ----- 
+|  ----- 
+|  ----- 
+|- 
+|  ./include/asm/mcs51/features.h 
+|  Maarten Brock 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./include/mcs51/8051.h 
+|  Bela Torok 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./include/mcs51/8052.h 
+|  Bela Torok 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./include/mcs51/ADuC84x.h 
+|  Jesus Calvino-Fraga 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./include/mcs51/at89c51ed2.h 
+|  Jesus Calvino-Fraga 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./include/mcs51/at89c51snd1c.h 
+|  Weston Schmidt 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./include/mcs51/at89c55.h 
+|  Bernd Bartmann 
+|  GPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./include/mcs51/at89s53.h 
+|  Jesus Calvino-Fraga 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./include/mcs51/at89S8252.h 
+|  Michael Schmitt 
+|  GPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./include/mcs51/at89s8253.h 
+|  Krzysztof Polomka 
+|  GPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./include/mcs51/at89Sx051.h 
+|  Ben Boeckel 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./include/mcs51/at89x051.h 
+|  Bela Torok 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./include/mcs51/at89x51.h 
+|  Bernd Bartmann 
+|  GPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./include/mcs51/at89x52.h 
+|  Bernd Bartmann 
+|  GPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./include/mcs51/C8051F000.h 
+|  Maarten Brock 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./include/mcs51/C8051F018.h 
+|  Maarten Brock 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./include/mcs51/C8051F020.h 
+|  Maarten Brock 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./include/mcs51/C8051F040.h 
+|  Maarten Brock 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./include/mcs51/C8051F060.h 
+|  Maarten Brock 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./include/mcs51/C8051F120.h 
+|  Maarten Brock 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./include/mcs51/C8051F200.h 
+|  Maarten Brock 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./include/mcs51/C8051F300.h 
+|  Maarten Brock 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./include/mcs51/C8051F310.h 
+|  Maarten Brock 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./include/mcs51/C8051F320.h 
+|  Maarten Brock 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./include/mcs51/C8051F326.h 
+|  Maarten Brock 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./include/mcs51/C8051F330.h 
+|  Maarten Brock 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./include/mcs51/C8051F336.h 
+|  Steven Borley 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./include/mcs51/C8051F340.h 
+|  Maarten Brock 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./include/mcs51/C8051F350.h 
+|  Maarten Brock 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./include/mcs51/C8051F360.h 
+|  Maarten Brock 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./include/mcs51/C8051F410.h 
+|  Maarten Brock 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./include/mcs51/C8051F520.h 
+|  Maarten Brock 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./include/mcs51/C8051F920.h 
+|  Steven Borley 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./include/mcs51/C8051T600.h 
+|  Steven Borley 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./include/mcs51/C8051T610.h 
+|  Steven Borley 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./include/mcs51/C8051T630.h 
+|  Steven Borley 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./include/mcs51/cc1110.h 
+|  Pravin Angolkar 
+|  LGPL 
+|   
+|   
+|   
+|- 
+|  ./include/mcs51/cc2430.h 
+|  Jesus Calvino-Fraga 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./include/mcs51/cc2510fx.h 
+|  Jesus Calvino-Fraga 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./include/mcs51/compiler.h 
+|  Maarten Brock 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./include/mcs51/lint.h 
+|  Frieder Ferlemann 
+|  GPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./include/mcs51/mcs51reg.h 
+|  Bela Torok 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./include/mcs51/msc1210.h 
+|  Philippe Latu 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./include/mcs51/msm8xc154s.h 
+|  Matthias Arndt 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./include/mcs51/P89c51RD2.h 
+|  Omar Espinosa 
+|  LGPL 
+|   
+|   
+|   
+|- 
+|  ./include/mcs51/p89c66x.h 
+|  Gudjon I. Gudjonsson 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./include/mcs51/P89LPC901.h 
+|  Omar Espinosa 
+|  LGPL 
+|   
+|   
+|   
+|- 
+|  ./include/mcs51/P89LPC922.h 
+|  Omar Espinosa 
+|  LGPL 
+|   
+|   
+|   
+|- 
+|  ./include/mcs51/P89LPC925.h 
+|  Jesus Calvino-Fraga 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./include/mcs51/P89LPC932.h 
+|  Omar Espinosa 
+|  LGPL 
+|   
+|   
+|   
+|- 
+|  ./include/mcs51/p89lpc9321.h 
+|  Jesus Calvino-Fraga 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./include/mcs51/p89lpc933_4.h 
+|  Gudjon I. Gudjonsson 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./include/mcs51/p89lpc9331.h 
+|  Jesus Calvino-Fraga 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./include/mcs51/p89lpc935_6.h 
+|  Gudjon I. Gudjonsson 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./include/mcs51/p89lpc9351.h 
+|  Jesus Calvino-Fraga 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./include/mcs51/p89lpc938.h 
+|  Kyle Guinn 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./include/mcs51/p89v51rd2.h 
+|  Jesus Calvino-Fraga 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./include/mcs51/p89v66x.h 
+|  Gudjon I. Gudjonsson 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./include/mcs51/reg51.h 
+|  Sandeep Dutta 
+|  GPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./include/mcs51/reg764.h 
+|  Robert Lacoste 
+|  GPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./include/mcs51/regc515c.h 
+|  Maarten Brock 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./include/mcs51/sab80515.h 
+|  Bela Torok 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./include/mcs51/ser.h 
+|  Sandeep Dutta 
+|  None 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./include/mcs51/ser_ir.h 
+|  Josef Wolf 
+|  GPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./include/mcs51/serial.h 
+|  Dmitry S. Obukhov 
+|  None 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./include/mcs51/serial_IO.h 
+|  Jesus Calvino-Fraga 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./include/mcs51/SST89x5xRDx.h 
+|  Jesus Calvino-Fraga 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./include/mcs51/uPSD32xx.h 
+|  GHJ Morsink 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./include/mcs51/uPSD33xx.h 
+|  Jesus Calvino-Fraga 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./include/mcs51/w7100.h 
+|  Jesus Calvino-Fraga 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./include/mcs51/XC866.h 
+|  Llewellyn van Zyl 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  '''lib''' 
+|  ----- 
+|  ----- 
+|  ----- 
+|  ----- 
+|  ----- 
+|- 
+|  crtbank.asm 
+|  Maarten Brock 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  crtcall.asm 
+|  Maarten Brock 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  crtclear.asm 
+|  Erik Petrich 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  crtpagesfr.asm 
+|  Erik Petrich 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  crtstart.asm 
+|  Erik Petrich 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  crtxclear.asm 
+|  Erik Petrich 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  crtxinit.asm 
+|  Erik Petrich 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  crtxpop.asm 
+|  Maarten Brock 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  crtxpopbits.asm 
+|  Maarten Brock 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  crtxpush.asm 
+|  Maarten Brock 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  crtxpushr0.asm 
+|  Maarten Brock 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  crtxstack.asm 
+|  Erik Petrich 
+|  LGPL 
+|  Yes 
+|  Yes 
+|   
+|}
