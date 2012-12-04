@@ -1,0 +1,169 @@
+{| border=1 class="simple"
+! '''File''' 
+! '''Author''' 
+! '''Old<br>license''' 
+! '''Can change<br>license to<br>GPL+LE''' 
+! '''License<br>changed to<br>GPL+LE''' 
+! '''Comment''' 
+|- 
+|  '''include''' 
+|  ----- 
+|  ----- 
+|  ----- 
+|  ----- 
+|  ----- 
+|- 
+|  ./include/z80/types.h 
+|  Michael Hope 
+|  None 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./include/z80/z180.h 
+|  Peter Townson 
+|  None 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./include/asm/z80/features.h 
+|  Michael Hope 
+|  None 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  '''lib''' 
+|  ----- 
+|  ----- 
+|  ----- 
+|  ----- 
+|  ----- 
+|- 
+|  ./lib/z80/abs.s 
+|  Philipp Klaus Krause 
+|  GPL+LE 
+|   
+|   
+|   
+|- 
+|  ./lib/z80/crt0.s 
+|  Michael Hope 
+|  None 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/z80/crt0_rle.s 
+|  Michael Hope 
+|  None 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/z80/divmixed.s 
+|  Philipp Klaus Krause 
+|  GPL+LE 
+|   
+|   
+|   
+|- 
+|  ./lib/z80/divsigned.s 
+|  Michael Hope 
+|  None 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/z80/divunsigned.s 
+|  Michael Hope, Philipp Klaus Krause, Marco Bodrato 
+|  GPL+LE 
+|   
+|   
+|   
+|- 
+|  ./lib/z80/fstubs.s 
+|  Michael Hope 
+|  None 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/z80/heap.s 
+|  Michael Hope 
+|  None 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/z80/memmove.s 
+|  Philipp Klaus Krause, Marco Bodrato 
+|  GPL+LE 
+|   
+|   
+|   
+|- 
+|  ./lib/z80/modmixed.s 
+|  Philipp Klaus Krause 
+|  GPL+LE 
+|   
+|   
+|   
+|- 
+|  ./lib/z80/modsigned.s 
+|  Philipp Klaus Krause 
+|  None 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/z80/modunsigned.s 
+|  Philipp Klaus Krause 
+|  None 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/z80/mul.s 
+|  Philipp Klaus Krause 
+|  None 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/z80/mulchar.s 
+|  Philipp Klaus Krause 
+|  None 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/z80/putchar.s 
+|  Michael Hope 
+|  None 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/z80/shift.s 
+|  Michael Hope 
+|  None 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/z80/strlen.s 
+|  Philipp Klaus Krause 
+|  None 
+|  Yes 
+|  Yes 
+|   
+|- 
+|  ./lib/z80/stubs.s 
+|  Michael Hope 
+|  None 
+|  Yes 
+|  Yes 
+|   
+|}
