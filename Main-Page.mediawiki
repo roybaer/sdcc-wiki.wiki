@@ -20,6 +20,7 @@ This Wiki has been set up to track
 *[["Philipp's TODO list" Z80 port improvement - Philipp's TODO list]]
 *[[z80 code size]]
 *[[hc08 code size]]
+*[[stm8 code size]]
 
 == User Documentation ==
 *[[Standard compliance]]
