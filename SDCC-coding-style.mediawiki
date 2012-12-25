@@ -1,20 +1,15 @@
-You can find many different coding styles in SDCC sources. <br>
+= SDCC C and C++ coding style =
+
+You can find many different coding styles in SDCC sources.<br />
 The preferred coding style is the one described in [http://www.gnu.org/prep/standards/standards.html GNU Coding Standards] document, [http://www.gnu.org/prep/standards/standards.html#Formatting 5.1 Formatting Your Source Code] chapter.
 
-Additional SDCC rules:
+== Additional SDCC specific rules: ==
 *indent size = 2
 *tab size = 8
 *don't use tab characters in the source code, use spaces instead.
+*do '''not''' commit purely stylistic changes as that would break the file history, which is worse than an inconsistent style. Instead consider ''fixing'' the style of individual subroutines when fixing the code itself as well.
 
-All changes should be documented in the [http://www.gnu.org/prep/standards/standards.html#Change-Logs GNU style ChangeLog].
-
-Please do '''not''' commit purely stylistic changes as that would break the file history, which is worse than an inconsistent style. Instead consider ''fixing'' the style of individual subroutines when fixing the code itself as well.
-
-== SDCC library source file license header ==
-
-See [[SDCC library source file license header]].
-
-== Recommended Vim options ==
+== Recommended Vim options: ==
 
 To have [http://www.vim.org Vim] automatically format your code close to the desired coding style, add the following fragment to your $HOME/.vimrc (Unix) or $HOME/_vimrc (Windows):
 
@@ -34,6 +29,8 @@ filetype on
 autocmd FileType c,cpp call SetupSDCC()
 </pre>
 
+== Formatting with <tt>indent</tt> and <tt>astyle</tt> utilities: ==
+
 The following commands reformat the source file in compliance with the preferred coding style:
 *for C sources:
 <pre>
@@ -51,11 +48,32 @@ sdas and sdld (SDCC assembler and linker) source files are using different codin
 *tab size = 8
 *use tab characters instead spaces where applicable in the source code
 
-This is due that sdas and sdld are derived from ASxxxx and we want to keep the differences as small as possible in order to keep the merging simple.
+This is due that sdas and sdld are derived from ASXXXX and we want to keep the differences as small as possible in order to keep the merging simple.
+
+= ChangeLog coding style =
+
+All changes should be documented in the [http://www.gnu.org/prep/standards/standards.html#Change-Logs GNU style ChangeLog].<br />
+
+== Additional SDCC specific rules: ==
+
+*use the TAB character for indentation.
+*follow the style of previous ChangeLog entries
+*don't forget to thank the author when applying a patch
+
+= SDCC library source file license header =
+
+See [[SDCC library source file license header]].
+
+= SVN commits =
+
+Add the commit comments when committing changes to the Subversion repository. Comments are usually same as ChangeLog entries with the leading TAB characters removed. For example see previous commit comments:
+<pre>
+svn log &lt;file_name&gt;
+</pre>
 
 = SVN config settings =
 
-Use svn:eol-style=native attribute for newly added textual files to the SDCC svn repository. <br>
+Use svn:eol-style=native attribute for newly added textual files to the SDCC svn repository.<br />
 The preferred method is to apply the following settings to the svn conf file, located at:
 *Windows: C:\Documents and Settings\YourUserName\Application Data\Subversion\config
 *Linux: ~/.subversion/config
@@ -177,3 +195,5 @@ configure = svn:eol-style=native;svn:keywords=Author Date Id Revision
 Makefile = svn:eol-style=native
 ChangeLog = svn:eol-style=native;svn:keywords=Author Date Id Revision
 </pre>
+
+[http://sourceforge.net/users/borutr/ Borut]
