@@ -72,19 +72,19 @@ All sdcc asxxxx contributors have to agree with the license change and to vote w
 |  "GPLv3 or later" 
 |  decision communicated to Borut Ražem 2009-01-12 
 |- 
-|  Borut Ražem [user:borutr] 
+|  Borut Ražem [http://sourceforge.net/users/borutr] 
 |  any 
 |  
 |- 
-|  Maarten Brock [user:maartenbrock] 
+|  Maarten Brock [http://sourceforge.net/users/maartenbrock] 
 |  "GPLv2 or later" 
 |  
 |- 
-|  Jesus Calvino-Fraga [user:jesusc] 
+|  Jesus Calvino-Fraga [http://sourceforge.net/users/jesusc] 
 |  "GPLv2 or later" 
 |  
 |- 
-|  drdani [user:drdani] 
+|  drdani [http://sourceforge.net/users/drdani] 
 |  any 
 |  
 |}
