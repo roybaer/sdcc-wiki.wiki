@@ -9,96 +9,112 @@ A history of code size in sdcc and a comparison to other compilers.
 ! Cosmic C² hc08 
 ! sdcc #7660 hc08 
 ! sdcc #7670 hc08
+! sdcc #8361 hc08
 |- 
 |  cvu_vinb.c 
 |  fails 
 |  '''6''' 
 |  7 
 |  7
+|  '''6'''
 |- 
 |  galois_lfsr.c 
 |  16 
 |  '''11''' 
 |  31 
 |  23
+|  19
 |- 
 |  get_tile.c 
 |  fails 
 |  '''103''' 
 |  138 
 |  130
+|  123
 |- 
 |  huffman_iterative.c 
 |  fails 
 |  '''198''' 
 |  490 
 |  325
+|  224
 |- 
 |  huffman_recursive.c 
 |  fails 
 |  '''222''' 
 |  713 
 |  433
+|  261
 |- 
 |  init_loop.c 
-|  '''22''' 
-|  '''22''' 
+|  22 
+|  22 
 |  26 
 |  31
+|  '''19'''
 |- 
 |  insertion_sort.c 
 |  '''73''' 
 |  83 
 |  162 
 |  180
+|  152
 |- 
 |  memcpy_compression.c 
 |  fails 
 |  '''78''' 
 |  111 
 |  101
+|  97
 |- 
 |  memtovmemcpy.c 
 |  fails 
 |  '''57''' 
 |  66 
 |  66
+|  72
 |- 
 |  play_music.c 
 |  fails 
 |  '''546''' 
 |  1257 
 |  734
+|  650
 |- 
 |  sdcc_mullong.c 
 |  fails 
 |  '''146''' 
 |  735 
 |  561
+|  416
 |- 
 |  set_screen_mode.c 
 |  fails 
 |  '''40''' 
 |  67 
 |  59
+|  50
 |- 
 |  set_sprite_x.c 
 |  fails 
 |  '''89''' 
 |  171 
 |  137
+|  '''89'''
 |- 
 |  z88dk-mktime.c 
 |  fails 
 |  '''321''' 
 |  845 
 |  726
+|  601
 |- 
 |  total 
 |  fails 
 |  '''1922''' 
 |  4819 
 |  3513 
+|  2779
 |}
 
 == S08 code size comparison (bytes): ==
