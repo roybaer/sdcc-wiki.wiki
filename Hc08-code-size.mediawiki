@@ -122,66 +122,82 @@ A history of code size in sdcc and a comparison to other compilers.
 ! File 
 ! Code Warrior³ s08 
 !sdcc #7753 s08
+! sdcc #8361 s08
 |- 
 |  cvu_vinb.c 
 |  '''6''' 
+|  '''6'''
 |  '''6'''
 |- 
 |  galois_lfsr.c 
 |  '''17''' 
 |  23
+|  19
 |- 
 |  get_tile.c 
 |  '''96''' 
 |  121
+|  113
 |- 
 |  huffman_iterative.c 
 |  '''177''' 
 |  270
+|  181
 |- 
 |  huffman_recursive.c 
 |  '''180''' 
 |  305
+|  209
 |- 
 |  init_loop.c 
 |  '''17''' 
 |  31
+|  19
 |- 
 |  insertion_sort.c 
 |  '''88''' 
 |  164
+|  134
 |- 
 |  memcpy_compression.c 
 |  '''71''' 
 |  90
+|  76
 |- 
 |  memtovmemcpy.c 
 |  57 
 |  '''52'''
+|  57
 |- 
 |  play_music.c 
 |  '''466''' 
 |  622
+|  570
 |- 
 |  sdcc_mullong.c 
 |  '''148''' 
 |  471
+|  386
 |- 
 |  set_screen_mode.c 
 |  '''50''' 
 |  64
+|  '''50''' 
 |- 
 |  set_sprite_x.c 
 |  '''59''' 
 |  100
+|  92
 |- 
 |  z88dk-mktime.c 
 |  '''308''' 
 |  641
+|  542
 |- 
 |  total 
 |  '''1740''' 
 |  2960
+|  2454
 |}
 
 
