@@ -1,5 +1,9 @@
-= [http://sdcc.sourceforge.net SDCC - Small Device C Compiler] Wiki =
+= HOWTO create a SDCC Wiki account =
+If you want to contribute to SDCC Wiki you need an account. Please send a request to [mailto:sdcc-user@lists.sourceforge.net sdcc-user] or [mailto:sdcc-devel@lists.sourceforge.net sdcc-devel] mailing list.<br />
+Self registration was disabled due to spam attacks. Sorry for the inconvenience :-(
 
+
+= [http://sdcc.sourceforge.net SDCC - Small Device C Compiler] Wiki =
 This Wiki has been set up to track
 *SDCC releases, including requirements, targets, the plan and current status
 *SDCC development related documentation
