@@ -46,7 +46,7 @@ Not yet implemented in sdcc:
 * Compound literals.
 * Integer constants and modulo for long long, unsigned long long, int_fast64_t, int_least64_t, int64_t, uint_fast64_t, uint_least64_t, uint64_t.
 * Float classification macros in float.h (C11 requires more than C99).
-* Alignment specification.
+* _Alignas alignment specifier.
 * Type-generic expressions.
 * Improved Unicode support.
 * gets_s().
