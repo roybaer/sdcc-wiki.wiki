@@ -221,8 +221,8 @@ If you think there is a functionality that should be included or a bug that need
 |  Wrong variable used due to deferred symbol binding 
 |  spth 
 |  
-|  
-|    
+|  epetrich
+|  DONE
 |- 
 |  [https://sourceforge.net/tracker/?func=detail&aid=3573141&group_id=599&atid=350599 3573141] 
 |  Handle static vars like global ones in initialization 
@@ -238,7 +238,6 @@ If you think there is a functionality that should be included or a bug that need
 |  epetrich 
 |  DONE 
 |}
-
 
 == SDCC 3.3.0 Feature List ==
 
