@@ -29,7 +29,7 @@ Not yet implemented in sdcc:
 * Compound literals.
 * Variable-length arrays.
 * Integer constants and modulo for long long, unsigned long long, int_fast64_t, int_least64_t, int64_t, uint_fast64_t, uint_least64_t, uint64_t.
-* Float classification macros in float.h.
+* Float classification macros in math.h.
 
 Not yet implemented in some ports:
 * Support for _Bool / bool is incomplete (no pointers to bool, or bool inside a struct) in the mcs51, ds390 and xa51 ports.
