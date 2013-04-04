@@ -252,4 +252,6 @@ There is always a problem to create a list of new features when a new SDCC relea
 *New pic devices (synchronization with MPLABX 1.60). (Except for very old MCU-s.)
 *New script which disassembles those hex files, in which MCS51 code there is. (mcs51-disasm.pl)
 *Added the PIC16F1788 and PIC16F1789 devices.
-*Suport for C11 _Alignof operator.
+*C11 _Alignof operator.
+*C11 _Alignas alignment specifier.
+*C11 _Static_Assert static assertion.
