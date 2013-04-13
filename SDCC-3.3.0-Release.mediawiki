@@ -237,6 +237,13 @@ If you think there is a functionality that should be included or a bug that need
 |  
 |  epetrich 
 |  DONE 
+|- 
+|  [https://http://sourceforge.net/p/sdcc/feature-requests/327/ 327] 
+|  mcs51 code in device/lib  
+|  spth 
+|  
+|  
+|    
 |}
 
 == SDCC 3.3.0 Feature List ==
