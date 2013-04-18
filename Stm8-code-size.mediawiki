@@ -4,19 +4,19 @@ A history of code size in sdcc and a comparison to other compilers.
 {| border=1 class="simple"
 ! File 
 ! Cosmic C² stm8 
-! sdcc #xxxx stm8 
+! sdcc-stm8 #8533 stm8 
 |- 
 |  cvu_vinb.c 
 |  7 
-|  x
+|  17
 |- 
 |  galois_lfsr.c 
 |  21 
-|  x
+|  33
 |- 
 |  get_tile.c 
 |  95 
-|  x
+|  133
 |- 
 |  huffman_iterative.c 
 |  161 
@@ -28,43 +28,39 @@ A history of code size in sdcc and a comparison to other compilers.
 |- 
 |  init_loop.c 
 |  33 
-|  x
+|  69
 |- 
 |  insertion_sort.c 
 |  108 
-|  x
+|  253
 |- 
 |  memcpy_compression.c 
 |  31 
-|  x
+|  78
 |- 
 |  memtovmemcpy.c 
 |  30 
-|  x
+|  105
 |- 
 |  play_music.c 
 |  393 
 |  x
 |- 
-|  sdcc_divulong.c 
-|  100 
-|  x
-|- 
 |  sdcc_mullong.c 
 |  132 
-|  x
+|  609
 |- 
 |  set_screen_mode.c 
 |  49 
-|  x
+|  86
 |- 
 |  set_sprite_x.c 
 |  66 
-|  x
+|  158
 |- 
 |  z88dk-mktime.c 
 |  239 
-|  x
+|  638
 |- 
 |  total 
 |  x 
