@@ -63,8 +63,8 @@ A history of code size in sdcc and a comparison to other compilers.
 |  618
 |- 
 |  total 
-|  x 
-|  x 
+|  1563 
+|  3609
 |}
 
 
