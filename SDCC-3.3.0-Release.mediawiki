@@ -65,8 +65,8 @@ If you think there is a functionality that should be included or a bug that need
 |- 
 |   
 |  sdas merge with asxxxx 5.0 
-|  borutr 
-|  quite some 
+|  borutr/maarten 
+|  quite some and then lots more
 |  borutr 
 |   
 |- 
@@ -165,7 +165,7 @@ If you think there is a functionality that should be included or a bug that need
 |  Error 9 FATAL Compiler Internal Error 
 |  spth 
 |  
-|  epetrich 
+|  maarten
 |  DONE 
 |- 
 |  [https://sourceforge.net/tracker/?func=detail&aid=3537139&group_id=599&atid=100599 3537139] 
