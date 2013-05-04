@@ -65,9 +65,9 @@ If you think there is a functionality that should be included or a bug that need
 |- 
 |   
 |  sdas merge with asxxxx 5.0 
+|  borutr
+|  a lot
 |  borutr/maarten 
-|  quite some and then lots more
-|  borutr 
 |   
 |- 
 |  [https://sourceforge.net/tracker/?func=detail&aid=2933889&group_id=599&atid=100599 2933889] 
