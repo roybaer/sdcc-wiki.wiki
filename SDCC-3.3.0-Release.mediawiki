@@ -61,14 +61,14 @@ If you think there is a functionality that should be included or a bug that need
 |  spth 
 |   
 |   
-|    
+|  postponed
 |- 
 |   
 |  sdas merge with asxxxx 5.0 
 |  borutr
-|  a lot
+|  a lot more
 |  borutr/maarten 
-|   
+|  work in progress
 |- 
 |  [https://sourceforge.net/tracker/?func=detail&aid=2933889&group_id=599&atid=100599 2933889] 
 |  _Bool won't work in structs 
@@ -82,14 +82,14 @@ If you think there is a functionality that should be included or a bug that need
 |  spth 
 |  
 |  
-|    
+|  postponed
 |- 
 |  [https://sourceforge.net/tracker/?func=detail&aid=674638&group_id=599&atid=350599 674638] 
 |  structures cannot be passed as function parameters 
 |  spth 
 |  
 |  
-|   
+|  postponed
 |- 
 |  [https://sourceforge.net/tracker/?func=detail&aid=3400613&group_id=599&atid=100599 3400613] 
 |  Performance and code size regression 
@@ -103,35 +103,35 @@ If you think there is a functionality that should be included or a bug that need
 |  spth 
 |  
 |  
-|    
+|  postponed
 |- 
 |  [https://sourceforge.net/tracker/?func=detail&aid=3486540&group_id=599&atid=100599 3486540] 
 |  gcc-torture-execute-pr38212 fails 
 |  spth 
 |  
 |  
-|    
+|  postponed
 |- 
 |  [https://sourceforge.net/tracker/?func=detail&aid=3486535&group_id=599&atid=100599 3486535] 
 |  gcc-torture-execute-pr20466-1 fails 
 |  spth 
 |  
 |  
-|    
+|  postponed
 |- 
 |  [https://sourceforge.net/tracker/?func=detail&aid=3502632&group_id=599&atid=100599 3502632] 
 |  gcc-torture-execute-20010224-1 fails for z80-related 
 |  spth 
 |  
 |  
-|    
+|  postponed
 |- 
 |  [https://sourceforge.net/tracker/?func=detail&aid=3502631&group_id=599&atid=100599 3502631] 
 |  gcc-torture-execute-20030408-1 fails for auto variables on s 
 |  spth 
 |  
 |  
-|    
+|  postponed
 |- 
 |  [https://sourceforge.net/tracker/?func=detail&aid=3513256&group_id=599&atid=100599 3513256] 
 |  long long integer constants 
@@ -145,7 +145,7 @@ If you think there is a functionality that should be included or a bug that need
 |  spth 
 |  
 |  
-|    
+|  postponed
 |- 
 |  [https://sourceforge.net/tracker/?func=detail&aid=3531687&group_id=599&atid=100599 3531687] 
 |  Comparisons between bool and char broken 
@@ -187,35 +187,35 @@ If you think there is a functionality that should be included or a bug that need
 |  spth 
 |  
 |  
-|    
+|  postponed
 |- 
 |  [https://sourceforge.net/tracker/?func=detail&aid=3289630&group_id=599&atid=350599 3289630] 
 |  variable length arrays 
 |  spth 
 |  
 |  
-|    
+|  postponed
 |- 
 |  [https://sourceforge.net/tracker/?func=detail&aid=3495899&group_id=599&atid=100599 3495899] 
 |  CSE ignores pointer aliasing problems. 
 |  spth 
 |  
 |  
-|    
+|  postponed
 |- 
 |  [https://sourceforge.net/tracker/?func=detail&aid=3512525&group_id=599&atid=100599 3512525] 
 |  Macros in float.h 
 |  spth 
 |  
 |  
-|    
+|  postponed
 |- 
 |  [https://sourceforge.net/tracker/?func=detail&aid=3575227&group_id=599&atid=100599 3575227] 
 |  Initialized data stored twice in the output (string lit.) 
 |  spth 
 |  
 |  
-|    
+|  postponed
 |- 
 |  [https://sourceforge.net/tracker/?func=detail&aid=3513308&group_id=599&atid=100599 3513308] 
 |  Wrong variable used due to deferred symbol binding 
@@ -229,7 +229,7 @@ If you think there is a functionality that should be included or a bug that need
 |  spth 
 |  
 |  
-|    
+|  postponed
 |- 
 |  [https://sourceforge.net/tracker/?func=detail&aid=3577669&group_id=599&atid=100599 3577669] 
 |  Broken compile-time int division (gcc-torture-execute-20021) 
@@ -238,12 +238,12 @@ If you think there is a functionality that should be included or a bug that need
 |  epetrich 
 |  DONE 
 |- 
-|  [https://http://sourceforge.net/p/sdcc/feature-requests/327/ 327] 
+|  [https://sourceforge.net/p/sdcc/feature-requests/327/ 327] 
 |  mcs51 code in device/lib  
 |  spth 
 |  
 |  
-|    
+|  postponed
 |}
 
 == SDCC 3.3.0 Feature List ==
