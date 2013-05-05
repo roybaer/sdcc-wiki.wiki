@@ -49,13 +49,16 @@ rm -rf sdcc/doc/
 </pre>
 * unpack sdcc-doc-yyyymmdd-rrrr.zip to the PKGDIR/doc/ directory
 * copy files sdcc/support/scripts/sdcc.ico and sdcc/support/scripts/sdcc.nsi (this file) from the sdcc Subversion snapshot to the PKGDIR directory
-* copy file COPYING from the sdcc Subversion snapshot to the PKGDIR directory, rename it to COPYING.txt and it to DOS format:
+* copy files COPYING and COPYING3 from the sdcc Subversion snapshot to the PKGDIR directory, rename them to COPYING.txt and COPYING3.txt and convert them to DOS format:
 <pre>
-unix2dos COPYING.txt
+cp <snapshot>/COPYING sdcc/COPYING.txt
+cp <snapshot>/sdas/COPYING3 sdcc/COPYING3.txt
+unix2dos sdcc/COPYING.txt sdcc/COPYING3.txt
 </pre>
 * run NSIS installer from PKGDIR directory:
 <pre>
-"c:\Program Files\NSIS\makensis.exe" -DFULL_DOC -DVER_MAJOR=<VER_MAJOR> -DVER_MINOR=<VER_MINOR> -DVER_REVISION=<VER_PATCH> -DVER_BUILD=<REVISION> sdcc.nsi
+"c:\Program Files\NSIS\makensis.exe" -DFULL_DOC -DVER_MAJOR=<VER_MAJOR> -DVER_MINOR=<VER_MINOR> \
+   -DVER_REVISION=<VER_PATCH> -DVER_BUILD=<REVISION> sdcc.nsi
 </pre>
 * A setup file setup.exe is created in PKGDIR directory. Rename it to sdcc-x.x.x-setup.exe and upload it to sdcc download repository at sourceforge.net
 
