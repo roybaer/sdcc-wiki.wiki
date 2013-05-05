@@ -29,7 +29,7 @@ tar -cjvf sdcc-x.x.x-i386-unknown-linux2.5.tar.bz2 sdcc
 
 == Mac OS X universal ==
 
-* download the linux i386 snaphot binary archive sdcc-snapshot-universal-apple-macosx-yyyymmdd-xxxx.tar.bz2
+* download the Mac OS X snaphot binary archive sdcc-snapshot-universal-apple-macosx-yyyymmdd-xxxx.tar.bz2
 * unpack the binary archive:
 <pre>
 tar -xjvf sdcc-snapshot-universal-apple-macosx-yyyymmdd-xxxx.tar.bz2
