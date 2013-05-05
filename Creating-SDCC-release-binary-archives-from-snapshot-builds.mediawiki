@@ -53,7 +53,6 @@ rm -rf sdcc/doc/
 <pre>
 unix2dos COPYING.txt
 </pre>
-* copy readline5.dll to PKGDIR/bin/readline5.dll
 * run NSIS installer from PKGDIR directory:
 <pre>
 "c:\Program Files\NSIS\makensis.exe" -DFULL_DOC -DVER_MAJOR=<VER_MAJOR> -DVER_MINOR=<VER_MINOR> -DVER_REVISION=<VER_PATCH> -DVER_BUILD=<REVISION> sdcc.nsi
