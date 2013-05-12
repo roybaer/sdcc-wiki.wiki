@@ -5,13 +5,17 @@
 ! '''Planned date''' 
 ! '''Actual date'''
 |- 
-|  SDCC 3.3.0 RC1 
+|  SDCC 3.3.0 RC1
 |  2013-05-04
 |  2013-05-05
 |- 
-|  SDCC 3.3.0 RC2 
+|  SDCC 3.3.0 RC2
 |  2013-05-11
 |  2013-05-11
+|- 
+|  SDCC 3.3.0 RC3
+|  Not planned
+|  2013-05-12
 |- 
 |  SDCC 3.3.0 Release 
 |  2013-05-18
