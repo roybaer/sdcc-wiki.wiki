@@ -17,6 +17,10 @@
 |  Not planned
 |  2013-05-12
 |- 
+|  SDCC 3.3.0 RC4
+|  Not planned
+|  2013-05-18
+|- 
 |  SDCC 3.3.0 Release 
 |  2013-05-18
 |   
