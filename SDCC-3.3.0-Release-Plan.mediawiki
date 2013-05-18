@@ -52,7 +52,8 @@ The schedule and approximate timings are:
 #The release svn tag will be created. ''NOTE: the tag should be created on a complete sdcc trunk: https://sdcc.svn.sourceforge.net/svnroot/sdcc/trunk''
 #The release manager will make the release deliverables
 #Quick test of the installers
-#Deliverables will be blessed and released'
+#Deliverables will be blessed and released
+#Mark the new files as default download for their operating system
 #The release will be announced on [http://sourceforge.net/news/?group_id=599 SourceForge News], [mailto:sdcc-devel@lists.sourceforge.net sdcc-devel] and [mailto:sdcc-user@lists.sourceforge.net sdcc-user] mailing lists
 
 == Tasks ==
