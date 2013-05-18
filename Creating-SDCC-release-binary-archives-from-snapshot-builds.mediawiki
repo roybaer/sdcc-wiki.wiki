@@ -1,3 +1,7 @@
+== Bash Script ==
+
+* Instead of below procedures you can also just copy and use repack_release.sh from sdcc/support/scripts/ or https://sourceforge.net/p/sdcc/code/HEAD/tree/trunk/sdcc/support/scripts/repack_release.sh
+
 == Linux i386 ==
 
 * download the linux i386 snaphot binary archive sdcc-snapshot-i386-unknown-linux2.5-yyyymmdd-xxxx.tar.bz2
