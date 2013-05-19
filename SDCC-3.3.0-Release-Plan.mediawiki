@@ -53,7 +53,7 @@ The schedule and approximate timings are:
 #The release manager will make the release deliverables '''(DONE 2013-05-20)'''
 #Quick test of the installers '''(DONE 2013-05-20)'''
 #Deliverables will be blessed and released '''(DONE 2013-05-20)'''
-#Mark the new files as default download for their operating system
+#Mark the new files as default download for their operating system '''(DONE 2013-05-20)'''
 #The release will be announced on [http://sourceforge.net/news/?group_id=599 SourceForge News], [mailto:sdcc-devel@lists.sourceforge.net sdcc-devel] and [mailto:sdcc-user@lists.sourceforge.net sdcc-user] mailing lists '''(DONE 2013-05-20)'''
 
 == Tasks ==
