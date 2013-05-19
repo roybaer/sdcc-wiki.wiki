@@ -60,6 +60,7 @@ This Wiki has been set up to track
 *[[SDCPP history]]
 
 == Old Releases ==
+*[[SDCC 3.3.0 Release]]
 *[[SDCC 3.2.0 Release]]
 *[[SDCC 3.1.0 Release]]
 *[[SDCC 3.0.0 Release]]
