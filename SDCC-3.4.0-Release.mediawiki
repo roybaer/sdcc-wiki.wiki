@@ -193,3 +193,5 @@ If you think there is a functionality that should be included or a bug that need
 == Feature List ==
 
 There is always a problem to create a list of new features when a new SDCC release is announced. The following list is an attempt to create such a list "on the fly". Every time a new feature which is visible or interesting for the SDCC users is implemented, it should be added to the following list.
+
+*stm8 port
