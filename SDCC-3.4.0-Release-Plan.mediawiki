@@ -42,15 +42,15 @@ The schedule and approximate timings are:
 #Take feedback and wish list items
 #Change the version number in .version, sdcc.spec, doc/sdccman.lyx, doc/INSTALL.txt and everywhere else it appears
 #Announce a code freeze
-##The release candidate RC1 svn tag will be created. ''NOTE: the tag should be created on a complete sdcc trunk: https://sdcc.svn.sourceforge.net/svnroot/sdcc/trunk''
+##The release candidate RC1 svn tag will be created. ''NOTE: the tag should be created on a complete sdcc trunk: http://svn.code.sf.net/p/sdcc/code/trunk''
 ##The release manager will make a release candidate RC1
 ##RC1 deliverables will be released to the staging area so that people can test the installers.
 ##Bugs (packaging, documentation, ...) found in RC1 will be fixed
-##The release candidate RC2 svn tag will be created. ''NOTE: the tag should be created on a complete sdcc trunk: https://sdcc.svn.sourceforge.net/svnroot/sdcc/trunk''
+##The release candidate RC2 svn tag will be created. ''NOTE: the tag should be created on a complete sdcc trunk: http://svn.code.sf.net/p/sdcc/code/trunk''
 ##The release manager will make a release candidate RC2
 ##RC2 deliverables will be released to the staging area so that people can test the installers.
 ##Bugs (packaging, documentation, ...) found in RC2 will be fixed
-#The release svn tag will be created. ''NOTE: the tag should be created on a complete sdcc trunk: https://sdcc.svn.sourceforge.net/svnroot/sdcc/trunk''
+#The release svn tag will be created. ''NOTE: the tag should be created on a complete sdcc trunk: http://svn.code.sf.net/p/sdcc/code/trunk''
 #The release manager will make the release deliverables
 #Quick test of the installers
 #Deliverables will be blessed and released
