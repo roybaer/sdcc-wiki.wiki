@@ -188,6 +188,41 @@ If you think there is a functionality that should be included or a bug that need
 |  
 |  
 |  
+|- 
+|  [https://sourceforge.net/p/sdcc/bugs/1682/ 1682] 
+|  External references unresolved by Linker   
+|  spth 
+|  
+|  
+|  
+|- 
+|  [https://sourceforge.net/p/sdcc/bugs/1693/ 1693] 
+|  False "unreachable code" warnings when using "--nolabelopt"   
+|  spth 
+|  
+|  
+|
+|- 
+|  [https://sourceforge.net/p/sdcc/bugs/1709/ 1709] 
+|  sdcc installation "remember" to much    
+|  spth 
+|  
+|  
+|
+|- 
+|  [https://sourceforge.net/p/sdcc/bugs/1731/ 1731] 
+|  More sdcdb bugs   
+|  spth 
+|  
+|  
+|
+|- 
+|  [https://sourceforge.net/p/sdcc/bugs/1693/ 1693] 
+|  False "unreachable code" warnings when using "--nolabelopt"   
+|  spth 
+|  
+|  
+|
 |}
 
 == Feature List ==
