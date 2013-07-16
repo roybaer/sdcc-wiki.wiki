@@ -223,6 +223,20 @@ If you think there is a functionality that should be included or a bug that need
 |  
 |  
 |
+|- 
+|  [https://sourceforge.net/p/sdcc/bugs/2070/ 2070] 
+|  Linker uses wrong output filename    
+|  spth 
+|  
+|  
+|
+|- 
+|  [https://sourceforge.net/p/sdcc/bugs/2103/ 2103] 
+|  gcc-torture-execute-20050613-1.c mcs51 stack-au     
+|  spth 
+|  
+|  
+|
 |}
 
 == Feature List ==
