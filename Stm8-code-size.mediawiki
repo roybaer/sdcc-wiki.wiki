@@ -8,77 +8,77 @@ A history of code size in sdcc and a comparison to other compilers.
 ! sdcc #8792
 |- 
 |  cvu_vinb.c 
-|  7 
+|  '''7'''
 |  15
 |  11
 |- 
 |  galois_lfsr.c 
 |  21 
 |  34
-|  20
+|  '''20'''
 |- 
 |  get_tile.c 
 |  95 
 |  129
-|  93
+|  '''93'''
 |- 
 |  huffman_iterative.c 
-|  161 
+|  '''161'''
 |  323
 |  164
 |- 
 |  huffman_recursive.c 
 |  198 
 |  358
-|  189
+|  '''189'''
 |- 
 |  init_loop.c 
 |  33 
 |  69
-|  30
+|  '''30'''
 |- 
 |  insertion_sort.c 
-|  108 
+|  '''108'''
 |  247
 |  156
 |- 
 |  memcpy_compression.c 
-|  31 
+|  '''31'''
 |  93
 |  66
 |- 
 |  memtovmemcpy.c 
-|  30 
+|  '''30'''
 |  101
 |  55
 |- 
 |  play_music.c 
-|  393 
+|  '''393'''
 |  721
-|  393
+|  '''393'''
 |- 
 |  sdcc_mullong.c 
-|  132 
+|  '''132'''
 |  673
 |  391
 |- 
 |  set_screen_mode.c 
-|  49 
+|  '''49'''
 |  75
 |  63
 |- 
 |  set_sprite_x.c 
-|  66 
+|  '''66'''
 |  152
 |  67
 |- 
 |  z88dk-mktime.c 
-|  239 
+|  '''239'''
 |  618
 |  423
 |- 
 |  total 
-|  1563 
+|  '''1563'''
 |  3609
 |  2121
 |}
@@ -87,6 +87,7 @@ A history of code size in sdcc and a comparison to other compilers.
 The benchmark files can be found at http://colecovision.eu/stuff/testbench.tar.gz
 
 ² C Compiler for STM8 (COSMIC Software); Generator V4.3.4 - 23 Mar 2010
+
 ³ --opt-code-size --max-allocs-per-node 2500000
 
 This is a list of feature requests, that combined will probably get code size down near to the level of the non-free compilers.
