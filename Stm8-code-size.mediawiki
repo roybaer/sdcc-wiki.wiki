@@ -5,7 +5,7 @@ A history of code size in sdcc and a comparison to other compilers.
 ! File 
 ! Cosmic C²
 ! sdcc-stm8 #8537
-! sdcc #8792³
+! sdcc #8820³
 |- 
 |  cvu_vinb.c 
 |  '''7'''
@@ -20,17 +20,17 @@ A history of code size in sdcc and a comparison to other compilers.
 |  get_tile.c 
 |  95 
 |  129
-|  '''93'''
+|  '''90'''
 |- 
 |  huffman_iterative.c 
-|  '''161'''
+|  161
 |  323
-|  164
+|  '''156'''
 |- 
 |  huffman_recursive.c 
 |  198 
 |  358
-|  '''189'''
+|  '''195'''
 |- 
 |  init_loop.c 
 |  33 
@@ -40,7 +40,7 @@ A history of code size in sdcc and a comparison to other compilers.
 |  insertion_sort.c 
 |  '''108'''
 |  247
-|  156
+|  137
 |- 
 |  memcpy_compression.c 
 |  '''31'''
@@ -53,34 +53,34 @@ A history of code size in sdcc and a comparison to other compilers.
 |  55
 |- 
 |  play_music.c 
-|  '''393'''
+|  393
 |  721
-|  '''393'''
+|  '''357'''
 |- 
 |  sdcc_mullong.c 
 |  '''132'''
 |  673
-|  391
+|  348
 |- 
 |  set_screen_mode.c 
 |  '''49'''
 |  75
-|  63
+|  66
 |- 
 |  set_sprite_x.c 
 |  '''66'''
 |  152
-|  67
+|  '''66'''
 |- 
 |  z88dk-mktime.c 
 |  '''239'''
 |  618
-|  423
+|  404
 |- 
 |  total 
 |  '''1563'''
 |  3609
-|  2121
+|  1998
 |}
 
 
