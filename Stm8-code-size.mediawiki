@@ -3,82 +3,98 @@ A history of code size in sdcc and a comparison to other compilers.
 == STM8 code size comparison (bytes): ==
 {| border=1 class="simple"
 ! File 
-! Cosmic C²
+! Cosmic C¹
+! IAR C²
 ! sdcc-stm8 #8537
 ! sdcc #8820³
 |- 
 |  cvu_vinb.c 
-|  '''7'''
+|  '''6'''
+|  '''6'''
 |  15
 |  11
 |- 
 |  galois_lfsr.c 
-|  21 
+|  '''15'''
+|  '''15'''
 |  34
-|  '''20'''
+|  20
 |- 
 |  get_tile.c 
-|  95 
+|  89
+|  '''87'''
 |  129
-|  '''90'''
+|  90
 |- 
 |  huffman_iterative.c 
-|  161
+|  '''134'''
+|  171
 |  323
-|  '''156'''
+|  156
 |- 
 |  huffman_recursive.c 
-|  198 
+|  '''140'''
+|  168
 |  358
-|  '''195'''
+|  195
 |- 
 |  init_loop.c 
-|  33 
+|  '''24'''
+|  31
 |  69
-|  '''30'''
+|  30
 |- 
 |  insertion_sort.c 
-|  '''108'''
+|  '''92'''
+|  111
 |  247
 |  137
 |- 
 |  memcpy_compression.c 
-|  '''31'''
+|  '''43'''
+|  54
 |  93
 |  66
 |- 
 |  memtovmemcpy.c 
-|  '''30'''
+|  '''44'''
+|  55
 |  101
 |  55
 |- 
 |  play_music.c 
-|  393
+|  354
+|  '''290'''
 |  721
-|  '''357'''
+|  357
 |- 
 |  sdcc_mullong.c 
-|  '''132'''
+|  '''127'''
+|  179
 |  673
 |  348
 |- 
 |  set_screen_mode.c 
 |  '''49'''
+|  '''49'''
 |  75
 |  66
 |- 
 |  set_sprite_x.c 
-|  '''66'''
+|  '''55'''
+|  65
 |  152
-|  '''66'''
+|  66
 |- 
 |  z88dk-mktime.c 
-|  '''239'''
+|  221
+|  '''209'''
 |  618
 |  404
 |- 
 |  total 
-|  '''1563'''
+|  '''1393'''
+|  1490
 |  3609
 |  1998
 |}
@@ -86,8 +102,9 @@ A history of code size in sdcc and a comparison to other compilers.
 
 The benchmark files can be found at http://colecovision.eu/stuff/testbench.tar.gz
 
-² C Compiler for STM8 (COSMIC Software); Generator V4.3.4 - 23 Mar 2010
-
+All compilers have been configured for strong optimization for code size.
+¹ C Compiler for STM8 (COSMIC Software); Generator V4.3.7 - 29 Nov 2011; Optimizer V4.3.6 - 29 Nov 2011.
+² IAR C/C++ Compiler V1.40.1.50106 for STM8 21/Sep/2013
 ³ --opt-code-size --max-allocs-per-node 2500000
 
 This is a list of feature requests, that combined will probably get code size down near to the level of the non-free compilers.
