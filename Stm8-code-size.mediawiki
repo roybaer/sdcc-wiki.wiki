@@ -104,7 +104,7 @@ The benchmark files can be found at http://colecovision.eu/stuff/testbench.tar.g
 
 All compilers have been configured for strong optimization for code size.
 
-¹ C Compiler for STM8 (COSMIC Software); Generator V4.3.7 - 29 Nov 2011; Optimizer V4.3.6 - 29 Nov 2011. Current version as of mid-2013.
+¹ C Compiler for STM8 (COSMIC Software); Generator V4.3.7; Optimizer V4.3.6. Current version as of mid-2013.
 
 ² IAR C/C++ Compiler V1.40.1.50106 for STM8. Current version as of mid-2013.
 
