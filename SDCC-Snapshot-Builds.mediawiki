@@ -5,7 +5,7 @@ SDCC Snapshot Builds are made on:
 **Roelof 't Hooft's derna i686 32bit Debian GNU/Linux machine
 **Steven Borley's mirror-doors PPC Mac OS X machine
 **Dave McGuire's *.neurotica.com *BSD and Solaris machines
-**Brian Witt's dhcp101 i386 Mac OS X machine
+**Brian Witt's macspot i386 Mac OS X machine
 **Borut Razem's wizard ARMv6 armhf Rasbian (Debian on Raspberry Pi) machile
 
 The build process is fully automated by using the cron job, make and shell scripts. The build system is included in the sdcc Subversion tree, under sdcc-build directory. Any change in sdcc-build Subversion tree will be taken into account on the next snapshot build.
@@ -55,7 +55,7 @@ Only few SDCC developers know the host names, IP address and ports of the build 
 |  1.50.0 
 |  0.8.6 
 |- 
-|  dhcp101 
+|  macspot 
 |  i386 Mac OS X 10.4.11 (Darwin Kernel Version 8.11.1) 
 |  universal&minus;apple&minus;macosx 
 |  i686-apple-darwin8-gcc-4.0.1 (GCC) 4.0.1 (Apple Computer, Inc. build 5370), Xcode 2.5 
