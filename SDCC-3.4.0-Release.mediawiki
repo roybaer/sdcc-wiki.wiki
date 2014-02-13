@@ -260,3 +260,4 @@ There is always a problem to create a list of new features when a new SDCC relea
 * stm8 port.
 * Considering ifx optimization in register allocation results in better compilation speed / optimization trade-off.
 * Support for named address spaces in ROM.
+* tlcs90 port.
