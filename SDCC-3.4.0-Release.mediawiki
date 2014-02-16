@@ -248,6 +248,12 @@ If you think there is a functionality that should be included or a bug that need
 |  [https://sourceforge.net/p/sdcc/feature-requests/403/ 403] 
 |  Regression testing for pic16      
 |  spth 
+|
+|
+|- 
+|  [https://sourceforge.net/p/sdcc/patches/214/ 214] 
+|  [PIC16] strncpy doesn't follow ANSI standard (patch)      
+|  DiegoHerranz 
 |  
 |  
 |
