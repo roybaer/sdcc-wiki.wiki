@@ -1,5 +1,5 @@
 == Release manager ==
-Not yet known
+Maarten Brock
 
 == Target platforms ==
 SDCC binaries will be built for the following platforms, called also "official SDCC platforms":
