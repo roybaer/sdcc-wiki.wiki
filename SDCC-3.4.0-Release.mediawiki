@@ -119,13 +119,6 @@ If you think there is a functionality that should be included or a bug that need
 |  
 |  
 |- 
-|  [https://sourceforge.net/tracker/?func=detail&aid=3502631&group_id=599&atid=100599 3502631] 
-|  gcc-torture-execute-20030408-1 fails for auto variables on s 
-|  spth 
-|  
-|  
-|  
-|- 
 |  [https://sourceforge.net/tracker/?func=detail&aid=3513256&group_id=599&atid=100599 3513256] 
 |  long long integer constants 
 |  spth 
@@ -194,7 +187,7 @@ If you think there is a functionality that should be included or a bug that need
 |  spth 
 |  
 |  
-|  
+|  REJECTED
 |- 
 |  [https://sourceforge.net/p/sdcc/bugs/1693/ 1693] 
 |  False "unreachable code" warnings when using "--nolabelopt"   
@@ -208,7 +201,7 @@ If you think there is a functionality that should be included or a bug that need
 |  spth 
 |  
 |  
-|
+|  REJECTED
 |- 
 |  [https://sourceforge.net/p/sdcc/bugs/1731/ 1731] 
 |  More sdcdb bugs   
@@ -230,6 +223,13 @@ If you think there is a functionality that should be included or a bug that need
 |  
 |  
 |  REJECTED
+|- 
+|  [https://sourceforge.net/tracker/?func=detail&aid=3502631&group_id=599&atid=100599 3502631] 
+|  gcc-torture-execute-20030408-1 fails for auto variables on stack
+|  spth 
+|  
+|  
+|  
 |- 
 |  [https://sourceforge.net/p/sdcc/bugs/2167/ 2167]
 |  Implicit zero in initialization omitted
