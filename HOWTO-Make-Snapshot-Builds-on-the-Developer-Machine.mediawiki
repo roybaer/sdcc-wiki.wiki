@@ -6,7 +6,7 @@ su -l sdcc-builder
 </pre>
 * checkout the sdcc-cf subproject to the sdcc-builder home directory:
 <pre>
-svn co https://sdcc.svn.sourceforge.net/svnroot/sdcc/trunk/sdcc-cf ~
+svn checkout svn://svn.code.sf.net/p/sdcc/code/trunk/sdcc-cf ~
 </pre>
 * backup the original .profile:
 <pre>
@@ -30,7 +30,7 @@ mkdir -p ~/build/sdcc-build
 </pre>
 * checkout sdcc-build subproject into it and make an executable copy of sdcc-build-bootstrap.sh:
 <pre>
-svn co https://sdcc.svn.sourceforge.net/svnroot/sdcc/trunk/sdcc-build ~/build/sdcc-build/
+svn checkout svn://svn.code.sf.net/p/sdcc/code/trunk/sdcc-build ~/build/sdcc-build/
 cp ~/build/sdcc-build/sdcc-build-bootstrap.sh ~/build
 chmod +x ~/build/sdcc-build-bootstrap.sh
 </pre>
