@@ -34,7 +34,7 @@ svn checkout svn://svn.code.sf.net/p/sdcc/code/trunk/sdcc-build ~/build/sdcc-bui
 cp ~/build/sdcc-build/sdcc-build-bootstrap.sh ~/build
 chmod +x ~/build/sdcc-build-bootstrap.sh
 </pre>
-* create the local machine makefile in the ~/.sdcc-build/local directory, usually by copying and modifying one of the existing ~/build/sdcc-build/local/*.mk. The local machine makefile has to be named <hostname>.mk. The <hostname> is the string returned by the "hostname" command up to the (excluding) first dot.
+* create the local machine makefile in the ~/.sdcc-build/local directory, usually by copying and modifying one of the existing ~/build/sdcc-build/local/*.mk. The local machine makefile has to be named <hostname>.mk. The <hostname> is the string returned by the "hostname" command up to the (excluding) first dot. If the system also builds a cross-compiled set, you should also copy the accompanying <hostname>*mingw*.mk file.
 <pre>
 mkdir -p ~/.sdcc_builder/local
 cp ~/build/sdcc-build/local/<one of existing>.mk ~/.sdcc_builder/local/${HOSTNAME}.mk
