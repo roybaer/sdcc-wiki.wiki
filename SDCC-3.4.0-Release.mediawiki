@@ -11,11 +11,11 @@
 |- 
 |  SDCC 3.4.0 RC2 
 |  <strike>2014-03-08</strike> 2014-03-22
-|   
+|  2014-03-27
 |- 
 |  SDCC 3.4.0 Release 
-|  <strike>2014-03-15</strike> 2014-03-27
-|   
+|  <strike>2014-03-15</strike> <strike>2014-03-27</strike> 2014-03-30
+|  
 |}
 
 
