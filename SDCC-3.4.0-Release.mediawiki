@@ -10,11 +10,15 @@
 |  2014-03-16
 |- 
 |  SDCC 3.4.0 RC2 
-|  <strike>2014-03-08</strike> 2014-03-22
+|  <strike>2014-03-08</strike><br> 2014-03-22
 |  2014-03-27
 |- 
+|  SDCC 3.4.0 RC3 
+|  Unplanned
+|  2014-04-05
+|- 
 |  SDCC 3.4.0 Release 
-|  <strike>2014-03-15</strike> <strike>2014-03-27</strike> 2014-03-30
+|  <strike>2014-03-15</strike> <strike>2014-03-27</strike><br> <strike>2014-03-30</strike><br> 2014-04-10
 |  
 |}
 
