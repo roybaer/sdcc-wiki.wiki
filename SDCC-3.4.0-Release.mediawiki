@@ -293,3 +293,5 @@ There is always a problem to create a list of new features when a new SDCC relea
 * Considering ifx optimization in register allocation results in better compilation speed / optimization trade-off.
 * Support for named address spaces in ROM.
 * tlcs90 port.
+* New pic devices (synchronization with MPLABX 2.05).
+* New script which disassembles those hex files, in which Z80 code there is. (z80-disasm.pl)
