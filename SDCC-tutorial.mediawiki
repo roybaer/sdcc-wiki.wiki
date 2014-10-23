@@ -11,3 +11,5 @@ Feel free to add comments (is working or not? is updated? is good?) and new link
 * [http://balau82.wordpress.com/2010/06/13/emulating-8051-serial-port-communication-on-linux/ Emulating 8051 serial port communication on Linux]
 == Z80 port ==
 * [http://colecovision.eu/ColecoVision/development/tutorial0.shtml Introduction to ColecoVision development using sdcc]
+== STM8 port==
+* [http://www.colecovision.eu/stm8/tutorial0.html Dhrystone benchmark on STM8/128-EVAL evaluation board]
