@@ -12,4 +12,4 @@ Feel free to add comments (is working or not? is updated? is good?) and new link
 == Z80 port ==
 * [http://colecovision.eu/ColecoVision/development/tutorial0.shtml Introduction to ColecoVision development using sdcc]
 == STM8 port==
-* [http://www.colecovision.eu/stm8/ comnpiling and running sample programs, benchmarks on STM8 development boards]
+* [http://www.colecovision.eu/stm8/ Compiling and running sample programs, benchmarks on STM8 development boards]
