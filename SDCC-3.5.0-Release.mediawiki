@@ -250,10 +250,17 @@ If you think there is a functionality that should be included or a bug that need
 |  spth 
 |  
 |  
-|  
+| 
 |- 
 |  [https://sourceforge.net/p/sdcc/bugs/2239/ 2239] 
-|   incorrect address generated for global with offset
+|  incorrect address generated for global with offset
+|  spth 
+|  
+|  
+|   
+|- 
+|  [https://sourceforge.net/p/sdcc/bugs/2284/ 2284] 
+|  #2284 CVE-2012-3509 libiberty: integer overflow, leading to heap-buffer overflow by processing certain file headers via bfd binary 
 |  spth 
 |  
 |  
