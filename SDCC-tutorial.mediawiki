@@ -4,8 +4,7 @@ Feel free to add comments (is working or not? is updated? is good?) and new link
 == PIC port ==
 * http://burningsmell.org/pic16f628/
 * http://www.micahcarrick.com/04-25-2005/pic-c-programming-linux.html
-* http://www.btinternet.com/~Peter.Onion/sdcc/sdcc-intro.html
-* http://www.freenet.org.nz/sdcc/
+
 == MCS51/8051 port ==
 * http://wiki.laptop.org/go/SDCC
 * [http://balau82.wordpress.com/2010/06/13/emulating-8051-serial-port-communication-on-linux/ Emulating 8051 serial port communication on Linux]
