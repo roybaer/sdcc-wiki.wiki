@@ -265,6 +265,13 @@ If you think there is a functionality that should be included or a bug that need
 |  
 |  
 |  
+|- 
+|  [https://sourceforge.net/p/sdcc/bugs/2304/ 2304] 
+|  #2304 long and float pointer - bad saving the upper two bytes
+|  spth 
+|  
+|  
+|  
 |}
 
 == Feature List ==
