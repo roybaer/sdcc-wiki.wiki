@@ -287,3 +287,5 @@ There is always a problem to create a list of new features when a new SDCC relea
 
 * Many fixes and improvements in the stm8 port
 * --disable-non-free configure option
+* z80 port fixes
+* long long fixes
