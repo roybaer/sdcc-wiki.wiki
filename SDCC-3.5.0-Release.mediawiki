@@ -279,6 +279,13 @@ If you think there is a functionality that should be included or a bug that need
 |  
 |  
 |  DONE
+|- 
+|  [https://sourceforge.net/p/sdcc/bugs/2313/ 2313] 
+|  #2313 Internal error: validateLink failed
+|  spth 
+|  
+|  
+|  
 |}
 
 == Feature List ==
