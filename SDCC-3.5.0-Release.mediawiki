@@ -284,8 +284,8 @@ If you think there is a functionality that should be included or a bug that need
 |  #2313 Internal error: validateLink failed
 |  spth 
 |  
-|  
-|  
+|  Erik
+|  DONE
 |}
 
 == Feature List ==
