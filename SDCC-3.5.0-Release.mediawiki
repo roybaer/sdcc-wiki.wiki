@@ -297,3 +297,4 @@ There is always a problem to create a list of new features when a new SDCC relea
 * z80 port fixes
 * long long fixes
 * Changed default language dialect from --std-sdcc89 to --std-sdcc99
+* Reorganized and updated manual
