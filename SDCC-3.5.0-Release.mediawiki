@@ -298,3 +298,4 @@ There is always a problem to create a list of new features when a new SDCC relea
 * long long fixes
 * Changed default language dialect from --std-sdcc89 to --std-sdcc99
 * Reorganized and updated manual
+* Reduced memory consumption
