@@ -298,4 +298,5 @@ There is always a problem to create a list of new features when a new SDCC relea
 * long long fixes
 * Changed default language dialect from --std-sdcc89 to --std-sdcc99
 * Reorganized and updated manual
-* Reduced memory consumption
+* Reduced memory consumption (most noticeable for high --max-allocs-per-node)
+* Faster compilation for stm8 (most noticeable for high --max-allocs-per-node)
