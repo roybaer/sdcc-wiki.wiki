@@ -235,8 +235,8 @@ If you think there is a functionality that should be included or a bug that need
 |  [PIC16] strncpy doesn't follow ANSI standard (patch)      
 |  DiegoHerranz 
 |
-|
-|  
+|  spth
+|  DONE
 |- 
 |  [https://sourceforge.net/p/sdcc/bugs/1866/ 1866] 
 |  [PIC16] Global variables not initialized to 0 by default (maybe enable crt0iz as default)
