@@ -300,5 +300,5 @@ There is always a problem to create a list of new features when a new SDCC relea
 * Reorganized and updated manual
 * Reduced memory consumption (most noticeable for high --max-allocs-per-node)
 * Faster compilation for stm8 (most noticeable for high --max-allocs-per-node)
-* atoll() function for conveersion of strings to long long.
-* __z88dk_fastcall calling convention for compability with z88dk.
+* atoll() function for conversion of strings to long long.
+* __z88dk_fastcall and __z88dk_callee calling conventions for more efficient function calls and better compability with z88dk.
