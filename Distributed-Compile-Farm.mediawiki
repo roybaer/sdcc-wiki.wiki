@@ -10,7 +10,7 @@ We (the SDCC developers) had to find a replacement for the SF CF, so we tried to
 
 == The Distributed Compile Farm design ==
 
-The basic idea behind the Distributed Compile Farm (DCF) is to have many "builders" having access to a common machine running the DCF Mediator. The "builder" builds the build on his own machine and sends the build to the DCF server. The DCF Mediator then transfers the build to the SourceForge WEB server:
+The basic idea behind the Distributed Compile Farm (DCF) is to have many "builders" having access to a common machine running the DCF Mediator. For an overview of all current "builders" see [[SDCC Snapshot Builds]]. The "builder" builds the build on his own machine and sends the build to the DCF server. The DCF Mediator then transfers the build to the SourceForge WEB server:
 *every "builder" has his own account and ssh key on the SDCC DCF
 *the DCF Mediator periodically scans the builder's home directories and transfers the builds to SourceForge WEB server using the SF ssh key
 
