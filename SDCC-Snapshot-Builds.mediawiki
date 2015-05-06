@@ -111,12 +111,12 @@ Only few SDCC developers know the host names, IP address and ports of the build 
 |  1.49.0 
 |  0.8.6 
 |- 
-|  wizard 
-|  ARMv6 armhf Rasbian 
+|  raspberrypi 
+|  ARMv6 GNU/Linux 3.12 (Debian 7)
 |  armv6l&minus;unknown&minus;linux&minus;gnueabihf 
 |  gcc (Debian 4.6.3-8+rpi1) 4.6.3 
 |  2.13-1 
-|  1.50.0 
+|  1.49.0 
 |  0.8.6 
 |}
 
