@@ -1,0 +1,63 @@
+== Release manager ==
+Maarten Brock
+
+== Target platforms ==
+SDCC binaries will be built for the following platforms, called also "official SDCC platforms":
+*Microsoft Windows 2000 and above (win32) 32bit x86
+ It is was reported that [http://sourceforge.net/tracker/index.php?func=detail&aid=1631528&group_id=599&atid=100599 SDCC Hangs on Win98 SE], but Borut couldn't reproduce it.
+ This means that SDCC runs on Windows 95/98/ME platforms too, but they are not officially supported.
+*Microsoft Windows Vista and above (win64) 64bit
+*glibc based Linux (linux) 32bit x86
+*Mac OS X (darwin) 32bit ppc and i386 universal binaries
+
+gcc and command line tools will be used to build ports on all platforms. Windows ports will be cross-compiled on Linux host.
+
+== Processor targets ==
+Some targets are not ready or are no longer maintained. Any mature targets must be included and must pass the regression tests. Any others may be disabled in the binary to meet the acceptance criteria.
+
+*Mature, on-going maintenance: mcs51, ds390, z80, z180, r2k, r3ka, gbz80, hc08, s08 and stm8.
+*Preliminary, in development: pic14, pic16 and tlcs90.
+*Unknown status: TININative, ds400.
+*No longer maintained: avr, xa51.
+
+== Deliverables ==
+The final deliverables will be:
+*A source archive that can rebuild all binaries
+*A documentation archive
+*An executable, NSIS based installer for Windows
+*A tarball that installs in /usr/local for Linux
+*A tarball that installs in /Developer/SDCC for Mac OS X
+
+== Acceptance criteria ==
+The release needs to at minimum:
+*Have an updated README
+*Compile without warnings or errors on all platforms
+*Pass regression tests on all "Mature" targets: mcs51, ds390, z80, z180, r2k, r3ka, gbz80, hc08, s08 and stm8 on Linux, Windows and Mac OS X
+
+== Schedule ==
+This schedule has no dates attached due to the volunteer nature of the project, however the release manager will try to keep things moving.
+
+The schedule and approximate timings are:
+#Announce intention to do a release '''(DONE 2015-05-25)'''
+#Take feedback and wish list items
+#Change the version number in .version, sdcc.spec, doc/sdccman.lyx, doc/INSTALL.txt and everywhere else it appears
+#Announce a code freeze
+##The release candidate RC1 svn tag will be created. ''NOTE: the tag should be created on a complete sdcc trunk: http://svn.code.sf.net/p/sdcc/code/trunk''
+##The release manager will make a release candidate RC1
+##RC1 deliverables will be released to the staging area so that people can test the installers.
+##Bugs (packaging, documentation, ...) found in RC1 will be fixed
+##The release candidate RC2 svn tag will be created. ''NOTE: the tag should be created on a complete sdcc trunk: http://svn.code.sf.net/p/sdcc/code/trunk''
+##The release manager will make a release candidate RC2
+##RC2 deliverables will be released to the staging area so that people can test the installers.
+##Bugs (packaging, documentation, ...) found in RC2 will be fixed
+#The release svn tag will be created. ''NOTE: the tag should be created on a complete sdcc trunk: http://svn.code.sf.net/p/sdcc/code/trunk''
+#The release manager will make the release deliverables.
+#Quick test of the installers
+#Deliverables will be blessed and released
+#Mark the new files as default download for their operating system.
+#The release will be announced on [http://sourceforge.net/news/?group_id=599 SourceForge News], [mailto:sdcc-devel@lists.sourceforge.net sdcc-devel] and [mailto:sdcc-user@lists.sourceforge.net sdcc-user] mailing lists
+
+== Tasks ==
+Random set of tasks that someone might want to do:
+*Update the web page before and after the release
+*Update the documentation
