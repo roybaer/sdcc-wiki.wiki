@@ -61,7 +61,7 @@ If you think there is a functionality that should be included or a bug that need
 |  spth 
 |   
 |   
-|  
+|  postpone
 |- 
 |   
 |  sdas merge with asxxxx 5.0 
@@ -82,14 +82,14 @@ If you think there is a functionality that should be included or a bug that need
 |  spth 
 |  
 |  
-|  
+|  postpone
 |- 
 |  [https://sourceforge.net/tracker/?func=detail&aid=674638&group_id=599&atid=350599 674638] 
 |  structures cannot be passed as function parameters 
 |  spth 
 |  
 |  
-|  
+|  postpone
 |- 
 |  [https://sourceforge.net/tracker/?func=detail&aid=3326880&group_id=599&atid=350599 3326880] 
 |  float classification macros 
@@ -117,7 +117,7 @@ If you think there is a functionality that should be included or a bug that need
 |  spth 
 |  
 |  
-|  
+|  ?
 |- 
 |  [https://sourceforge.net/tracker/?func=detail&aid=3513256&group_id=599&atid=100599 3513256] 
 |  long long integer constants 
@@ -138,14 +138,14 @@ If you think there is a functionality that should be included or a bug that need
 |  spth 
 |  
 |  
-|  
+|  DONE
 |- 
 |  [https://sourceforge.net/tracker/?func=detail&aid=3289630&group_id=599&atid=350599 3289630] 
 |  variable length arrays 
 |  spth 
 |  
 |  
-|  
+|  postpone
 |- 
 |  [https://sourceforge.net/tracker/?func=detail&aid=3495899&group_id=599&atid=100599 3495899] 
 |  CSE ignores pointer aliasing problems. 
