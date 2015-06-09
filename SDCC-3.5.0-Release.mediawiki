@@ -61,7 +61,7 @@ If you think there is a functionality that should be included or a bug that need
 |  spth 
 |   
 |   
-|  postpone
+|  POSTPONED
 |- 
 |   
 |  sdas merge with asxxxx 5.0 
@@ -82,56 +82,56 @@ If you think there is a functionality that should be included or a bug that need
 |  spth 
 |  
 |  
-|  postpone
+|  POSTPONED
 |- 
 |  [https://sourceforge.net/tracker/?func=detail&aid=674638&group_id=599&atid=350599 674638] 
 |  structures cannot be passed as function parameters 
 |  spth 
 |  
 |  
-|  postpone
+|  POSTPONED
 |- 
 |  [https://sourceforge.net/tracker/?func=detail&aid=3326880&group_id=599&atid=350599 3326880] 
 |  float classification macros 
 |  spth 
 |  
 |  
-|  
+|  POSTPONED
 |- 
 |  [https://sourceforge.net/tracker/?func=detail&aid=3486540&group_id=599&atid=100599 3486540] 
 |  gcc-torture-execute-pr38212 fails 
 |  spth 
 |  
 |  
-|  
+|  POSTPONED
 |- 
 |  [https://sourceforge.net/tracker/?func=detail&aid=3486535&group_id=599&atid=100599 3486535] 
 |  gcc-torture-execute-pr20466-1 fails 
 |  spth 
 |  
 |  
-|  
+|  POSTPONED
 |- 
 |  [https://sourceforge.net/tracker/?func=detail&aid=3502632&group_id=599&atid=100599 3502632] 
 |  gcc-torture-execute-20010224-1 fails for z80-related 
 |  spth 
 |  
 |  
-|  ?
+|  POSTPONED
 |- 
 |  [https://sourceforge.net/tracker/?func=detail&aid=3513256&group_id=599&atid=100599 3513256] 
 |  long long integer constants 
 |  spth 
 |  
 |  
-|  
+|  POSTPONED
 |- 
 |  [https://sourceforge.net/tracker/?func=detail&aid=3486538&group_id=599&atid=100599 3486538] 
 |  gcc-torture-execute-pr28982a fails on r2k 
 |  spth 
 |  
 |  
-|  
+|  POSTPONED
 |- 
 |  [https://sourceforge.net/tracker/?func=detail&aid=3540054&group_id=599&atid=100599 3540054] 
 |  Compiler error with string initializer constants 
@@ -145,63 +145,63 @@ If you think there is a functionality that should be included or a bug that need
 |  spth 
 |  
 |  
-|  postpone
+|  POSTPONED
 |- 
 |  [https://sourceforge.net/tracker/?func=detail&aid=3495899&group_id=599&atid=100599 3495899] 
 |  CSE ignores pointer aliasing problems. 
 |  spth 
 |  
 |  
-|  
+|  POSTPONED
 |- 
 |  [https://sourceforge.net/tracker/?func=detail&aid=3512525&group_id=599&atid=100599 3512525] 
 |  Macros in float.h 
 |  spth 
 |  
 |  
-|  
+|  POSTPONED
 |- 
 |  [https://sourceforge.net/tracker/?func=detail&aid=3575227&group_id=599&atid=100599 3575227] 
 |  Initialized data stored twice in the output (string lit.) 
 |  spth 
 |  
 |  
-|  
+|  POSTPONED
 |- 
 |  [https://sourceforge.net/tracker/?func=detail&aid=3573141&group_id=599&atid=350599 3573141] 
 |  Handle static vars like global ones in initialization 
 |  spth 
 |  
 |  
-|  
+|  POSTPONED
 |- 
 |  [https://sourceforge.net/p/sdcc/feature-requests/327/ 327] 
 |  mcs51 code in device/lib  
 |  spth 
 |  
 |  
-|  
+|  POSTPONED
 |- 
 |  [https://sourceforge.net/p/sdcc/bugs/1693/ 1693] 
 |  False "unreachable code" warnings when using "--nolabelopt"   
 |  spth 
 |  
 |  
-|  
+|  POSTPONED
 |- 
 |  [https://sourceforge.net/p/sdcc/bugs/1731/ 1731] 
 |  More sdcdb bugs   
 |  spth 
 |  
 |  
-|  
+|  POSTPONED
 |- 
 |  [https://sourceforge.net/p/sdcc/bugs/2070/ 2070] 
 |  Linker uses wrong output filename    
 |  spth 
 |  
 |  
-|  
+|  POSTPONED
 |- 
 |  [https://sourceforge.net/tracker/?func=detail&aid=3502631&group_id=599&atid=100599 3502631] 
 |  gcc-torture-execute-20030408-1 fails for auto variables on stack
@@ -229,7 +229,7 @@ If you think there is a functionality that should be included or a bug that need
 |  spth 
 |
 |
-|  
+|  POSTPONED
 |- 
 |  [https://sourceforge.net/p/sdcc/patches/214/ 214] 
 |  [PIC16] strncpy doesn't follow ANSI standard (patch)      
@@ -243,14 +243,14 @@ If you think there is a functionality that should be included or a bug that need
 |  DiegoHerranz 
 |  
 |  
-|  
+|  POSTPONED
 |- 
 |  [https://sourceforge.net/p/sdcc/bugs/2241/ 2241] 
 |  wrong code generated for a function call inside nested loops
 |  spth 
 |  
 |  
-| 
+|  POSTPONED
 |- 
 |  [https://sourceforge.net/p/sdcc/bugs/2239/ 2239] 
 |  incorrect address generated for global with offset
@@ -264,7 +264,7 @@ If you think there is a functionality that should be included or a bug that need
 |  spth 
 |  
 |  
-|  
+|  POSTPONED
 |- 
 |  [https://sourceforge.net/p/sdcc/bugs/2304/ 2304] 
 |  #2304 long and float pointer - bad saving the upper two bytes
