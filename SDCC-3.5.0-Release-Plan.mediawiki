@@ -39,12 +39,12 @@ This schedule has no dates attached due to the volunteer nature of the project, 
 
 The schedule and approximate timings are:
 #Announce intention to do a release '''(DONE 2015-05-25)'''
-#Take feedback and wish list items
-#Change the version number in .version, sdcc.spec, doc/sdccman.lyx, doc/INSTALL.txt and everywhere else it appears
-#Announce a code freeze
-##The release candidate RC1 svn tag will be created. ''NOTE: the tag should be created on a complete sdcc trunk: http://svn.code.sf.net/p/sdcc/code/trunk''
-##The release manager will make a release candidate RC1
-##RC1 deliverables will be released to the staging area so that people can test the installers.
+#Take feedback and wish list items '''(DONE 2015-06-06)'''
+#Change the version number in .version, sdcc.spec, doc/sdccman.lyx, doc/INSTALL.txt and everywhere else it appears '''(DONE 2015-06-06)'''
+#Announce a code freeze '''(DONE 2015-06-06)'''
+##The release candidate RC1 svn tag will be created. ''NOTE: the tag should be created on a complete sdcc trunk: http://svn.code.sf.net/p/sdcc/code/trunk'' '''(DONE 2015-06-09)'''
+##The release manager will make a release candidate RC1 '''(DONE 2015-06-09)'''
+##RC1 deliverables will be released to the staging area so that people can test the installers. '''(DONE 2015-06-09)'''
 ##Bugs (packaging, documentation, ...) found in RC1 will be fixed
 ##The release candidate RC2 svn tag will be created. ''NOTE: the tag should be created on a complete sdcc trunk: http://svn.code.sf.net/p/sdcc/code/trunk''
 ##The release manager will make a release candidate RC2
