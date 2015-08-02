@@ -216,13 +216,6 @@ If you think there is a functionality that should be included or a bug that need
 |  
 |  
 |  
-|- 
-|  [https://sourceforge.net/p/sdcc/bugs/2284/ 2284] 
-|  #2284 CVE-2012-3509 libiberty: integer overflow, leading to heap-buffer overflow by processing certain file headers via bfd binary 
-|  spth 
-|  
-|  
-|  
 |}
 
 == Feature List ==
