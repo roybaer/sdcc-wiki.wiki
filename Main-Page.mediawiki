@@ -8,13 +8,18 @@ This Wiki has been set up to track
 *SDCC releases, including requirements, targets, the plan and current status
 *SDCC development related documentation
 
-== [[SDCC 3.5.0 Release]] ==
+== Future [[SDCC 3.6.0 Release]] ==
 
 == [[Current Development]] ==
 
 == [[SDCC Library Licenses]] ==
 
 == [[SDCC ASXXXX License]] ==
+
+== User Documentation ==
+*[[Standard compliance]]
+*[[SDCC_tutorial| Sdcc Tutorial]]
+*[[z80_port| z80/z180/r2k/r3ka/gbz80 port]]
 
 == TODO Lists ==
 *[[Borut's TODO list]]
@@ -25,11 +30,6 @@ This Wiki has been set up to track
 *[[z80 code size]]
 *[[hc08 code size]]
 *[[stm8 code size]]
-
-== User Documentation ==
-*[[Standard compliance]]
-*[[SDCC_tutorial| Sdcc Tutorial]]
-*[[z80_port| z80/z180/r2k/r3ka/gbz80 port]]
 
 == Developer Documentation ==
 *[[SDCC coding style]]
@@ -60,6 +60,7 @@ This Wiki has been set up to track
 *[[SDCPP history]]
 
 == Old Releases ==
+*[[SDCC 3.5.0 Release]]
 *[[SDCC 3.4.0 Release]]
 *[[SDCC 3.3.0 Release]]
 *[[SDCC 3.2.0 Release]]
