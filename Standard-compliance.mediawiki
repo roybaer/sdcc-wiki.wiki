@@ -4,7 +4,6 @@ Use --std-c89 to compile in this mode.
 Not yet implemented in sdcc:
 * Data type double.
 * Structures and unions can not be assigned, passed as function parameters or return values.
-* Diagnosis for qualifiers occuring multiple times in qualifier-specifier lists (sdcc always behaves according to the C99 standard in this respect).
 
 Not yet implemented in some ports:
 * Functions are not reentrant unless explicitly declared as such or --stack-auto is specified in the mcs51, hc08 and s08 ports.
