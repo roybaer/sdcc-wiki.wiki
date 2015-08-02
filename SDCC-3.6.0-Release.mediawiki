@@ -193,8 +193,8 @@ If you think there is a functionality that should be included or a bug that need
 |  Linker uses wrong output filename    
 |  spth 
 |  
-|  
-|  
+|  Ben Shi
+|  DONE
 |- 
 |  [https://sourceforge.net/p/sdcc/feature-requests/403/ 403] 
 |  Regression testing for pic16      
