@@ -55,3 +55,4 @@ Not yet implemented in some ports:
 == Embedded C ==
 SDCC supports Embedded C named address spaces, both intrinsic (depending on the port) and user-defined.
 The fixed-point math support in the pic ports is not standard-compliant.
+Other parts of the standard are not supported.
