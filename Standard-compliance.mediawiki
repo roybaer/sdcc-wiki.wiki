@@ -53,5 +53,5 @@ Not yet implemented in some ports:
 * There is no support for data types long long, unsigned long long, int_fast64_t, int_least64_t, int64_t, uint_fast64_t, uint_least64_t, uint64_t in the mcs51, ds390, ds400, pic14, pic16 and xa51 ports.
 
 == Embedded C ==
-While sdcc supports some of this standard's features (e.g. fixed-point math on the pic port, named address spaces in the mcs51 port) it does so in a way inconsistent with the standard.
-Standard-compliant named address spaces are currently supported for bank-switching of data memory only.
+SDCC supports Embedded C named address spaces, both intrinsic (depending on the port) and user-defined.
+The fixed-point math support in the pic ports is not standard-compliant.
