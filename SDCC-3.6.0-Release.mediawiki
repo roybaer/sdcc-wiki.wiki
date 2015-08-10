@@ -216,6 +216,41 @@ If you think there is a functionality that should be included or a bug that need
 |  
 |  
 |  
+|- 
+|  [https://sourceforge.net/p/sdcc/feature-requests/451/ 451] 
+|  Intermingled declarations and code
+|  spth 
+|  
+|  
+| 
+|- 
+|  [https://sourceforge.net/p/sdcc/feature-requests/165/ 165] 
+|  C99 compliance: for (int i=0; ...
+|  spth 
+|  
+|  
+| 
+|- 
+|  [https://sourceforge.net/p/sdcc/feature-requests/332/ 332] 
+|  Compound literals
+|  spth 
+|  
+|  
+| 
+|- 
+|  [https://sourceforge.net/p/sdcc/feature-requests/127/ 127] 
+|  Support for Unicode character strings 
+|  spth 
+|  
+|  
+| 
+|- 
+|  [https://sourceforge.net/p/sdcc/feature-requests/450/ 450] 
+|  K & R function style
+|  spth 
+|  
+|  
+| 
 |}
 
 == Feature List ==
