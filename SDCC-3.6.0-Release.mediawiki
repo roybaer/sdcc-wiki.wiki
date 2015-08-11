@@ -259,4 +259,4 @@ There is always a problem to create a list of new features when a new SDCC relea
 
 * Merged upstream binutils 2.25
 * Workaround for stm8 division hardware bug
-* Diagnostic for missing type specifier
+* Diagnostic for missing type specifier: No implicit int outside of C90 mode anymore.
