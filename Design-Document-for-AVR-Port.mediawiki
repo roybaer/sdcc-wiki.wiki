@@ -75,13 +75,25 @@ R28-R29(Y) -  Stack Frame (Same as IAR)
 R26-R27(X) -  GPRs assigned to pointers (non generic pointers).
 R30-R31(Z) -  GPRs assigned to pointers (non generic pointers).
 
+</pre>
+Christoph Redecker
+[http://www.avrbeginners.net/new/wp-content/uploads/2011/08/avrbeginners_04_Jumps_Calls_and_the_Stack_1.0.1.pdf "AVR Assembler Tutorial"] p. 9
+suggests speeding up interrupt routines by
+reserving one register that is only used by interrupt routines,
+and never used in the main code.
+
+Consider maybe tweaking this to be compatible with
+[http://www.nongnu.org/avr-libc/user-manual/FAQ.html#faq_reg_usage the AVR-libc calling convention].
+<pre>
+
 V) Parameter passing & return values
 ------------------------------------
 Registers R0-R7 (eight) registers will be used for parameter passing.
 Unlike the 8051 port the AVR port will pass the first eight bytes of
 parameters in a registers (8051 passes only the first parameter in
-registers), the exception being.. part of a parameter will not be put
-into registers.
+registers).
+Each parameter that doesn't entirely fit in those registers will be entirely passed on the stack
+(we won't put part of a parameter in registers and part on the stack).
 
 Examples
 int foo (char a,long b);
@@ -107,3 +119,9 @@ width of the stack pointer.
 --model-small - stack pointer 8 bit
 --model-large - stack pointer 16 bit.
 </pre>
+
+== Further reading ==
+
+* [https://books.google.com/books?id=ZeMIAAAAQBAJ "Embedded C Programming and the Atmel AVR"] (in particular should we support this approach?: "The putchar() function transmits a character using the USART" by default, unless the programmer the programmer defines a putchar() function and "#define _ALTERNATE_PUTCHAR_" before "#include <stdio.h>").
+* [http://www.atmel.com/images/doc1497.pdf "AVR035: Efficient C Coding for AVR"].
+* [http://www.atmel.com/Images/doc42055.pdf "Atmel AT1886: Mixing Assembly and C"].
