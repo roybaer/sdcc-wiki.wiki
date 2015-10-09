@@ -208,7 +208,7 @@ If you think there is a functionality that should be included or a bug that need
 |  DiegoHerranz 
 |  
 |  
-|  
+|  QUASIDONE
 |- 
 |  [https://sourceforge.net/p/sdcc/bugs/2241/ 2241] 
 |  wrong code generated for a function call inside nested loops
