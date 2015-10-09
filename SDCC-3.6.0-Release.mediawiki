@@ -251,6 +251,20 @@ If you think there is a functionality that should be included or a bug that need
 |  
 |  
 | 
+|- 
+|  [https://sourceforge.net/p/sdcc/bugs/2425/ 2425] 
+|  Compiling in C11 mode: Lack of preprocessor support
+|  spth 
+|  
+|  
+| 
+|- 
+|  [https://sourceforge.net/p/sdcc/bugs/2405/ 2405] 
+|  Missing pdf bookmarks in manual
+|  spth 
+|  
+|  
+| 
 |}
 
 == Feature List ==
