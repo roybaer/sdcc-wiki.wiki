@@ -1,4 +1,4 @@
-== ISO C90 and ANSI C89 ==
+== ISO C90 / ANSI C89 ==
 Use --std-c89 to compile in this mode.
 
 Not yet implemented in sdcc:
@@ -9,7 +9,8 @@ Not yet implemented in sdcc:
 Not yet implemented in some ports:
 * Functions are not reentrant unless explicitly declared as such or --stack-auto is specified in the mcs51, hc08 and s08 ports.
 
-== ISO C95 ==
+== ISO C95 / ISO C 94 ==
+Use --std-c95 to compile in this mode.
 
 Not yet implemented in sdcc:
 * Data type double.
