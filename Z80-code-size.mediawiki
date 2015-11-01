@@ -12,7 +12,7 @@ A history of code size in sdcc and a comparison to other compilers.
 ! IAR 4.06A 
 ! hand asm 
 ! sdcc 3.1.5 #7830¹ 
-! sdcc-lospre #8070¹
+! sdcc-lospre #8070¹²
 ! sdcc 3.5.5 #9383¹
 |- 
 |  cvu_vinb.c 
