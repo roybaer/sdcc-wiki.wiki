@@ -13,6 +13,7 @@ A history of code size in sdcc and a comparison to other compilers.
 ! hand asm 
 ! sdcc 3.1.5 #7830¹ 
 ! sdcc-lospre #8070¹
+! sdcc 3.5.5 #9383¹
 |- 
 |  cvu_vinb.c 
 |  18 
@@ -22,6 +23,7 @@ A history of code size in sdcc and a comparison to other compilers.
 |  '''9''' 
 |   
 |  12 
+|  12
 |  12
 |- 
 |  galois_lfsr.c 
@@ -33,6 +35,7 @@ A history of code size in sdcc and a comparison to other compilers.
 |  13 
 |  27 
 |  '''18'''
+|  25
 |- 
 |  get_tile.c 
 |  202 
@@ -41,8 +44,9 @@ A history of code size in sdcc and a comparison to other compilers.
 |  171 
 |  124 
 |   
-|  '''109''' 
-|  '''109'''
+|  109'
+|  109
+|  '''103'''
 |- 
 |  huffman_iterative.c 
 |  fails / 385 
@@ -53,6 +57,7 @@ A history of code size in sdcc and a comparison to other compilers.
 |  89 
 |  241 
 |  215
+|  206
 |- 
 |  huffman_recursive.c 
 |  fails / 521 
@@ -63,6 +68,7 @@ A history of code size in sdcc and a comparison to other compilers.
 |   
 |  240 
 |  224
+|  221
 |- 
 |  init_loop.c 
 |  74 
@@ -71,8 +77,9 @@ A history of code size in sdcc and a comparison to other compilers.
 |  fails 
 |  38 
 |   
-|  '''26''' 
-|  '''26'''
+|  26
+|  26
+|  '''25'''
 |- 
 |  insertion_sort.c 
 |  301 
@@ -83,6 +90,7 @@ A history of code size in sdcc and a comparison to other compilers.
 |  138 
 |  147 
 |  134
+|  139
 |- 
 |  memcpy_compression.c 
 |  fails / 80 
@@ -93,6 +101,7 @@ A history of code size in sdcc and a comparison to other compilers.
 |   
 |  77 
 |  77
+|  73
 |- 
 |  memtovmemcpy.c 
 |  118 
@@ -102,6 +111,7 @@ A history of code size in sdcc and a comparison to other compilers.
 |  '''60''' 
 |   
 |  75 
+|  75
 |  75
 |- 
 |  play_music.c 
@@ -113,6 +123,7 @@ A history of code size in sdcc and a comparison to other compilers.
 |   
 |  584 
 |  545
+|  586
 |- 
 |  sdcc_mullong.c 
 |  340 
@@ -123,6 +134,7 @@ A history of code size in sdcc and a comparison to other compilers.
 |   
 |  575 
 |  559
+|  595
 |- 
 |  set_screen_mode.c 
 |  fails / 95 
@@ -132,6 +144,7 @@ A history of code size in sdcc and a comparison to other compilers.
 |  50 
 |   
 |  '''49''' 
+|  50
 |  50
 |- 
 |  set_sprite_x.c 
@@ -143,6 +156,7 @@ A history of code size in sdcc and a comparison to other compilers.
 |  60 
 |  110 
 |  98
+|  93
 |- 
 |  z88dk-mktime.c 
 |  453 
@@ -153,6 +167,7 @@ A history of code size in sdcc and a comparison to other compilers.
 |   
 |  561 
 |  561
+|  482
 |- 
 |  total 
 |  fails / 3592 
@@ -163,6 +178,7 @@ A history of code size in sdcc and a comparison to other compilers.
 |   
 |  2832 
 |  2703
+|  2685
 |}
 
 == Rabbit 2000 Code size comparison (bytes): ==
