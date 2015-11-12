@@ -2,7 +2,7 @@
 Use --std-c89 to compile in this mode.
 
 Not yet implemented in sdcc:
-* Data type double.
+* Data type double, long double. 
 * Structures and unions can not be assigned, passed as function parameters or return values.
 * K & R style function declarations.
 
