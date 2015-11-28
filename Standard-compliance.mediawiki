@@ -43,7 +43,7 @@ Not yet implemented in sdcc:
 * Structures and unions can not be assigned, passed as function parameters or return values.
 * Intermingled declarations and code (variable declaration no longer restricted to file scope or the start of a compound statement (block)).
 * Compound literals.
-* u and U string literals.
+* L, u and U string literals.
 
 Not yet implemented in some ports:
 * Support for _Bool / bool is incomplete (no pointers to bool, or bool inside a struct) in the mcs51, ds390 and xa51 ports.
