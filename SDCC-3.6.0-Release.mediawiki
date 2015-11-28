@@ -279,5 +279,4 @@ There is always a problem to create a list of new features when a new SDCC relea
 * pic16 port now uses standard-compliant crt0iz that initializes static and globals to 0 by default.
 * ISO C95 and ISO C11 wide character constants
 * New memory management with lower overhead
-* ISO C95 wide string literals
 * Changed default language dialect to --std-sdcc11
