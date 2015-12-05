@@ -25,7 +25,16 @@ Only few SDCC developers know the host names, IP address and ports of the build 
 |  1.47.0 
 |  0.8.6 
 |- 
-|  derna 
+|  cf-i386-debian
+|  Erik Petrich
+|  i386 GNU/Linux 3.16 (Debian 8) 
+|  i386&minus;unknown&minus;linux2.5,<br>i586&minus;mingw32msvc,<br>i586&minus;mingw32msvc&minus;setup 
+|  gcc (GCC) 4.9.2,<br>i586&minus;mingw32msvc&minus;gcc (GCC) 4.8.5 
+|  2.19-18 
+|  1.50.0,<br>1.50.0 
+|  0.9 
+|- 
+|  derna (offline) 
 |  Roelof 't Hooft
 |  i386 GNU/Linux 2.6 (Debian) 
 |  i386&minus;unknown&minus;linux2.5,<br>i586&minus;mingw32msvc,<br>i586&minus;mingw32msvc&minus;setup 
@@ -43,7 +52,7 @@ Only few SDCC developers know the host names, IP address and ports of the build 
 |  1.50.0 
 |  0.8.6 
 |- 
-|  macspot 
+|  macspot (offline)
 |  Brian Witt
 |  i386 Mac OS X 10.4.11 (Darwin Kernel Version 8.11.1) 
 |  i386_universal&minus;apple&minus;macosx 
