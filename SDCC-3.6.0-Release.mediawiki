@@ -280,3 +280,4 @@ There is always a problem to create a list of new features when a new SDCC relea
 * ISO C95 and ISO C11 wide character constants
 * New memory management with lower overhead
 * Changed default language dialect to --std-sdcc11
+* ELF/DWARF support for stm8
