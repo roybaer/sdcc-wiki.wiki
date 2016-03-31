@@ -282,3 +282,4 @@ There is always a problem to create a list of new features when a new SDCC relea
 * Changed default language dialect to --std-sdcc11
 * ELF/DWARF support for stm8
 * char is now unsigned by default (old behaviour can be restored using --fsigned-char)
+* ISO C95 and ISO C11 wide string literals (outside of array initialization)
