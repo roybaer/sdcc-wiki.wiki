@@ -16,7 +16,6 @@ Not yet implemented in sdcc:
 * Data type double, long double. 
 * Structures and unions can not be assigned, passed as function parameters or return values.
 * Diagnosis for qualifiers occuring multiple times in qualifier-specifier lists (sdcc always behaves according to the C99 standard in this respect).
-* L string literals in array initialization.
 
 Not yet implemented in some ports:
 * Functions are not reentrant unless explicitly declared as such or --stack-auto is specified in the mcs51, hc08 and s08 ports.
@@ -30,7 +29,6 @@ Not yet implemented in sdcc:
 * Intermingled declarations and code (variable declaration no longer restricted to file scope or the start of a compound statement (block)).
 * Compound literals.
 * Variable-length arrays.
-* L string literals in array initialization.
 
 Not yet implemented in some ports:
 * Support for _Bool / bool is incomplete (no pointers to bool, or bool inside a struct) in the mcs51, ds390 and xa51 ports.
@@ -45,7 +43,6 @@ Not yet implemented in sdcc:
 * Structures and unions can not be assigned, passed as function parameters or return values.
 * Intermingled declarations and code (variable declaration no longer restricted to file scope or the start of a compound statement (block)).
 * Compound literals.
-* L, u and U string literals in array initialization.
 
 Not yet implemented in some ports:
 * Support for _Bool / bool is incomplete (no pointers to bool, or bool inside a struct) in the mcs51, ds390 and xa51 ports.
