@@ -283,3 +283,4 @@ There is always a problem to create a list of new features when a new SDCC relea
 * ELF/DWARF support for stm8
 * char is now unsigned by default (old behaviour can be restored using --fsigned-char)
 * ISO C95 and ISO C11 wide string literals
+* Basic standard library support for wide characters: c16rtomb(), mbrtoc16(), mbsinit(), mbtowc(), mbrlen(), mbrtoc32, c32rtomb(), mbrtowc(), wcrtomb(), mblen(), wctomb().
