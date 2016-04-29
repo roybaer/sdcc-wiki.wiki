@@ -273,15 +273,15 @@ There is always a problem to create a list of new features when a new SDCC relea
 
 * Merged upstream binutils 2.25
 * Workaround for stm8 division hardware bug
-* Diagnostic for missing type specifier: No implicit int outside of C90 mode anymore.
+* Diagnostic for missing type specifier: No implicit int outside of C90 mode anymore
 * C11 generic selections
 * Character constants are now of type int instead of char.
-* pic16 port now uses standard-compliant crt0iz that initializes static and globals to 0 by default.
+* pic16 port now uses standard-compliant crt0iz that initializes static and globals to 0 by default
 * ISO C95 and ISO C11 wide character constants
 * New memory management with lower overhead
 * Changed default language dialect to --std-sdcc11
 * ELF/DWARF support for stm8
 * char is now unsigned by default (old behaviour can be restored using --fsigned-char)
 * ISO C95 and ISO C11 wide string literals
-* Basic standard library support for wide characters: c16rtomb(), mbrtoc16(), mbsinit(), mbtowc(), mbrlen(), mbrtoc32, c32rtomb(), mbrtowc(), wcrtomb(), mblen(), wctomb().
-* Reorganized interrupt handling for z80-related backends
+* Basic standard library support for wide characters: c16rtomb(), mbrtoc16(), mbsinit(), mbtowc(), mbrlen(), mbrtoc32, c32rtomb(), mbrtowc(), wcrtomb(), mblen(), wctomb()
+* Reorganized interrupt handling for z80, z180, r2k, r3ka, tlcs90, gbz80 backends
