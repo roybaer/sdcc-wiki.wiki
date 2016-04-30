@@ -285,3 +285,4 @@ There is always a problem to create a list of new features when a new SDCC relea
 * ISO C95 and ISO C11 wide string literals
 * Basic standard library support for wide characters: c16rtomb(), mbrtoc16(), mbsinit(), mbtowc(), mbrlen(), mbrtoc32, c32rtomb(), mbrtowc(), wcrtomb(), mblen(), wctomb()
 * Reorganized interrupt handling for z80, z180, r2k, r3ka, tlcs90, gbz80 backends
+* Treat all ports the same in the manual (i.e. mcs51-specific stuff is now clearly described as such)
