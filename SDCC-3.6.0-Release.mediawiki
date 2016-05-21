@@ -70,12 +70,12 @@ If you think there is a functionality that should be included or a bug that need
 |  borutr/maarten 
 |  work in progress
 |- 
-|  [https://sourceforge.net/tracker/?func=detail&aid=2933889&group_id=599&atid=100599 2933889] 
-|  _Bool won't work in structs 
+|  [https://sourceforge.net/p/sdcc/bugs/2085/ 2085] 
+|  mcs51/ds390 bool fails when bit type is not allowed 
 |  spth 
-|   
-|  spth 
-|  QUASIDONE 
+|  
+|  
+|  
 |- 
 |  [https://sourceforge.net/tracker/?func=detail&aid=1710546&group_id=599&atid=350599 1710546] 
 |  struct: aggregate assignment 
@@ -151,14 +151,14 @@ If you think there is a functionality that should be included or a bug that need
 |  Macros in float.h 
 |  spth 
 |  
-|  
-|  
+|  Ben Shi
+|  DONE
 |- 
 |  [https://sourceforge.net/tracker/?func=detail&aid=3575227&group_id=599&atid=100599 3575227] 
 |  Initialized data stored twice in the output (string lit.) 
 |  spth 
 |  
-|  
+|  Ben Shi
 |  DONE
 |- 
 |  [https://sourceforge.net/tracker/?func=detail&aid=3573141&group_id=599&atid=350599 3573141] 
@@ -179,7 +179,7 @@ If you think there is a functionality that should be included or a bug that need
 |  False "unreachable code" warnings when using "--nolabelopt"   
 |  spth 
 |  
-|  
+|  Ben Shi
 |  DONE
 |- 
 |  [https://sourceforge.net/p/sdcc/bugs/1731/ 1731] 
