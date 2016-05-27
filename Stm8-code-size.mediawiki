@@ -8,81 +8,96 @@ A history of code size in sdcc and a comparison to other compilers.
 ! Cosmic C¹
 ! IAR C²
 ! sdcc 3.4.0³
+! sdcc 3.6.0³
 |- 
 |  cvu_vinb.c 
 |  '''6'''
 |  '''6'''
+|  10
 |  10
 |- 
 |  galois_lfsr.c 
 |  15
 |  15
 |  '''12'''
+|  '''12'''
 |- 
 |  get_tile.c 
 |  89
 |  87
+|  '''82'''
 |  '''82'''
 |- 
 |  huffman_iterative.c 
 |  '''134'''
 |  171
 |  162
+|  138
 |- 
 |  huffman_recursive.c 
 |  '''140'''
 |  168
 |  174
+|  178
 |- 
 |  init_loop.c 
 |  '''24'''
 |  31
+|  27
 |  27
 |- 
 |  insertion_sort.c 
 |  '''92'''
 |  111
 |  137
+|  126
 |- 
 |  memcpy_compression.c 
 |  '''43'''
 |  54
 |  56
+|  57
 |- 
 |  memtovmemcpy.c 
 |  '''44'''
 |  55
 |  51
+|  50
 |- 
 |  play_music.c 
 |  354
 |  '''290'''
 |  352
+|  347
 |- 
 |  sdcc_mullong.c 
 |  '''127'''
 |  179
 |  352
+|  298
 |- 
 |  set_screen_mode.c 
-|  '''49'''
-|  '''49'''
+|  49
+|  49
 |  61
+|  '''47'''
 |- 
 |  set_sprite_x.c 
 |  '''55'''
 |  65
 |  57
+|  63
 |- 
 |  z88dk-mktime.c 
 |  221
 |  '''209'''
-|  347
+|  34733527
 |- 
 |  total 
 |  '''1393'''
 |  1490
 |  1880
+|  1770
 |}
 
 
