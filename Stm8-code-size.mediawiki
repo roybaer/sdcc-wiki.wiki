@@ -91,7 +91,8 @@ A history of code size in sdcc and a comparison to other compilers.
 |  z88dk-mktime.c 
 |  221
 |  '''209'''
-|  34733527
+|  347
+|  335
 |- 
 |  total 
 |  '''1393'''
