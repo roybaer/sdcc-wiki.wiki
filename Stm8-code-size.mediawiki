@@ -1,3 +1,5 @@
+Note: There is [http://www.colecovision.eu/stm8/compilers.shtml another comparison of compilers targeting the STM8], that uses standard benchmarks and also considers other aspects, such as standard compliance and code speed.
+
 A history of code size in sdcc and a comparison to other compilers.
 
 == STM8 code size comparison (bytes): ==
