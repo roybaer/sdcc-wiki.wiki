@@ -46,11 +46,11 @@ The schedule and approximate timings are:
 ##The release manager will make a release candidate RC1 '''(DONE 2016-05-30)'''
 ##RC1 deliverables will be released to the staging area so that people can test the installers. '''(DONE 2016-05-30)'''
 ##Update the NEWS section of sdcc-web/index.php: move previous release to Past News and add RC1 to News. '''(DONE 2016-05-30)'''
-##Bugs (packaging, documentation, ...) found in RC1 will be fixed
-##The release candidate RC2 svn tag will be created. ''NOTE: the tag should be created on a complete sdcc trunk: http://svn.code.sf.net/p/sdcc/code/trunk''
-##The release manager will make a release candidate RC2
-##RC2 deliverables will be released to the staging area so that people can test the installers.
-##Update the NEWS section of sdcc-web/index.php: add RC2 to News.
+##Bugs (packaging, documentation, ...) found in RC1 will be fixed '''(DONE 2016-06-05)'''
+##The release candidate RC2 svn tag will be created. ''NOTE: the tag should be created on a complete sdcc trunk: http://svn.code.sf.net/p/sdcc/code/trunk'' '''(DONE 2016-06-05)'''
+##The release manager will make a release candidate RC2 '''(DONE 2016-06-05)'''
+##RC2 deliverables will be released to the staging area so that people can test the installers. '''(DONE 2016-06-05)'''
+##Update the NEWS section of sdcc-web/index.php: add RC2 to News. '''(DONE 2016-06-05)'''
 ##Bugs (packaging, documentation, ...) found in RC2 will be fixed
 #The release svn tag will be created. ''NOTE: the tag should be created on a complete sdcc trunk: http://svn.code.sf.net/p/sdcc/code/trunk''
 #The release manager will make the release deliverables.
