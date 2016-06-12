@@ -51,14 +51,14 @@ The schedule and approximate timings are:
 ##The release manager will make a release candidate RC2 '''(DONE 2016-06-05)'''
 ##RC2 deliverables will be released to the staging area so that people can test the installers. '''(DONE 2016-06-05)'''
 ##Update the NEWS section of sdcc-web/index.php: add RC2 to News. '''(DONE 2016-06-05)'''
-##Bugs (packaging, documentation, ...) found in RC2 will be fixed
-#The release svn tag will be created. ''NOTE: the tag should be created on a complete sdcc trunk: http://svn.code.sf.net/p/sdcc/code/trunk''
-#The release manager will make the release deliverables.
-#Quick test of the installers
-#Deliverables will be blessed and released
-#Mark the new files as default download for their operating system.
-#Update the NEWS section of sdcc-web/index.php: move previous release to previous.php, move RC news to Past News and add new release to News.
-#The release will be announced on [http://sourceforge.net/news/?group_id=599 SourceForge News], [mailto:sdcc-devel@lists.sourceforge.net sdcc-devel] and [mailto:sdcc-user@lists.sourceforge.net sdcc-user] mailing lists
+##Bugs (packaging, documentation, ...) found in RC2 will be fixed '''(DONE 2016-06-12)'''
+#The release svn tag will be created. ''NOTE: the tag should be created on a complete sdcc trunk: http://svn.code.sf.net/p/sdcc/code/trunk'' '''(DONE 2016-06-12)'''
+#The release manager will make the release deliverables. '''(DONE 2016-06-12)'''
+#Quick test of the installers '''(DONE 2016-06-12)'''
+#Deliverables will be blessed and released '''(DONE 2016-06-12)'''
+#Mark the new files as default download for their operating system. '''(DONE 2016-06-12)'''
+#Update the NEWS section of sdcc-web/index.php: move previous release to previous.php, move RC news to Past News and add new release to News. '''(DONE 2016-06-12)'''
+#The release will be announced on [http://sourceforge.net/news/?group_id=599 SourceForge News], [mailto:sdcc-devel@lists.sourceforge.net sdcc-devel] and [mailto:sdcc-user@lists.sourceforge.net sdcc-user] mailing lists '''(DONE 2016-06-12)'''
 
 == Tasks ==
 Random set of tasks that someone might want to do:
