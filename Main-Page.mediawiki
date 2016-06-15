@@ -8,7 +8,7 @@ This Wiki has been set up to track
 *SDCC releases, including requirements, targets, the plan and current status
 *SDCC development related documentation
 
-== Future [[SDCC 3.6.0 Release]] ==
+== Future [[SDCC 3.7.0 Release]] ==
 
 == [[Current Development]] ==
 
@@ -60,6 +60,7 @@ This Wiki has been set up to track
 *[[SDCPP history]]
 
 == Old Releases ==
+*[[SDCC 3.6.0 Release]]
 *[[SDCC 3.5.0 Release]]
 *[[SDCC 3.4.0 Release]]
 *[[SDCC 3.3.0 Release]]
