@@ -1,0 +1,7 @@
+* ON Semiconductor (previously Axsem): Provides IDE bundle (SDCC + Code::Blocks)
+* Infineon: Provides IDE bundle "DAvE Bench" (SDCC + Eclipse)
+* Atmel: Supports SDCC in their "LP Studio" IDE
+* FTDI: Provides IDE bundle "FT51A Toolchain" (SDCC + Eclipse)
+* Maxim (previously Dallas): Provides Application notes on using SDCC
+* Texas Instruments: Provides Application notes on using SDCC
+* Cypress (previously Ramtron): Used toprovide application notes on using SDCC for their microcontrollers before Ramtron was aquired by Cypress.
