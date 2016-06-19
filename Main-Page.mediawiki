@@ -49,6 +49,7 @@ This Wiki has been set up to track
 *[[Additional libraries required for SDCC compilation]]
 *[[HOWTO Configure Fedora 11 x86_64 for SDCC i386 builds]]
 *[[Running SDCC regression tests on mingw build]]
+*[[Hardware vendor relations]]
 
 == How-To ==
 *[[Compile and link a bootloader using SDCC]]
