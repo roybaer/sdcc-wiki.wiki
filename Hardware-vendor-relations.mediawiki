@@ -5,3 +5,4 @@
 * Maxim (previously Dallas): Provides Application notes on using SDCC.
 * Texas Instruments: Provides Application notes on using SDCC.
 * Cypress (previously Ramtron): Used to provide application notes on using SDCC for their microcontrollers before Ramtron was aquired by Cypress.
+* ST: Provided some evaluation boards for SDCC development.
