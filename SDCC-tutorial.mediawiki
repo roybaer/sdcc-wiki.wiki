@@ -1,15 +1,15 @@
 = Tutorial Page =
 here you can find links with tutorials pages about sdcc <br>
 Feel free to add comments (is working or not? is updated? is good?) and new links!!!
-== PIC ports ==
+== PIC ==
 * https://github.com/diegoherranz/sdcc-examples: Up-to-date PIC14 and PIC16 examples.
 * http://burningsmell.org/pic16f628/: Many examples for PIC14. Outdated (e.g. still uses "at" modifiers instead of "__at"), the examples don't compile cleanly on recent SDCC versions.
 * http://www.micahcarrick.com/04-25-2005/pic-c-programming-linux.html: Toggle LED example for PIC 14. Outdated (e.g. still uses "at" modifiers instead of "__at"), the example don't compile cleanly on recent SDCC versions. Includes notes on simulating using gpsim.
 
-== MCS51/8051 port ==
+== MCS-51 /8051 ==
 * http://wiki.laptop.org/go/SDCC
 * [http://balau82.wordpress.com/2010/06/13/emulating-8051-serial-port-communication-on-linux/ Emulating 8051 serial port communication on Linux]
-== Z80 port ==
+== Z80 ==
 * [http://colecovision.eu/ColecoVision/development/tutorial0.shtml Introduction to ColecoVision development using sdcc]
-== STM8 port==
+== STM8 ==
 * [http://www.colecovision.eu/stm8/ Compiling and running sample programs, benchmarks on STM8 development boards]
