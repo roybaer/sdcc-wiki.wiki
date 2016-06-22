@@ -6,3 +6,4 @@
 * Texas Instruments: Provides Application notes on using SDCC.
 * Cypress (previously Ramtron): Used to provide application notes on using SDCC for their microcontrollers before Ramtron was aquired by Cypress.
 * ST: Provided some evaluation boards for SDCC development.
+* SiLabs: Supports SDCC in their older "SiLabs" IDE , but not yet in the new "Simplicity Studio".
