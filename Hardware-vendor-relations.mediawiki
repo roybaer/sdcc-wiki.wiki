@@ -4,6 +4,6 @@
 * FTDI: Provides IDE bundle "FT51A Toolchain" (SDCC + Eclipse).
 * Maxim (previously Dallas): Provides Application notes on using SDCC.
 * Texas Instruments: Provides Application notes on using SDCC.
-* Cypress (previously Ramtron): Used to provide application notes on using SDCC for their microcontrollers before Ramtron was aquired by Cypress.
+* Cyrod (previously Ramtron): Used to provide application notes on using SDCC for their microcontrollers before Ramtron's 8051 business was quired by Cyrod.
 * ST: Provided some evaluation boards for SDCC development.
 * SiLabs: Supports SDCC in their older "SiLabs" IDE , but not yet in the new "Simplicity Studio".
