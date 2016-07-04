@@ -1,0 +1,293 @@
+== Suggested backends ==
+
+Use up to 2 dptr (more has little benefit at high interrupt latency cost)
+
+* mcs51: Existing 1 dptr 
+* c521: New for 2 dptr, via DPS at 0x86.0, DPL1 at 0x84, DPH1 at 0x85. Toggling of dps can be done cheaply via inc, since the 0x86.1 is unused and hardwired to 0.
+* c517: New for 2 dptr, via DPSEL at 0x92 + MDU.
+* z8051: New for 2 dptr, via EO at 0xa2, DPL1 at 0x84, DPH1 at 0x85 + movc @dptr++,a.
+* xc866: New for 2 dptr, via EO at 0xd0 + movc @dptr++,a.
+* xc822: New for 2 dptr, via EO at 0xd0 + MDU + movc @dptr++,a.
+* xc888: New for 2 dptr, via EO at 0xd0 + MDU + Cordic + movc @dptr++,a.
+
+Other existing backends:
+* ds390
+* ds400
+
+== Data pointers ==
+
+{| border=1 class="simple"
+! '''µC architecture''' 
+! 0xa5 instruction
+! number of dptr
+! controlled via
+! decrement/auto-inc/auto-dec/auto-toggle dptr
+! future backend
+|- 
+|  Atmel AT89
+|  ?
+|  2
+|  AUXR1 at 0xa2.? / DPS at 0xA2.0, DPL1 at 0x84, DPH1 at 0x85
+|  yes/yes/yes/yes (+ MOVX B,@DPTR, INC /DPTR, MOVC A,@DPTR)
+|  ?
+|- 
+|  Axsem / ON Semi AX8052
+|  ?
+|  2
+|  DPL1 at 0x84, DPH1 at 0x85, DPS at 0x86.0
+|  no/no/no/no
+|  c521
+|- 
+|  Cypress FX2 (CY7C6801x)
+|  ?
+|  2
+|  DPL1 at 0x84, DPH1 at 0x85, DPS at 0x86.0
+|  no/no/no/no
+|  c521
+|- 
+|  Dallas / Maxim DS80C310
+|  ?
+|  2
+|  DPL1 at 0x84, DPH1 at 0x85, DPS at 0x86.0
+|  no/no/no/no
+|  c521
+|- 
+|  Dallas / Maxim DS80C320
+|  ?
+|  2
+|  DPL1 at 0x84, DPH1 at 0x85, DPS at 0x86.0
+|  no/no/no/no
+|  c521
+|- 
+|  Siemens C500
+|  ?
+|  1 or 8
+|  DPSEL at 0x92
+|  
+|  mcs51 / c517
+|- 
+|  AMD C521
+|  reserved
+|  2
+|  DPL1 at 0x84, DPH1 at 0x85, DPS at 0x86.0
+|  no/no/no/no
+|  c521
+|- 
+|  SiLabs C8051
+|  ?
+|  1
+|  
+|  
+|  mcs51
+|- 
+|  SiLabs EFM8
+|  ?
+|  1
+|  
+|  
+|  mcs51
+|- 
+|  FTDI FT51A
+|  ?
+|  2
+|  DPL1 at 0x84, DPH1 at 0x85, DPS at 0x86.?
+|  ?/yes/yes/yes (but how?)
+|  ?
+|- 
+|  ABOV GMS9
+|  ?
+|  1
+|  
+|  
+|  mcs51
+|- 
+|  Holtek HT85
+|  ?
+|  2
+|  DPL1 at 0x84, DPH1 at 0x85, DPS.0 at 0x92.0
+|  ?/++,+=2/--,-=2/yes via DPC at 0x93
+|  ?
+|- 
+|  Intel MCS-51
+|  reserved
+|  1
+|
+|  
+|  mcs51
+|- 
+|  Nuvoton N76, N79E8
+|  dec dptr
+|  2
+|  AUXR1.0 at 0xa2
+|  yes/no/no/no
+|  ?
+|- 
+|  Nuvoton N78, W78, W79
+|  ?
+|  1
+|
+|  
+|  mcs51
+|- 
+|  Nuvoton N79E3, W77
+|  dec dptr
+|  2
+|  DPL1 at 0x84, DPH1 at 0x85, DPS at 0x86.0
+|  yes/no/no/no
+|  c521
+|- 
+|  Nordic nRF9
+|  ?
+|  2
+|  DPL1 at 0x84, DPH1 at 0x85, DPS at 0x86.0
+|  no/no/no/no
+|  c521
+|- 
+|  Nordic nRF24
+|  ?
+|  2
+|  DPL1 at 0x84, DPH1 at 0x85, DPS at 0x92.0
+|  no/no/no/no
+|  ?
+|- 
+|  Samsung S3FI
+|  ?
+|  2
+|  DPL1 at 0x84, DPH1 at 0x85, DPS at 0x86.0
+|  
+|  c521
+|- 
+|  SyncMOS SM59, SM89
+|  ?
+|  1
+|  
+|  no/no/no/no
+|  mcs51
+|- 
+|  SyncMOS SM39A, SM39R, SM59A, SM59R, SM89
+|  ?
+|  2
+|  DPL1 at 0x84, DPH1 at 0x85, DPS at 0x86.0
+|  no/no/no/no
+|  c521
+|- 
+|  Syntek STK6
+|  ?
+|  2
+|  DPL1 at 0x84, DPH1 at 0x85, DPS at 0x86.0
+|  
+|  c521
+|- 
+|  ST uPSD33
+|  ?
+|  2
+|  DPSEL at 0x85.0
+|  ?/yes/yes/yes via DPTC at 0x85 and DPTM at 0x86.
+|  ?
+|- 
+|  Infineon XC800
+|  trap / movc @dptr++,a
+|  1, 2, 4 or 8 (really 2, see below)
+|  EO at 0xd0
+|  
+|  xc866 / xc822 / xc888
+|- 
+|  Zilog Z8051
+|  trap / movc @dptr++,a
+|  8
+|  EO at 0xa2, DPL1 at 0x84, DPH1 at 0x85
+|  
+|  z8051
+|}
+
+== AMD C521 ==
+
+I don't know when these were introduced, but found a datasheet from 1987.  The 80C521 family was probably the first to use the now widespread DPL1 at 0x84, DPH1 at 0x85, DPS at 0x86.0 scheme for dual data pointers. 
+AMD no longer makes 8051 derivatives.
+
+== Siemens C500 ==
+
+The architecture manual allows 1 or 8 dptr. Some have a MDU. The most well-known are the C515, which doesn't have anything special but was the predecessor of the C517. And the C517, which marks a beginning of a more independent German semiconductor industry.
+
+These are not in production anymore, and I do not know of compatible hardware in current production. But it seems many softcore vendors offer 8051-variants compatible with devices from the C500 series.
+{| border=1 class="simple"
+! '''subarchitecture''' 
+! dptr
+! MDU
+|- 
+|  C501
+|  1
+|  0
+|- 
+|  C504
+|  
+|  
+|- 
+|  C505
+|  8
+|  0
+|- 
+|  C508
+|  
+|  
+|- 
+|  C509
+|  8
+|  1
+|- 
+|  C515
+|  1
+|  0
+|- 
+|  C5x7
+|  8
+|  1
+|- 
+|  C540
+|  
+|  
+|- 
+|  C541
+|  
+|  
+|}
+
+== Nordic nRF24 ==
+
+Has an MDU.
+
+== Infineon XC 800 ==
+
+The XC800 was introduced in 2005 starting with the XC866. The architecture manual allows 1 to 8 dptr, but all current implementations have 2 (https://www.infineonforums.com/threads/4253-Any-XC800-that-does-not-have-exactly-2-dptr).
+Has additional instruction movc @dptr++,a. Some have a MDU or Cordic.
+The XC866 was the first in this family.
+
+{| border=1 class="simple"
+! '''subarchitecture''' 
+! MDU
+! Cordic
+|- 
+|  XC82x
+|  1
+|  0
+|- 
+|  XC83x
+|  1
+|  1
+|- 
+|  XC85x
+|  0
+|  0
+|- 
+|  XC86x
+|  0
+|  0
+|- 
+|  XC87x
+|  1
+|  1
+|- 
+|  XC88x
+|  1
+|  1
+|}
