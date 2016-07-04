@@ -264,7 +264,7 @@ The XC800 was introduced in 2005 starting with the XC866. The architecture manua
 Has additional instruction movc @dptr++,a. Some have a MDU or Cordic.
 The XC866 was the first in this family.
 
-The MDU can do all the operations of the Siemens C500 one. Additionally, it can do all the multiplications and division for signed operands too, and it has 32-bit aritmetic left and right shifts. Operation is controlled by writing an opcode to a sfr.
+The MDU can do all the operations of the Siemens C500 one. Additionally, it can do all the multiplications and divisions for signed operands too, and it has 32-bit aritmetic left and right shifts. Operation is controlled by writing an opcode to a sfr.
 
 {| border=1 class="simple"
 ! '''subarchitecture''' 
