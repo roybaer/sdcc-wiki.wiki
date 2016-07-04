@@ -209,6 +209,8 @@ AMD no longer makes 8051 derivatives.
 
 The architecture manual allows 1 or 8 dptr. Some have a MDU. The most well-known are the C515, which doesn't have anything special but was the predecessor of the C517. And the C517, which marks a beginning of a more independent German semiconductor industry.
 
+The MDU can do unsigned the following unsigned operations: 32/16 division, with 32-bit result and 16-bit remainder, 16/16 division with 16-bit result and 16-bit remainder, 16x16 multiplication with 32-bit result, 32-bit normalization, 32-bit left and right shift. Operation is controlled by a sequence of sfr writes.
+
 These are not in production anymore, and I do not know of compatible hardware in current production. But it seems many softcore vendors offer 8051-variants compatible with devices from the C500 series.
 {| border=1 class="simple"
 ! '''subarchitecture''' 
