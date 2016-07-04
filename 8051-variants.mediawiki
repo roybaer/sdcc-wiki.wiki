@@ -74,17 +74,17 @@ Other existing backends:
 |  c521
 |- 
 |  SiLabs C8051
-|  ?
+|  nop
 |  1
 |  
-|  
+|  no/no/no/no
 |  mcs51
 |- 
 |  SiLabs EFM8
-|  ?
+|  reserved
 |  1
 |  
-|  
+|  no/no/no/no
 |  mcs51
 |- 
 |  FTDI FT51A
@@ -94,11 +94,11 @@ Other existing backends:
 |  ?/yes/yes/yes (but how?)
 |  ?
 |- 
-|  ABOV GMS9
+|  ABOV GMS9, HMS9
 |  ?
 |  1
 |  
-|  
+|  no/no/no/no
 |  mcs51
 |- 
 |  Holtek HT85
