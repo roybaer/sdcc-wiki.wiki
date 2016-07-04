@@ -137,7 +137,7 @@ Other existing backends:
 |  ?
 |- 
 |  Nordic nRF9
-|  ?
+|  nop
 |  2
 |  DPL1 at 0x84, DPH1 at 0x85, DPS at 0x86.0
 |  no/no/no/no
