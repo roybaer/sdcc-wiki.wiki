@@ -123,18 +123,18 @@ Other existing backends:
 |  ?
 |- 
 |  Nuvoton N78, W78, W79
-|  ?
+|  dec dptr
 |  1
 |
-|  
-|  mcs51
+|  yes/no/no/no
+|  ?
 |- 
 |  Nuvoton N79E3, W77
 |  dec dptr
 |  2
 |  DPL1 at 0x84, DPH1 at 0x85, DPS at 0x86.0
 |  yes/no/no/no
-|  c521
+|  ?
 |- 
 |  Nordic nRF9
 |  ?
