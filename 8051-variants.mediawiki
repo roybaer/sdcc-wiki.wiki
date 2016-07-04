@@ -178,11 +178,11 @@ Other existing backends:
 |  
 |  c521
 |- 
-|  ST uPSD33
+|  ST uPSD33, uPSD34
 |  ?
 |  2
 |  DPSEL at 0x85.0
-|  ?/yes/yes/yes via DPTC at 0x85 and DPTM at 0x86.
+|  no/yes/yes/yes via DPTC at 0x85 and DPTM at 0x86.
 |  ?
 |- 
 |  Infineon XC800
