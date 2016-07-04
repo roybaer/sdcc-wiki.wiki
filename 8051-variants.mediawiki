@@ -178,6 +178,13 @@ Other existing backends:
 |  
 |  c521
 |- 
+|  ST uPSD32
+|  ?
+|  1
+|  D
+|  no/no/no/no
+|  mcs51
+|- 
 |  ST uPSD33, uPSD34
 |  ?
 |  2
