@@ -254,7 +254,7 @@ These are not in production anymore, and I do not know of compatible hardware in
 
 == Nordic nRF24 ==
 
-Has an MDU.
+Has an MDU. Except for execution time, the MDU behaves the same as the Siemens C500 MDU.
 
 == Infineon XC 800 ==
 
