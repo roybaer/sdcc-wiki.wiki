@@ -60,7 +60,7 @@ Other existing backends:
 |  c521
 |- 
 |  Siemens C500
-|  ?
+|  reserved
 |  1 or 8
 |  DPSEL at 0x92
 |  
