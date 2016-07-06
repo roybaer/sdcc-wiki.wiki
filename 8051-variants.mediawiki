@@ -185,6 +185,13 @@ Other existing backends:
 |  no/no/no/no
 |  ?
 |- 
+|  Microchip SST89?516
+|  ?
+|  2
+|  DPS at 0xa2
+|  no/no/no/no
+|  ?
+|- 
 |  Samsung S3FI
 |  ?
 |  2
