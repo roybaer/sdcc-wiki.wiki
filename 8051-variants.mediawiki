@@ -181,7 +181,7 @@ Other existing backends:
 |  ST uPSD32
 |  ?
 |  1
-|  D
+|  
 |  no/no/no/no
 |  mcs51
 |- 
