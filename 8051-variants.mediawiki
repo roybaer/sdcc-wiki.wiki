@@ -199,7 +199,7 @@ Other existing backends:
 |  no/no/no/no
 |  mcs51
 |- 
-|  SyncMOS SM39A, SM39R, SM59A, SM59R, SM89
+|  SyncMOS SM39A, SM39R, SM59A, SM59R
 |  ?
 |  2
 |  DPL1 at 0x84, DPH1 at 0x85, DPS at 0x86.0
