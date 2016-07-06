@@ -201,8 +201,8 @@ Other existing backends:
 |- 
 |  Zilog Z8051
 |  trap / movc @dptr++,a
-|  8
-|  EO at 0xa2, DPL1 at 0x84, DPH1 at 0x85
+|  1, 2 or 8
+|  EO at 0xa2, for 2: DPL1 at 0x84, DPH1 at 0x85
 |  
 |  z8051
 |}
