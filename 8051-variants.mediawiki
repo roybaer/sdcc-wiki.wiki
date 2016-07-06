@@ -37,7 +37,7 @@ Other existing backends:
 |  2
 |  DPS at 0xA2.0
 |  no/no/no/no
-|  ?
+|  p89c51r
 |- 
 |  Atmel AT89 atypical: AT89LP428, AT89LP51, AT89LP52, AT89LP828
 |  use other dptr prefix
