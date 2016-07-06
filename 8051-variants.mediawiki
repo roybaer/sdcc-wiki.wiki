@@ -24,10 +24,24 @@ Other existing backends:
 ! decrement/auto-inc/auto-dec/auto-toggle dptr
 ! future backend
 |- 
-|  Atmel AT89
+|  Atmel AT89 atypical
+|  ?
+|  1
+|  
+|  
+|  mcs51
+|- 
+|  Atmel AT83/AT89 typical
 |  ?
 |  2
-|  AUXR1 at 0xa2.? / DPS at 0xA2.0, DPL1 at 0x84, DPH1 at 0x85
+|  DPS at 0xA2.0
+|  no/no/no/no
+|  ?
+|- 
+|  Atmel AT89 atypical
+|  auto-toggle dptr prefix
+|  2
+|  DPS at 0xA2.0, DPL1 at 0x84, DPH1 at 0x85
 |  yes/yes/yes/yes (+ MOVX B,@DPTR, INC /DPTR, MOVC A,@DPTR)
 |  ?
 |- 
