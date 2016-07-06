@@ -24,22 +24,29 @@ Other existing backends:
 ! decrement/auto-inc/auto-dec/auto-toggle dptr
 ! future backend
 |- 
-|  Atmel AT89 atypical
+|  Atmel AT89 atypical: AT89C4051 AT89LP213, AT89LP214, AT89LP2052, AT89LP4052
 |  ?
 |  1
 |  
 |  no/no/no/no
 |  mcs51
 |- 
-|  Atmel AT83/AT89 typical
+|  Atmel AT83/AT89 typical: Unless noted above or below
 |  ?
 |  2
 |  DPS at 0xA2.0
 |  no/no/no/no
 |  ?
 |- 
-|  Atmel AT89 atypical
+|  Atmel AT89 atypical: AT89LP51, AT89LP52
 |  auto-toggle dptr prefix
+|  2
+|  DPS at 0xA2.0, DPL1 at 0x84, DPH1 at 0x85
+|  yes/yes/yes/yes (auto-toggel via prefix)
+|  ?
+|- 
+|  Atmel AT89 atypical: ?
+|  ?
 |  2
 |  DPS at 0xA2.0, DPL1 at 0x84, DPH1 at 0x85
 |  yes/yes/yes/yes (+ MOVX B,@DPTR, INC /DPTR, MOVC A,@DPTR)
