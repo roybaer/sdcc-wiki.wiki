@@ -137,7 +137,7 @@ Other existing backends:
 |  
 |  ?
 |- 
-|  Mentor / Extreme M8051W, M8051EW
+|  Mentor / IPextreme M8051W, M8051EW
 |  movc @dptr++,a
 |  1, 2, 4 or 8
 |  ?
