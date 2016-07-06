@@ -39,10 +39,10 @@ Other existing backends:
 |  ?
 |- 
 |  Atmel AT89 atypical: AT89LP51, AT89LP52
-|  auto-toggle dptr prefix
+|  use other dptr prefix
 |  2
 |  DPS at 0xA2.0, DPL1 at 0x84, DPH1 at 0x85
-|  yes/yes/yes/yes (auto-toggel via prefix)
+|  no/yes/yes/no
 |  ?
 |- 
 |  Atmel AT89 atypical: ?
