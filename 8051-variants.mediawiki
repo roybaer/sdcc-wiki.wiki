@@ -4,6 +4,7 @@ Use up to 2 dptr (more has little benefit at high interrupt latency cost)
 
 * mcs51: Existing 1 dptr 
 * c521: New for 2 dptr, via DPS at 0x86.0, DPL1 at 0x84, DPH1 at 0x85.
+* p89c51r: New for 2 dptr, via DPS at 0xa2.0. TODO: Check if the Philips P89C51R really was the first to use this scheme.
 * c517: New for 2 dptr, via DPSEL at 0x92 + MDU.
 * xc866: New for 2 dptr, via EO at 0xd0 + movc @dptr++,a.
 * xc822: New for 2 dptr, via EO at 0xd0 + MDU + movc @dptr++,a.
