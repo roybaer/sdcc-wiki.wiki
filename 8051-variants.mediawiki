@@ -191,7 +191,7 @@ Other existing backends:
 |  2
 |  DPS at 0xa2
 |  no/no/no/no
-|  ?
+|  p89c51r
 |- 
 |  Samsung S3FI
 |  ?
