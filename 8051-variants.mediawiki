@@ -108,6 +108,13 @@ Other existing backends:
 |  ?/++,+=2/--,-=2/yes via DPC at 0x93
 |  ?
 |- 
+|  Mentor / Extreme
+|  movc @dptr++,a?
+|  1, 2, 4 or 8
+|  ?
+|  
+|  ?
+|- 
 |  Intel MCS-51
 |  reserved
 |  1
@@ -193,14 +200,14 @@ Other existing backends:
 |  ?
 |- 
 |  Infineon XC800
-|  trap / movc @dptr++,a
+|  movc @dptr++,a / trap
 |  1, 2, 4 or 8 (really 2, see below)
 |  EO at 0xd0
 |  
 |  xc866 / xc822 / xc888
 |- 
 |  Zilog Z8051
-|  trap / movc @dptr++,a
+|  movc @dptr++,a / trap
 |  1, 2 or 8
 |  EO at 0xa2, for 2: DPL1 at 0x84, DPH1 at 0x85
 |  
