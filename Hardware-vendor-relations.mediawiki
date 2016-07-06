@@ -7,5 +7,5 @@
 * Cyrod (previously Ramtron): Used to provide application notes on using SDCC for their microcontrollers before Ramtron's 8051 business was quired by Cyrod. Does Cyrod still exist? The latest news on their website are from 2010.
 * ST: Provided some evaluation boards for SDCC development.
 * SiLabs: Supports SDCC in their older "SiLabs" IDE , but not yet in the new "Simplicity Studio".
-* Zilog: REcommends SDCC for their Z8051
+* Zilog: Recommends SDCC for their Z8051
 * IPextreme (previously Mentor Graphics): Recommends SDCC for their M8051W/M8051EW
