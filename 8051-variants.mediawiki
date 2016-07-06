@@ -28,7 +28,7 @@ Other existing backends:
 |  ?
 |  1
 |  
-|  
+|  no/no/no/no
 |  mcs51
 |- 
 |  Atmel AT83/AT89 typical
