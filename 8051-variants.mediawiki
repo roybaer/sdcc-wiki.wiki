@@ -341,3 +341,7 @@ The architecture allows for up to 8 dptr. Variants with 1, 2 and 8 dptr exist. H
 |  Z51F6412
 |  2
 |}
+
+== Mentor / IP Extreme M8051W, M8051 EW ==
+
+A softcore family. Originally introduced by Mentor graphics, now available from IP Extreme. Configurable 1, 2, 4 or 8 dptr (how are they controlled?). Has additional instruction movc @dptr++,a. Has optional MDU (how does it work?).
