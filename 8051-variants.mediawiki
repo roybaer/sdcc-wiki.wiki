@@ -305,7 +305,7 @@ The MDU can do all the operations of the Siemens C500 one. Additionally, it can 
 
 == Zilog Z8051 ==
 
-The Z8051 fmil was introduced in 2012.
+The Z8051 family was introduced in 2012.
 The architecture allows for up to 8 dptr. Variants with 1, 2 and 8 dptr exist. Has additional instruction movc @dptr++,a. For the 2 dptr-variant only, there are DPL1 and DPH1 registers.
 
 {| border=1 class="simple"
