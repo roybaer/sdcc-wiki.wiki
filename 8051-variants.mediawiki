@@ -108,8 +108,15 @@ Other existing backends:
 |  ?/++,+=2/--,-=2/yes via DPC at 0x93
 |  ?
 |- 
-|  Mentor / Extreme
-|  movc @dptr++,a?
+|  Mentor M8051, M8052
+|  ?
+|  1
+|  ?
+|  
+|  ?
+|- 
+|  Mentor / Extreme M8051W, M8051EW
+|  movc @dptr++,a
 |  1, 2, 4 or 8
 |  ?
 |  
