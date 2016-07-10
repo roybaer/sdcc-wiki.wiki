@@ -272,20 +272,28 @@ These are not in production anymore, and I do not know of compatible hardware in
 |  0
 |- 
 |  C504
-|  
-|  
+|  1
+|  0
 |- 
 |  C505
 |  8
 |  0
 |- 
 |  C508
-|  
-|  
+|  1
+|  0
 |- 
 |  C509
 |  8
 |  1
+|- 
+|  C511
+|  1
+|  0
+|- 
+|  C513
+|  1
+|  0
 |- 
 |  C515
 |  1
@@ -296,12 +304,12 @@ These are not in production anymore, and I do not know of compatible hardware in
 |  1
 |- 
 |  C540
-|  
-|  
+|  1
+|  0
 |- 
 |  C541
-|  
-|  
+|  1
+|  0
 |}
 
 == Nordic nRF24 ==
