@@ -261,7 +261,7 @@ The architecture manual allows 1 or 8 dptr. Some have a MDU. The most well-known
 
 The MDU can do unsigned the following unsigned operations: 32/16 division, with 32-bit result and 16-bit remainder, 16/16 division with 16-bit result and 16-bit remainder, 16x16 multiplication with 32-bit result, 32-bit normalization, 32-bit logic left and right shift. Operation is controlled by a sequence of sfr writes.
 
-These are not in production anymore, and I do not know of compatible hardware in current production. But it seems many softcore vendors offer 8051-variants compatible with devices from the C500 series.
+With the exception of C505 and C515 these are not in production anymore, and I do not know of other compatible hardware in current production. But it seems many softcore vendors offer 8051-variants compatible with devices from the C500 series, especially the C517.
 {| border=1 class="simple"
 ! '''subarchitecture''' 
 ! dptr
