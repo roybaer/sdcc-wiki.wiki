@@ -354,6 +354,38 @@ The MDU can do all the operations of the Siemens C500 one. Additionally, it can 
 |  1
 |}
 
+There are many errata (which might mean that the hardware is quite buggy or that Infineon documents errata particularly well). Most of them are about peripherals only, and thus not relevant to the compiler. Those are not included in the list here.
+
+{| border=1 class="simple"
+! '''number''' 
+! title
+! affected µCs
+|- 
+|  CD_XC8.001
+|  Set and Clear of Error Bit in CORDIC Linear Vectoring Mode
+|   
+|- 
+|  CD_XC8.001
+|  Data Fetch to CD_STATC Register may capture an incorrect error status
+|   
+|- 
+|  FLASH_XC8.004
+|  Wrong data fetched during backward read-access in P-Flash with Parallel Read Mode enabled
+|   
+|- 
+|  SYS_XC8.001
+|  MOV (direct, direct) instruction might cause a wrong value to be written to the destination register
+|   
+|- 
+|  UART_XC8.001
+|  Bits RB8, TI and RI in UART1_SCON SFR cannot be Written by SETB, CLR and CPL Instructions
+|   
+|- 
+|  UART_XC8.002
+|  Bits FDEN and FDM in UART1_FDCON SFR cannot be Written by Read-Modify-Write Instructions
+|   
+|}
+
 == Zilog Z8051 ==
 
 The Z8051 family was introduced in 2012.
