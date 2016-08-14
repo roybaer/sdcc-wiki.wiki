@@ -354,7 +354,7 @@ The MDU can do all the operations of the Siemens C500 one. Additionally, it can 
 |  1
 |}
 
-There are many errata (which might mean that the hardware is quite buggy or that Infineon documents errata particularly well). Most of them are about peripherals only, and thus not relevant to the compiler. Those are not included in the list here.
+There are many errata, mostly about the early XC886 and XC888 devices (which might mean that the hardware is quite buggy or that Infineon documents errata particularly well). Most of them are about peripherals only, and thus not relevant to the compiler. Those are not included in the list here.
 
 {| border=1 class="simple"
 ! '''number''' 
@@ -379,7 +379,7 @@ There are many errata (which might mean that the hardware is quite buggy or that
 |- 
 |  UART_XC8.001
 |  Bits RB8, TI and RI in UART1_SCON SFR cannot be Written by SETB, CLR and CPL Instructions
-|   
+|  XC88{6,8}{,C,CM,CLM,LM}-{6,8}RF rev. AA, AC and XC88{6,8}{C,CM,CLM}-{6,8}FF rev. ES AB
 |- 
 |  UART_XC8.002
 |  Bits FDEN and FDM in UART1_FDCON SFR cannot be Written by Read-Modify-Write Instructions
