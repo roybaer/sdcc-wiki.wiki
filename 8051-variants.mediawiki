@@ -363,7 +363,7 @@ There are many errata (which might mean that the hardware is quite buggy or that
 |- 
 |  CD_XC8.001
 |  Set and Clear of Error Bit in CORDIC Linear Vectoring Mode
-|   
+|  XC88{6,8}{,C,CM,CLM,LM}-{6,8}RF rev. AA, AC and XC88{6,8}{C,CM,CLM}-{6,8}FF rev. ES AB
 |- 
 |  CD_XC8.001
 |  Data Fetch to CD_STATC Register may capture an incorrect error status
