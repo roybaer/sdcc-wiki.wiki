@@ -375,7 +375,7 @@ There are many errata, mostly about the early XC886 and XC888 devices (which mig
 |- 
 |  SYS_XC8.001
 |  MOV (direct, direct) instruction might cause a wrong value to be written to the destination register
-|   
+|  XC88{6,8}{C,CM,CLM}-{6,8}FF rev. AA, XC866{,L}-1RFF rev. AB, XC88{6,8}{,LM}-{6,8}FF rev. AC
 |- 
 |  UART_XC8.001
 |  Bits RB8, TI and RI in UART1_SCON SFR cannot be Written by SETB, CLR and CPL Instructions
