@@ -7,6 +7,7 @@ Feel free to add comments (is working or not? is updated? is good?) and new link
 * http://www.micahcarrick.com/04-25-2005/pic-c-programming-linux.html: Toggle LED example for PIC 14. Outdated (e.g. still uses "at" modifiers instead of "__at"), the example don't compile cleanly on recent SDCC versions. Includes notes on simulating using gpsim.
 
 == MCS-51 /8051 ==
+* [http://www.colecovision.eu/mcs51/ Compiling and running sample programs, benchmarks on development boards for various 8051-derivatives]
 * http://wiki.laptop.org/go/SDCC
 * [http://balau82.wordpress.com/2010/06/13/emulating-8051-serial-port-communication-on-linux/ Emulating 8051 serial port communication on Linux]
 == Z80 ==
