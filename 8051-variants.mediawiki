@@ -200,6 +200,20 @@ Other existing backends:
 |  
 |  c521
 |- 
+|  STC atypical
+|  ?
+|  1
+|  
+|  
+|  mcs51
+|- 
+|  STC typical
+|  ?
+|  2
+|  DPSEL at 0xa2.0
+|  
+|  p89c51r
+|- 
 |  SyncMOS SM59, SM89
 |  ?
 |  1
