@@ -15,3 +15,4 @@ The CXXFLAGS is necessary to find the boost headers, since /usr/local/include is
 <pre>
 MAKE=gmake gmake
 </pre>
+gmake is not part of the default install and might have to be installed first. We need it since SDCC won't build with the OpenBSD make.
