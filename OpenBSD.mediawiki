@@ -1,0 +1,16 @@
+== Installing SDCC ==
+
+As of OpenBSD 6.0 (released 2016), SDCC 2.8.0 (released 2008) is included in the OpenBSD packages.
+
+To use current SDCC on OpenBSD it will have to be built from source:
+
+* Get the source of the desired SDCC version, e.g. download unpack a release tarball or checkout from svn.
+* Configure via
+<pre>
+CXXFLAGS=-I/usr/local/include ./configure --disable-pic14-port --disable-pic16-port
+</pre>
+This will complain about any missing dependencies. If that happens, install the dependency, and try configure again.
+* Build via
+<pre>
+MAKE=gmake gmake
+</pre>
