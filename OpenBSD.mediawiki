@@ -10,6 +10,7 @@ To use current SDCC on OpenBSD it will have to be built from source:
 CXXFLAGS=-I/usr/local/include ./configure --disable-pic14-port --disable-pic16-port
 </pre>
 This will complain about any missing dependencies. If that happens, install the dependency, and try configure again.
+The CXXFLAGS is necessary to find the boost headers, since /usr/local/include is not in the default include path for OpenBSD. The dependencies of the pic ports are hard to satisfy on OpenBSD; the easiest way aroaund is to just disable building of those ports.
 * Build via
 <pre>
 MAKE=gmake gmake
