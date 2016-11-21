@@ -16,3 +16,10 @@ The CXXFLAGS is necessary to find the boost headers, since /usr/local/include is
 MAKE=gmake gmake
 </pre>
 gmake is not part of the default install and might have to be installed first. We need it since SDCC won't build with the OpenBSD make.
+
+== Using SDCC ==
+
+SDCC uses more stack space than typical applications, and OpenBSD has a lower stack size limit than typical operating systems. The limit can be increased e.g. via
+<pre>
+ulimit -s 32768
+</pre>
