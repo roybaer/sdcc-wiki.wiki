@@ -96,15 +96,15 @@ Other existing backends:
 |  c521
 |- 
 |  Microsemi Core8051
-|  
+|  -
 |  2
 |  DPL1 at 0x84, DPH1 at 0x85, DPS at 0x92
 |  no/no/no/no
 |  ?
 |- 
 |  Microsemi Core8051s
-|  
-|  1,2
+|  -
+|  1 or 2
 |  DPL1 at 0x84, DPH1 at 0x85, DPS at 0x92
 |  no/no/no/no
 |  ?
