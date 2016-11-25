@@ -9,3 +9,4 @@
 * SiLabs: Supports SDCC in their older "SiLabs" IDE , but not yet in the new "Simplicity Studio".
 * Zilog: Recommends SDCC for their Z8051
 * IPextreme (previously Mentor Graphics): Recommends SDCC for their M8051W/M8051EW
+* Microsemi: Provides IDE bundle "SoftConsole" (SDCC + Eclipse).
