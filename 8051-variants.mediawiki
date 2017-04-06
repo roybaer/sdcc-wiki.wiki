@@ -60,6 +60,27 @@ Other existing backends:
 |  no/no/no/no
 |  c521
 |- 
+|  Burr-Brown / TI MSC12
+|  undefined
+|  2
+|  DPL1 at 0x84, DPH1 at 0x85, DPS at 0x86.0
+|  ?/?/?/?
+|  c521
+|- 
+|  Chipcon / TI CC1
+|  ?
+|  2
+|  DPL1 at 0x84, DPH1 at 0x85, DPS at 0x86.0
+|  ?/?/?/?
+|  c521
+|- 
+|  Chipcon / TI CC2
+|  ?
+|  2
+|  DPL1 at 0x84, DPH1 at 0x85, DPS at 0x92.0
+|  ?/?/?/?
+|  ?
+|- 
 |  Cypress FX2 (CY7C6801x)
 |  ?
 |  2
