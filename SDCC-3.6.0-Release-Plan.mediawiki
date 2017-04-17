@@ -31,9 +31,8 @@ The final deliverables will be:
 == Acceptance criteria ==
 The release needs to at minimum:
 *Have an updated README
-*Compile without errors on all platforms
-*Pass regression tests on all "Mature" targets (mcs51, ds390, z80, z180, r2k, r3ka, gbz80, hc08, s08 and stm8) on Linux, Windows, Mac OS X, NetBSD and Solaris.
-*Pass regression tests on tlcs90 on Linux.
+*Compile without warnings or errors on all platforms
+*Pass regression tests on all "Mature" targets: mcs51, ds390, z80, z180, r2k, r3ka, gbz80, hc08, s08 and stm8 on Linux, Windows, Mac OS X, NetBSD and Solaris.
 
 == Schedule ==
 This schedule has no dates attached due to the volunteer nature of the project, however the release manager will try to keep things moving.
