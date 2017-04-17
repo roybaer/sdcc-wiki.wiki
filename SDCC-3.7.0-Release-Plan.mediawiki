@@ -1,5 +1,5 @@
 == Release manager ==
-Philipp krause (spth)
+Philipp Klaus Krause (spth)
 
 == Target platforms ==
 SDCC binaries will be built for the following platforms, called also "official SDCC platforms":
