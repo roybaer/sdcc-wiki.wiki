@@ -1,0 +1,255 @@
+== Release schedule ==
+
+{| border=1 class="simple"
+! '''Delivery''' 
+! '''Planned date''' 
+! '''Actual date'''
+|- 
+|  SDCC 3.7.0 RC1 
+|  2017-05-01
+|  
+|- 
+|  SDCC 3.7.0 RC2 
+|  2017-05-06
+|  
+|- 
+|  SDCC 3.7.0 Release 
+|  2017-05-11
+|  
+|}
+
+
+'''See the [[SDCC 3.7.0 Release Plan]].'''
+
+== Tasks ==
+
+If you think there is a functionality that should be included or a bug that needs to be fixed in the release, please submit it to the Feature Requests at http://sourceforge.net/tracker/?group_id=599&atid=350599 or Bugs at http://sourceforge.net/tracker/?group_id=599&atid=100599 and copy Request ID and Summary fields to the following table, where:
+
+{| border=1 class="simple"
+! '''Request ID:''' 
+! Request ID from Feature Requests or Bugs
+|- 
+|  '''Summary:''' 
+|  Summary from Feature Requests or Bugs
+|- 
+|  '''Proposed by:''' 
+|  Who proposed the feature or bug fix
+|- 
+|  '''Time:''' 
+|  Estimate of the implementation time
+|- 
+|  '''Developer:''' 
+|  Who will implement the feature or bug fix
+|- 
+|  '''Status:''' 
+|  Current status
+|}
+
+
+<br>
+
+{| border=1 class="simple"
+! '''Request ID''' 
+! '''Summary''' 
+! '''Proposed by''' 
+! '''Time''' 
+! '''Developer''' 
+! '''Status''' 
+|- 
+|  [https://sourceforge.net/tracker/?func=detail&aid=2870755&group_id=599&atid=350599 2870755] 
+|  Accessing the stack 
+|  spth 
+|   
+|   
+|  
+|- 
+|   
+|  sdas merge with asxxxx 5.0 
+|  borutr
+|  a lot more
+|  borutr/maarten 
+|  work in progress
+|- 
+|  [https://sourceforge.net/p/sdcc/bugs/2085/ 2085] 
+|  mcs51/ds390 bool fails when bit type is not allowed 
+|  spth 
+|  
+|  
+|  DONE
+|- 
+|  [https://sourceforge.net/tracker/?func=detail&aid=1710546&group_id=599&atid=350599 1710546] 
+|  struct: aggregate assignment 
+|  spth 
+|  
+|  
+|  
+|- 
+|  [https://sourceforge.net/tracker/?func=detail&aid=674638&group_id=599&atid=350599 674638] 
+|  structures cannot be passed as function parameters 
+|  spth 
+|  
+|  
+|  
+|- 
+|  [https://sourceforge.net/tracker/?func=detail&aid=3326880&group_id=599&atid=350599 3326880] 
+|  float classification macros 
+|  spth 
+|  
+|  
+|  
+|- 
+|  [https://sourceforge.net/tracker/?func=detail&aid=3486540&group_id=599&atid=100599 3486540] 
+|  gcc-torture-execute-pr38212 fails 
+|  spth 
+|  
+|  
+|  
+|- 
+|  [https://sourceforge.net/tracker/?func=detail&aid=3486535&group_id=599&atid=100599 3486535] 
+|  gcc-torture-execute-pr20466-1 fails 
+|  spth 
+|  
+|  
+|  
+|- 
+|  [https://sourceforge.net/tracker/?func=detail&aid=3502632&group_id=599&atid=100599 3502632] 
+|  gcc-torture-execute-20010224-1 fails for z80-related 
+|  spth 
+|  
+|  
+|  
+|- 
+|  [https://sourceforge.net/tracker/?func=detail&aid=3289630&group_id=599&atid=350599 3289630] 
+|  variable length arrays 
+|  spth 
+|  
+|  
+|  
+|- 
+|  [https://sourceforge.net/tracker/?func=detail&aid=3495899&group_id=599&atid=100599 3495899] 
+|  CSE ignores pointer aliasing problems. 
+|  spth 
+|  
+|  
+|  
+|- 
+|  [https://sourceforge.net/tracker/?func=detail&aid=3573141&group_id=599&atid=350599 3573141] 
+|  Handle static vars like global ones in initialization 
+|  spth 
+|  
+|  
+|  
+|- 
+|  [https://sourceforge.net/p/sdcc/feature-requests/327/ 327] 
+|  mcs51 code in device/lib  
+|  spth 
+|  
+|  
+|  
+|- 
+|  [https://sourceforge.net/p/sdcc/bugs/1731/ 1731] 
+|  More sdcdb bugs   
+|  spth 
+|  
+|  
+|  
+|- 
+|  [https://sourceforge.net/p/sdcc/feature-requests/403/ 403] 
+|  Regression testing for pic16      
+|  spth 
+|
+|
+|  
+|- 
+|  [https://sourceforge.net/p/sdcc/bugs/1866/ 1866] 
+|  [PIC16] Global variables not initialized to 0 by default (maybe enable crt0iz as default)
+|  DiegoHerranz 
+|  
+|  
+|  QUASIDONE
+|- 
+|  [https://sourceforge.net/p/sdcc/bugs/2241/ 2241] 
+|  wrong code generated for a function call inside nested loops
+|  spth 
+|  
+|  
+|  
+|- 
+|  [https://sourceforge.net/p/sdcc/feature-requests/451/ 451] 
+|  Intermingled declarations and code
+|  spth 
+|  
+|  
+|  
+|- 
+|  [https://sourceforge.net/p/sdcc/feature-requests/165/ 165] 
+|  C99 compliance: for (int i=0; ...
+|  spth 
+|  
+|  spth
+|  DONE
+|- 
+|  [https://sourceforge.net/p/sdcc/feature-requests/332/ 332] 
+|  Compound literals
+|  spth 
+|  
+|  
+|  
+|- 
+|  [https://sourceforge.net/p/sdcc/feature-requests/450/ 450] 
+|  K & R function style
+|  spth 
+|  
+|  
+|  
+|- 
+|  [https://sourceforge.net/p/sdcc/bugs/2545/ 2545] 
+|  signed enum comparisons fail 
+|  spth 
+|  
+|  maarten
+|  DONE
+|- 
+|  [https://sourceforge.net/p/sdcc/bugs/2559/ 2559] 
+|  Wrong operand in left shift by literal
+|  spth 
+|  
+|  
+|  DONE
+|- 
+|  [https://sourceforge.net/p/sdcc/bugs/2539/ 2539] 
+|  expression with bool result assigned to bitfield generates wrong code
+|  spth 
+|  
+|  
+|  DONE
+|- 
+|  [https://sourceforge.net/p/sdcc/bugs/2542/ 2542] 
+|  Cast overwrites lower byte of 16-bit result (andgets wrong upper byte)
+|  spth 
+|  
+|  spth
+|  DONE
+|- 
+|  [https://sourceforge.net/p/sdcc/bugs/2585/ 2585] 
+|  Wrong result in left shift of int by int
+|  spth 
+|  
+|  maarten
+|  DONE
+|}
+
+== Feature List ==
+
+There is always a problem to create a list of new features when a new SDCC release is announced. The following list is an attempt to create such a list "on the fly". Every time a new feature which is visible or interesting for the SDCC users is implemented, it should be added to the following list.
+
+* Changed putchar() prototype from void putchar(char) to int putchar(int) to improve standard-compliance and allow error reporting.
+* Various speed improvements in stm8 backend - Dhrystone score more than doubled, resulting in SDCC achieving the highest Dhrystone scores among STM8 C implementations.
+* Various speed improvements for multiplications resulting in SDCC achieving the highest Coremark scores among STM8 C implementations.
+* Declarations in for loops (ISO C99).
+* 64-bit integers (long long) for the mcs51 backend.
+* Full _Bool support for mcs51 and ds390 backend (now _Bool is fully supported in SDCC regardless of backend).
+* Additional wide character library functions: mbstowcs() and wcstombs(), btowc() and wctob(), wcscmp(), wcslen().
+* Changed PRNG for rand() from LCG to xorshift to improve speed and quality.
+* Support for Small-C calling convention on the callee side (i.e. function definitions with Small-C calling convention).
+* The obsolete macro SDCC (which used to contain the version number encoded as an integer) has been removed (except for mcs51, where it will survive a little bit longer for SiLabs IDE compability).
