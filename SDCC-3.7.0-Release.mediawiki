@@ -252,4 +252,4 @@ There is always a problem to create a list of new features when a new SDCC relea
 * Additional wide character library functions: mbstowcs() and wcstombs(), btowc() and wctob(), wcscmp(), wcslen().
 * Changed PRNG for rand() from LCG to xorshift to improve speed and quality.
 * Support for Small-C calling convention on the callee side (i.e. function definitions with Small-C calling convention).
-* The obsolete macro SDCC (which used to contain the version number encoded as an integer) has been removed (except for mcs51, where it will survive a little bit longer for SiLabs IDE compability).
+* The obsolete macro SDCC (which used to contain the version number encoded as an integer) has finally been removed (except for mcs51, where it will survive a little bit longer for SiLabs IDE compability).
