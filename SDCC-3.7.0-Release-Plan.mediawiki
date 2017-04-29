@@ -58,7 +58,7 @@ The schedule and approximate timings are:
 #Mark the new files as default download for their operating system. '''(2017-05-11)'''
 #Update the NEWS section of sdcc-web/index.php: move previous release to previous.php, move RC news to Past News and add new release to News. '''(2017-05-11)'''
 #The release will be announced on [http://sourceforge.net/news/?group_id=599 SourceForge News], [mailto:sdcc-devel@lists.sourceforge.net sdcc-devel] and [mailto:sdcc-user@lists.sourceforge.net sdcc-user] mailing lists '''(2017-05-11)'''
-#The release will be announced elsewhere (e.g. hardware vendor forums) ''(2017-05-12)'''
+#The release will be announced elsewhere (e.g. hardware vendor forums) '''(2017-05-12)'''
 
 == Tasks ==
 Random set of tasks that someone might want to do:
