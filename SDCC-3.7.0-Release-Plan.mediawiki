@@ -37,7 +37,7 @@ The release needs to at minimum:
 This schedule has no dates attached due to the volunteer nature of the project, however the release manager will try to keep things moving.
 
 The schedule and approximate timings are:
-#Announce intention to do a release '''DONE (2017-04-17)'''
+#Announce intention to do a release '''(DONE 2017-04-17)'''
 #Take feedback and wish list items '''(2017-04-30)'''
 #Change the version number in .version, sdcc.spec, doc/sdccman.lyx, doc/INSTALL.txt and everywhere else it appears '''(2017-04-30)'''
 #Announce a code freeze '''(2017-04-30)'''
