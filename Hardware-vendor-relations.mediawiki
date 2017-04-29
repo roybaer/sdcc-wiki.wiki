@@ -5,7 +5,7 @@
 * Maxim (previously Dallas): Provides Application notes on using SDCC.
 * Texas Instruments: Provides Application notes on using SDCC.
 * Cyrod (previously Ramtron): Used to provide application notes on using SDCC for their microcontrollers before Ramtron's 8051 business was aquired by Cyrod. Does Cyrod still exist? The latest news on their website are from 2010.
-* ST: Provided some evaluation boards for SDCC development.
+* ST: Provided some STM8 evaluation boards for SDCC development.
 * SiLabs: Supports SDCC in their older "SiLabs" IDE , but not yet in the new "Simplicity Studio".
 * Zilog: Recommends SDCC for their Z8051
 * IPextreme (previously Mentor Graphics): Recommends SDCC for their M8051W/M8051EW
