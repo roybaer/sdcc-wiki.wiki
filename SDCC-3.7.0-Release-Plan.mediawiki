@@ -39,7 +39,7 @@ This schedule has no dates attached due to the volunteer nature of the project, 
 The schedule and approximate timings are:
 #Announce intention to do a release '''(DONE 2017-04-17)'''
 #Take feedback and wish list items '''(2017-04-30)'''
-#Change the version number in .version, sdcc.spec, doc/sdccman.lyx, doc/INSTALL.txt and everywhere else it appears '''(2017-04-30)'''
+#Change the version number in .version, sdcc.spec, doc/INSTALL.txt and everywhere else it appears '''(2017-04-30)'''
 #Announce a code freeze '''(2017-04-30)'''
 ##The release candidate RC1 svn tag will be created. ''NOTE: the tag should be created on a complete sdcc trunk: http://svn.code.sf.net/p/sdcc/code/trunk'' '''(2017-05-01)'''
 ##The release manager will make a release candidate RC1 '''(2017-05-01)'''
