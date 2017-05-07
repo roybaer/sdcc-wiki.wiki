@@ -1,5 +1,5 @@
 == Release manager ==
-Philipp Klaus Krause (spth)
+?
 
 == Target platforms ==
 SDCC binaries will be built for the following platforms, called also "official SDCC platforms":
@@ -37,28 +37,28 @@ The release needs to at minimum:
 This schedule has no dates attached due to the volunteer nature of the project, however the release manager will try to keep things moving.
 
 The schedule and approximate timings are:
-#Announce intention to do a release '''(DONE 2017-04-17)'''
-#Take feedback and wish list items '''(2017-04-30)'''
-#Change the version number in .version, sdcc.spec, doc/INSTALL.txt and everywhere else it appears '''(2017-04-30)'''
-#Announce a code freeze '''(2017-04-30)'''
-##The release candidate RC1 svn tag will be created. ''NOTE: the tag should be created on a complete sdcc trunk: http://svn.code.sf.net/p/sdcc/code/trunk'' '''(2017-05-01)'''
-##The release manager will make a release candidate RC1 '''(2017-05-01)'''
-##RC1 deliverables will be released to the staging area so that people can test the installers. '''(2017-05-01)'''
-##Update the NEWS section of sdcc-web/index.php: move previous release to Past News and add RC1 to News. '''(2017-05-01)'''
-##Bugs (packaging, documentation, ...) found in RC1 will be fixed '''(2017-05-06)'''
-##The release candidate RC2 svn tag will be created. ''NOTE: the tag should be created on a complete sdcc trunk: http://svn.code.sf.net/p/sdcc/code/trunk'' '''(2017-05-06)'''
-##The release manager will make a release candidate RC2 '''(2017-05-06)'''
-##RC2 deliverables will be released to the staging area so that people can test the installers. '''(2017-05-06)'''
-##Update the NEWS section of sdcc-web/index.php: add RC2 to News. '''(2017-05-06)'''
-##Bugs (packaging, documentation, ...) found in RC2 will be fixed '''(2017-05-11)'''
-#The release svn tag will be created. ''NOTE: the tag should be created on a complete sdcc trunk: http://svn.code.sf.net/p/sdcc/code/trunk'' '''(2017-05-11)'''
-#The release manager will make the release deliverables. '''(2017-05-11)'''
-#Quick test of the installers '''(2017-05-11)'''
-#Deliverables will be blessed and released '''(2017-05-11)'''
-#Mark the new files as default download for their operating system. '''(2017-05-11)'''
-#Update the NEWS section of sdcc-web/index.php: move previous release to previous.php, move RC news to Past News and add new release to News. '''(2017-05-11)'''
-#The release will be announced on [http://sourceforge.net/news/?group_id=599 SourceForge News], [mailto:sdcc-devel@lists.sourceforge.net sdcc-devel] and [mailto:sdcc-user@lists.sourceforge.net sdcc-user] mailing lists '''(2017-05-11)'''
-#The release will be announced elsewhere (e.g. hardware vendor forums) '''(2017-05-12)'''
+#Announce intention to do a release '''?'''
+#Take feedback and wish list items '''?'''
+#Change the version number in .version, sdcc.spec, doc/INSTALL.txt and everywhere else it appears '''?'''
+#Announce a code freeze '''?'''
+##The release candidate RC1 svn tag will be created. ''NOTE: the tag should be created on a complete sdcc trunk: http://svn.code.sf.net/p/sdcc/code/trunk'' '''?'''
+##The release manager will make a release candidate RC1 '''?'''
+##RC1 deliverables will be released to the staging area so that people can test the installers. '''?'''
+##Update the NEWS section of sdcc-web/index.php: move previous release to Past News and add RC1 to News. '''?'''
+##Bugs (packaging, documentation, ...) found in RC1 will be fixed '''?'''
+##The release candidate RC2 svn tag will be created. ''NOTE: the tag should be created on a complete sdcc trunk: http://svn.code.sf.net/p/sdcc/code/trunk'' '''?'''
+##The release manager will make a release candidate RC2 '''?'''
+##RC2 deliverables will be released to the staging area so that people can test the installers. '''?'''
+##Update the NEWS section of sdcc-web/index.php: add RC2 to News. '''?'''
+##Bugs (packaging, documentation, ...) found in RC2 will be fixed '''?'''
+#The release svn tag will be created. ''NOTE: the tag should be created on a complete sdcc trunk: http://svn.code.sf.net/p/sdcc/code/trunk'' '''?'''
+#The release manager will make the release deliverables. '''?'''
+#Quick test of the installers '''?'''
+#Deliverables will be blessed and released '''?'''
+#Mark the new files as default download for their operating system. '''?'''
+#Update the NEWS section of sdcc-web/index.php: move previous release to previous.php, move RC news to Past News and add new release to News. '''?'''
+#The release will be announced on [http://sourceforge.net/news/?group_id=599 SourceForge News], [mailto:sdcc-devel@lists.sourceforge.net sdcc-devel] and [mailto:sdcc-user@lists.sourceforge.net sdcc-user] mailing lists '''?'''
+#The release will be announced elsewhere (e.g. hardware vendor forums) '''?'''
 
 == Tasks ==
 Random set of tasks that someone might want to do:
