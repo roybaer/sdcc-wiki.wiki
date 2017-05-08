@@ -253,3 +253,7 @@ There is always a problem to create a list of new features when a new SDCC relea
 * Changed PRNG for rand() from LCG to xorshift to improve speed and quality.
 * Support for Small-C calling convention on the callee side (i.e. function definitions with Small-C calling convention).
 * The obsolete macro SDCC (which used to contain the version number encoded as an integer) has finally been removed (except for mcs51, where it will survive a little bit longer for SiLabs IDE compability).
+* New deviced supported by simulator (TLCS-90, and the 517, F380, XC88X mcs51-variants along with dual-dptr and MDU support).
+* Timer, UART (incl interrupt) and I/O support in STM8 simulator.
+* Simulator support for banked memory and bit banding.
+* Various simulator improvements: Conditional breakpoints, breakpoints by function name from SDCC debug output, OMF input, VCD output, simulator interface for simulated program and new operators in expressions.
