@@ -257,3 +257,4 @@ There is always a problem to create a list of new features when a new SDCC relea
 * Timer, UART (incl interrupt) and I/O support in STM8 simulator.
 * Simulator support for banked memory and bit banding.
 * Various simulator improvements: Conditional breakpoints, breakpoints by function name from SDCC debug output, OMF input, VCD output, simulator interface for simulated program and new operators in expressions.
+* Deprecated --nojtbound and the corresponding pragma.
