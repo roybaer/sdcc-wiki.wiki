@@ -259,3 +259,4 @@ There is always a problem to create a list of new features when a new SDCC relea
 * Various simulator improvements: Conditional breakpoints, breakpoints by function name from SDCC debug output, OMF input, VCD output, simulator interface for simulated program and new operators in expressions.
 * Deprecated --nojtbound and the corresponding pragma.
 * Faster register allocator reduces compilation time by about 25% (does not apply to mcs51, ds390 which use a different register allocator).
+* Execution count guessing and use of execution count guesses in stm8 register allocation improve optimization for code speed.
