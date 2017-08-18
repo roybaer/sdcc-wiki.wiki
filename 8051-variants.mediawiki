@@ -1,4 +1,6 @@
-Currently all variants listed below are supported by the mcs51 port. This proposal is about adding variants of the mcs51 backend to better support some additional hardware features present in some mcs51 derivatives.
+== Current situation ==
+
+Currently all mcs51 derivatives listed below are supported by the mcs51 port. This proposal is about adding variants of the mcs51 backend to better support some additional hardware features present in some of these mcs51 derivatives.
 
 == Suggested backends ==
 
