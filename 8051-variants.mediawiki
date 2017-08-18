@@ -1,3 +1,5 @@
+Currently all variants listed below are supported by the mcs51 port. This proposal is about adding variants of the mcs51 backend to better support some additional hardware features present in some mcs51 derivatives.
+
 == Suggested backends ==
 
 Use up to 2 dptr (more has little benefit at high interrupt latency cost)
