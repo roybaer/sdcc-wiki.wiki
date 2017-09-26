@@ -43,6 +43,7 @@ Not yet implemented in sdcc:
 * Structures and unions can not be assigned, passed as function parameters or return values.
 * Intermingled declarations and code (variable declaration no longer restricted to file scope or the start of a compound statement (block)).
 * Compound literals.
+* restrict and static in array parameters.
 
 Not yet implemented in some ports:
 * Functions are not reentrant unless explicitly declared as such or --stack-auto is specified in the mcs51, hc08 and s08 ports.
