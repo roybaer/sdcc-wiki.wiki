@@ -262,3 +262,4 @@ There is always a problem to create a list of new features when a new SDCC relea
 * Execution count guessing and use of execution count guesses in stm8 register allocation improve optimization for code speed.
 * Changed getchar() prototype from char getchar(void) to int getchar(void) to improve standard-compliance and allow error reporting.
 * Type qualifiers in array parameters (ISO C99).
+* static in array parameters (ISO C99).
