@@ -237,14 +237,14 @@ If you think there is a functionality that should be included or a bug that need
 |  
 |  maarten
 |  DONE
-- 
+|- 
 |  [https://sourceforge.net/p/sdcc/bugs/2657/ 2657] 
 |  Invalid asm generated
 |  spth 
 |  
 |  
 |  
-- 
+|- 
 |  [https://sourceforge.net/p/sdcc/bugs/2660/ 2660] 
 |  ointer type incompatible with itself
 |  spth 
