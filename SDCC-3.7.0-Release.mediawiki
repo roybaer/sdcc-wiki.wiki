@@ -246,7 +246,7 @@ If you think there is a functionality that should be included or a bug that need
 |  
 |- 
 |  [https://sourceforge.net/p/sdcc/bugs/2660/ 2660] 
-|  ointer type incompatible with itself
+|  pointer type incompatible with itself
 |  spth 
 |  
 |  
