@@ -258,6 +258,20 @@ If you think there is a functionality that should be included or a bug that need
 |  
 |  
 |  
+|- 
+|  [https://sourceforge.net/p/sdcc/bugs/2609/ 2609] 
+|  No doc snapshots since July 2016
+|  spth 
+|  
+|  
+|  
+|- 
+|  [https://sourceforge.net/p/sdcc/bugs/1955/ 1995] 
+|  Z80 very long compile even with low --max-allocs-per-node
+|  spth 
+|  
+|  spth
+|  
 |}
 
 == Feature List ==
