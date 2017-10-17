@@ -272,6 +272,13 @@ If you think there is a functionality that should be included or a bug that need
 |  
 |  spth
 |  
+|- 
+|  [https://sourceforge.net/p/sdcc/feature-requests/539/ 539] 
+|  Make debugging with gdb work well for stm8
+|  spth 
+|  
+|  spth
+|  
 |}
 
 == Feature List ==
