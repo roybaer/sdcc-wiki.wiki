@@ -205,11 +205,13 @@ A history of code size in sdcc and a comparison to other compilers.
 ! CROSS-C 2.18.01 
 ! sdcc 3.1.5 !#7830¹ 
 ! sdcc-lospre !#8032¹²
+! sdcc 3.6.9 #10107¹
 |- 
 |  cvu_vinb.c 
 |  fails / 30 
 |  24 
 |  '''10''' 
+|  '''10'''
 |  '''10'''
 |- 
 |  galois_lfsr.c 
@@ -217,84 +219,98 @@ A history of code size in sdcc and a comparison to other compilers.
 |  33 
 |  27 
 |  '''18'''
+|  '''18'''
 |- 
 |  get_tile.c 
 |  fails / 225 
 |  fails / 161 
-|  '''101''' 
-|  '''101'''
+|  101'
+|  101
+|  '''94'''
 |- 
 |  huffman_iterative.c 
 |  fails 
 |  214 
 |  209 
 |  '''193'''
+|  197
 |- 
 |  huffman_recursive.c 
 |  fails 
 |  371 
 |  219 
-|  '''209'''
+|  209
+|  '''194'''
 |- 
 |  init_loop.c 
 |  fails / 109 
 |  55 
 |  '''26''' 
 |  '''26'''
+|  '''26'''
 |- 
 |  insertion_sort.c 
 |  273 
 |  146 
 |  143 
-|  '''139'''
+|  139
+|  '''127'''
 |- 
 |  memcpy_compression.c 
 |  fails 
 |  68 
 |  '''67''' 
 |  '''67'''
+|  68 
 |- 
 |  memtovmemcpy.c 
 |  103 
 |  68 
 |  '''53''' 
 |  '''53'''
+|  '''53'''
 |- 
 |  play_music.c 
 |  585 
 |  579 
 |  494 
-|  '''472'''
+|  472
+|  '''442'''
 |- 
 |  sdcc_mullong.c 
 |  374 
 |  '''252''' 
 |  414 
 |  371
+|  366
 |- 
 |  set_screen_mode.c 
 |  fails / 110 
 |  66 
 |  '''49''' 
 |  50
+|  50
 |- 
 |  set_sprite_x.c 
 |  148 
 |  98 
 |  97 
-|  '''87'''
+|  87
+|  '''82'''
 |- 
 |  z88dk-mktime.c 
 |  fails 
 |  '''429''' 
 |  507 
 |  503
+|  443
 |- 
 |  total 
 |  fails 
 |  fails / 2564 
 |  2416 
-|  '''2299'''
+|  2299
+|  '''2170'''
 |}
 
 
