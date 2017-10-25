@@ -307,3 +307,4 @@ There is always a problem to create a list of new features when a new SDCC relea
 * static in array parameters (ISO C99).
 * Improved support for DWARFv2 debug info in ELF output (stm8, hc08, s08).
 * Various improvements in z80/z180/gbz80/tlcs90/r2k/r3ka code generation, in particular for mixed 16-/32-bit code.
+* __z88dk_fastcall function pointers
