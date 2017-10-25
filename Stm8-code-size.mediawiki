@@ -9,10 +9,12 @@ A history of code size in sdcc and a comparison to other compilers.
 ! IAR C²
 ! sdcc 3.4.0³
 ! sdcc 3.6.0³
+! sdcc 3.6.9 #10107³
 |- 
 |  cvu_vinb.c 
 |  '''6'''
 |  '''6'''
+|  10
 |  10
 |  10
 |- 
@@ -21,10 +23,12 @@ A history of code size in sdcc and a comparison to other compilers.
 |  15
 |  '''12'''
 |  '''12'''
+|  '''12'''
 |- 
 |  get_tile.c 
 |  89
 |  87
+|  '''82'''
 |  '''82'''
 |  '''82'''
 |- 
@@ -33,16 +37,19 @@ A history of code size in sdcc and a comparison to other compilers.
 |  171
 |  162
 |  138
+|  142
 |- 
 |  huffman_recursive.c 
 |  '''140'''
 |  168
 |  174
 |  178
+|  171
 |- 
 |  init_loop.c 
 |  '''24'''
 |  31
+|  27
 |  27
 |  27
 |- 
@@ -51,11 +58,13 @@ A history of code size in sdcc and a comparison to other compilers.
 |  111
 |  137
 |  126
+|  122
 |- 
 |  memcpy_compression.c 
 |  '''43'''
 |  54
 |  56
+|  57
 |  57
 |- 
 |  memtovmemcpy.c 
@@ -63,23 +72,27 @@ A history of code size in sdcc and a comparison to other compilers.
 |  55
 |  51
 |  50
+|  50
 |- 
 |  play_music.c 
 |  354
 |  '''290'''
 |  352
 |  347
+|  328
 |- 
 |  sdcc_mullong.c 
 |  '''127'''
 |  179
 |  352
 |  298
+|  287
 |- 
 |  set_screen_mode.c 
 |  49
 |  49
 |  61
+|  '''47'''
 |  '''47'''
 |- 
 |  set_sprite_x.c 
@@ -87,18 +100,21 @@ A history of code size in sdcc and a comparison to other compilers.
 |  65
 |  57
 |  63
+|  58
 |- 
 |  z88dk-mktime.c 
 |  221
 |  '''209'''
 |  347
 |  335
+|  317
 |- 
 |  total 
 |  '''1393'''
 |  1490
 |  1880
 |  1770
+|  1710
 |}
 
 
