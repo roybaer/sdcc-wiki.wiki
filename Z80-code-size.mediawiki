@@ -2,6 +2,8 @@
 
 A history of code size in sdcc and a comparison to other compilers.
 
+Note: these benchmarks are not representative. A long time ago, the files were originally chosen as examples of source for which SDCC generates particularly bad code for the Z80; the purpose of the table is mostly to see the progress of SDCC.
+
 == Z80 Code size comparison (bytes): ==
 {| border=1 class="simple"
 ! File 
