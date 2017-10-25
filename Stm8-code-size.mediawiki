@@ -3,6 +3,9 @@ Note: There is [http://www.colecovision.eu/stm8/compilers.shtml another comparis
 A history of code size in sdcc and a comparison to other compilers.
 
 == STM8 code size comparison (bytes): ==
+
+Note: these benchmarks are not representative. The files were originally chosen as examples of source for which SDCC generates particularly bad code compared to other compilers (that was quite a while ago, before SDCC even had a stm8 backend); the purpose of the table is mostly to see the progress of SDCC.
+
 {| border=1 class="simple"
 ! File 
 ! Cosmic C¹
