@@ -1,0 +1,59 @@
+This is just a placeholder to list a few items, that seem too much work to address before the 3.7.0 release, but that should be added to the list of tasks for the 3.8.0 release.
+
+{| border=1 class="simple"
+! '''Request ID''' 
+! '''Summary''' 
+! '''Proposed by''' 
+! '''Time''' 
+! '''Developer''' 
+! '''Status''' 
+|- 
+|  [https://sourceforge.net/p/sdcc/bugs/2673/ 2673] 
+|  volatile handling bug in lospre 
+|  spth 
+|  
+|  
+|  DONE
+|- 
+|  [https://sourceforge.net/p/sdcc/bugs/2665/ 2665] 
+|  sign of char in builtin functions
+|  spth 
+|  
+|  
+|  
+|- 
+|  [https://sourceforge.net/p/sdcc/feature-requests/540/ 540] 
+|  Optimize signed % 2^n 
+|  spth 
+|  
+|  
+|  
+|- 
+|  [https://sourceforge.net/p/sdcc/feature-requests/536/ 536] 
+|  Optimize out once-used address for stm8
+|  spth 
+|  
+|  
+|  
+|- 
+|  [https://sourceforge.net/p/sdcc/feature-requests/531/ 531] 
+|  Algebraic optimization on masked xor
+|  spth 
+|  
+|  
+|  
+|- 
+|  [https://sourceforge.net/p/sdcc/feature-requests/530/ 530] 
+|  Narrowing loop counters
+|  spth 
+|  
+|  
+|  
+|- 
+|  [https://sourceforge.net/p/sdcc/feature-requests/253/ 253] 
+|  Register parameter passing
+|  spth 
+|  
+|  
+|  
+|}
