@@ -56,4 +56,11 @@ This is just a placeholder to list a few items, that seem too much work to addre
 |  
 |  
 |  
+|- 
+|  [https://sourceforge.net/p/sdcc/feature-requests/2638/ 2638] 
+|  SDCC hangs
+|  spth 
+|  
+|  
+|  
 |}
