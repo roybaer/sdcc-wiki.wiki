@@ -90,24 +90,6 @@ Current:
 |  1.47.0 
 |  0.8.6 
 |- 
-|  openbsd-i386
-|  Dave McGuire 
-|  i386 OpenBSD 4.6 
-|  i386_unknown_openbsd 
-|  gcc (GCC) 3.3.5 (propolice) 
-|  NA 
-|  
-|   
-|- 
-|  solaris-x86 
-|  Dave McGuire
-|  i386 SunOS 5.10 
-|  i386_sun_solaris 
-|  gcc (GCC) 4.6.0 
-|  NA 
-|  1.49.0 
-|  0.8.6 
-|- 
 |  dev 
 |  Dave McGuire
 |  sparc SunOS 5.10 
@@ -148,7 +130,7 @@ Offline:
 ! '''boost version version.hpp''' 
 ! '''stx-btree version''' 
 |- 
-|  derna (offline) 
+|  derna
 |  Roelof 't Hooft
 |  i386 GNU/Linux 2.6 (Debian) 
 |  i386&minus;unknown&minus;linux2.5,<br>i586&minus;mingw32msvc,<br>i586&minus;mingw32msvc&minus;setup 
@@ -157,7 +139,7 @@ Offline:
 |  1.55.0,<br>1.50.0 
 |  0.8.6 
 |- 
-|  macspot (offline)
+|  macspot
 |  Brian Witt
 |  i386 Mac OS X 10.4.11 (Darwin Kernel Version 8.11.1) 
 |  i386_universal&minus;apple&minus;macosx 
@@ -165,6 +147,24 @@ Offline:
 |  NA 
 |  1.47.0 
 |  0.8.6 
+|- 
+|  solaris-x86 
+|  Dave McGuire
+|  i386 SunOS 5.10 
+|  i386_sun_solaris 
+|  gcc (GCC) 4.6.0 
+|  NA 
+|  1.49.0 
+|  0.8.6 
+|- 
+|  openbsd-i386
+|  Dave McGuire 
+|  i386 OpenBSD 4.6 
+|  i386_unknown_openbsd 
+|  gcc (GCC) 3.3.5 (propolice) 
+|  NA 
+|  
+|   
 |}
 
 = How to get the Mac OS X version number from the command line =
