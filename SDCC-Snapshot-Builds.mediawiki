@@ -21,7 +21,8 @@ Current:
 |-
 |  cf-x86 
 |  Erik Petrich 
-|  AMD64 GNU/Linux 3.6 (Fedora 17 on AMD64 Sempron) 
+|  AMD64 (Sempron) 
+|  GNU/Linux 3.6 (Fedora 17) 
 |  amd64&minus;unknown&minus;linux2.5,<br>x86_64&minus;w64&minus;mingw32,<br>x86_64&minus;w64&minus;mingw32&minus;setup,<br>sdcc&minus;extra&minus;src,<br>sdcc&minus;src,<br>docs 
 |  gcc (GCC) 4.7.2 20120921 (Red Hat 4.7.2-2),<br>x86_64&minus;w64&minus;mingw32&minus;gcc (GCC) 4.5.4 20110822 (prerelease) 
 |  2.15-57 
@@ -114,6 +115,7 @@ Offline:
 {| border=1 class="simple"
 ! '''Host name''' 
 ! '''Owner'''
+! '''Architecture''' 
 ! '''Operating System''' 
 ! '''SDCC packages''' 
 ! '''gcc --version''' 
@@ -123,7 +125,8 @@ Offline:
 |- 
 |  derna
 |  Roelof 't Hooft
-|  i386 GNU/Linux 2.6 (Debian) 
+|  i386
+|  GNU/Linux 2.6 (Debian) 
 |  i386&minus;unknown&minus;linux2.5,<br>i586&minus;mingw32msvc,<br>i586&minus;mingw32msvc&minus;setup 
 |  gcc (GCC) 4.9.2,<br>i586&minus;mingw32msvc&minus;gcc (GCC) 4.7.0 
 |  2.19-18 
@@ -132,7 +135,8 @@ Offline:
 |- 
 |  macspot
 |  Brian Witt
-|  i386 Mac OS X 10.4.11 (Darwin Kernel Version 8.11.1) 
+|  i386
+|  Mac OS X 10.4.11 (Darwin Kernel Version 8.11.1) 
 |  i386_universal&minus;apple&minus;macosx 
 |  i686-apple-darwin8-gcc-4.0.1 (GCC) 4.0.1 (Apple Computer, Inc. build 5370), Xcode 2.5 
 |  NA 
@@ -141,7 +145,8 @@ Offline:
 |- 
 |  solaris-x86 
 |  Dave McGuire
-|  i386 SunOS 5.10 
+|  i386
+|  SunOS 5.10 
 |  i386_sun_solaris 
 |  gcc (GCC) 4.6.0 
 |  NA 
@@ -150,7 +155,8 @@ Offline:
 |- 
 |  openbsd-i386
 |  Dave McGuire 
-|  i386 OpenBSD 4.6 
+|  i386
+|  OpenBSD 4.6 
 |  i386_unknown_openbsd 
 |  gcc (GCC) 3.3.5 (propolice) 
 |  NA 
