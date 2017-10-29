@@ -226,7 +226,7 @@ Note: these benchmarks are not representative. A long time ago, the files were o
 |  get_tile.c 
 |  fails / 225 
 |  fails / 161 
-|  101'
+|  101
 |  101
 |  '''94'''
 |- 
