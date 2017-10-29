@@ -6,6 +6,8 @@ Only few SDCC developers know the host names, IP address and ports of the build 
 
 = SDCC Snapshot Build machines =
 
+Current:
+
 {| border=1 class="simple"
 ! '''Host name''' 
 ! '''Owner'''
@@ -131,6 +133,37 @@ Only few SDCC developers know the host names, IP address and ports of the build 
 |  gcc version 4.6.3 (Debian 4.6.3-14) 
 |  2.13
 |  1.49.0 
+|  0.8.6 
+|}
+
+Offline:
+
+{| border=1 class="simple"
+! '''Host name''' 
+! '''Owner'''
+! '''Operating System''' 
+! '''SDCC packages''' 
+! '''gcc --version''' 
+! '''libc version rpm -q glibc''' or<br>'''aptitude show libc6''' 
+! '''boost version version.hpp''' 
+! '''stx-btree version''' 
+|- 
+|  derna (offline) 
+|  Roelof 't Hooft
+|  i386 GNU/Linux 2.6 (Debian) 
+|  i386&minus;unknown&minus;linux2.5,<br>i586&minus;mingw32msvc,<br>i586&minus;mingw32msvc&minus;setup 
+|  gcc (GCC) 4.9.2,<br>i586&minus;mingw32msvc&minus;gcc (GCC) 4.7.0 
+|  2.19-18 
+|  1.55.0,<br>1.50.0 
+|  0.8.6 
+|- 
+|  macspot (offline)
+|  Brian Witt
+|  i386 Mac OS X 10.4.11 (Darwin Kernel Version 8.11.1) 
+|  i386_universal&minus;apple&minus;macosx 
+|  i686-apple-darwin8-gcc-4.0.1 (GCC) 4.0.1 (Apple Computer, Inc. build 5370), Xcode 2.5 
+|  NA 
+|  1.47.0 
 |  0.8.6 
 |}
 
