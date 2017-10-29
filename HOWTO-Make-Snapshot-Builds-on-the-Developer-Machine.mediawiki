@@ -53,3 +53,10 @@ And where are the built packages? You'll find them in ~/build/htdocs/snapshots/<
 If you have additional questions / comments / improvements about the topic, please send a mail to sdcc-devel mailing list <sdcc-devel AT lists.sourceforge.net>.
 
 [https://sourceforge.net/users/borutr/ Borut]
+
+Additional packages can be build.
+
+Documentation:
+<pre>
+~/build/sdcc-build-bootstrap.sh build-doc-archive
+</pre>
