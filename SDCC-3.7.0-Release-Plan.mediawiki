@@ -31,8 +31,7 @@ The final deliverables will be:
 * Have an updated README
 * Shall compile without errors on at least GNU/Linux (amd64), GNU/Linux (x86), macOS (amd64) and Windows (amd64).
 * Should compile without errors on at least macOS (ppc), Windows (x86), NetBSD (x86) and Solaris (sparc).
-* Pass regression tests on all "Mature" targets (mcs51, ds390, z80, z180, r2k, r3ka, gbz80, hc08, s08 and stm8) on Linux, Windows, Mac OS X, NetBSD and Solaris.
-* Pass regression tests on tlcs90 on Linux.
+* Pass regression tests on all "Mature" targets (mcs51, ds390, z80, z180, r2k, r3ka, tlcs90, gbz80, hc08, s08 and stm8) on Linux, Windows, Mac OS X, NetBSD and Solaris.
 
 == Schedule ==
 This schedule has no dates attached due to the volunteer nature of the project, however the release manager will try to keep things moving.
