@@ -279,6 +279,13 @@ If you think there is a functionality that should be included or a bug that need
 |  
 |  spth
 |  
+|- 
+|  [https://sourceforge.net/p/sdcc/bugs/2680/ 2680] 
+|  Possible GPL violation: Binary snapshots only
+|  spth 
+|  
+|  
+|  
 |}
 
 == Feature List ==
