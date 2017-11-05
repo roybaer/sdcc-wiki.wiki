@@ -3,10 +3,10 @@
 
 == Target platforms ==
 SDCC binaries will be built for the following platforms, called also "official SDCC platforms":
-*Microsoft Windows 2000 and above (win32) 32bit x86
-*Microsoft Windows Vista and above (win64) 64bit
-*glibc based Linux (linux) 32bit x86
-*Mac OS X (darwin) 32bit ppc and i386 universal binaries
+*Microsoft Windows 2000 and above (win32) x86
+*Microsoft Windows Vista and above (win64) amd64
+*glibc based Linux (linux) x86
+*macOS (darwin) amd64
 
 gcc and command line tools will be used to build ports on all platforms. Windows ports will be cross-compiled on Linux host.
 
