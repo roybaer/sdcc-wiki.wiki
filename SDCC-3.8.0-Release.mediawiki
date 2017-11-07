@@ -19,7 +19,7 @@
 |}
 
 
-'''See the [[SDCC 3.7.0 Release Plan]].'''
+'''See the [[SDCC 3.8.0 Release Plan]].'''
 
 == Tasks ==
 
