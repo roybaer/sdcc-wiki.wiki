@@ -324,3 +324,4 @@ There is always a problem to create a list of new features when a new SDCC relea
 * __z88dk_fastcall function pointer support for --reserve-regs-iy.
 * --data-seg to specify the segment for non-initialized data in the z80, z180, gbz80, tlcs90, r2k and r3ka backends.
 * New methods to obtain tree-decompositions of control-flow graphs improve compilation time / code-quality trade-off.
+* tlcs90 is now a fully supported backend, no longer of work in progress.
