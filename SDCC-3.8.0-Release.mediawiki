@@ -104,6 +104,13 @@ After the 3.7.0 release, all items from the 3.7.0 list not marked DONE should be
 |  
 |  
 |  
+|- 
+|  [https://sourceforge.net/p/sdcc/feature-requests/550/ 550] 
+|  Migrate from Python 2 to Python 3
+|  spth 
+|  
+|  
+|  
 |}
 
 == Feature List ==
