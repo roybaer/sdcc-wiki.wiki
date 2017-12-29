@@ -1,8 +1,12 @@
-== Installing SDCC ==
+== Installing SDCC on OpenBSD 6.2 ==
+
+SDCC 3.6.0 packages are available for OpenBSD 6.2. I have not yet found a way to compile a newer SDCC on OpenBSD 6.2. If you find a way, please report instructions on the sdcc-user mailing list.
+
+== Installing SDCC on OpenBSD 6.0 ==
 
 As of OpenBSD 6.0 (released 2016), SDCC 2.8.0 (released 2008) is included in the OpenBSD packages.
 
-To use current SDCC on OpenBSD it will have to be built from source:
+To use a more current SDCC, such as 3.6.0 on OpenBSD it will have to be built from source:
 
 * Get the source of the desired SDCC version, e.g. download and unpack a release tarball or checkout from svn.
 * Configure via
