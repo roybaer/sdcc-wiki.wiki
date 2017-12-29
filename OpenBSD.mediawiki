@@ -1,8 +1,8 @@
 == Installing SDCC on OpenBSD 6.2 ==
 
-As of OpenBSD 6.0 (released 2017), SDCC 2.8.0 (released 2016) is included in the OpenBSD packages. 
+As of OpenBSD 6.2 (released 2017), SDCC 3.6.0 (released 2016) is included in the OpenBSD packages. 
 
-Compiling newer SDCC on OpenBSD seems problematic: https://sourceforge.net/p/sdcc/bugs/2699/
+Compiling newer SDCC on OpenBSD 6.2 seems problematic: https://sourceforge.net/p/sdcc/bugs/2699/
 
 == Installing SDCC on OpenBSD 6.0 ==
 
