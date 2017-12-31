@@ -118,6 +118,13 @@ After the 3.7.0 release, all items from the 3.7.0 list not marked DONE should be
 |  
 |  
 | 
+|- 
+|  [https://sourceforge.net/p/sdcc/feature-requests/552/ 552] 
+|  Merge newer upstream binutils into our fork
+|  spth 
+|  
+|  
+| 
 |}
 
 == Feature List ==
