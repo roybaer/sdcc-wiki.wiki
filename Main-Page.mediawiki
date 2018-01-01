@@ -21,6 +21,7 @@ This Wiki has been set up to track
 *[[SDCC_tutorial| Sdcc Tutorial]]
 *[[z80_port| z80/z180/r2k/r3ka/gbz80 port]]
 *[[OpenBSD | SDCC on OpenBSD]]
+*[[IDE integration]]
 
 == TODO Lists ==
 *[[Borut's TODO list]]
