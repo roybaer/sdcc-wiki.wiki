@@ -1,4 +1,6 @@
-Some hardware vendors have created IDE bundles including SDCC to support their hardware. See [[Hardware vendor relations]] for details.
+Some hardware vendors have created IDE bundles including SDCC forks to support their hardware. See [[Hardware vendor relations]] for details.
+
+There also is the Penguino IDE bundle targeting the PIC, which comes with SDCC.
 
 IDEs with SDCC support are:
 
