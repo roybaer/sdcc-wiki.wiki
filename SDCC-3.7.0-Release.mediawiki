@@ -303,7 +303,7 @@ There is always a problem to create a list of new features when a new SDCC relea
 * Various speed improvements in stm8 backend - Dhrystone score more than doubled, resulting in SDCC achieving the highest Dhrystone scores among STM8 C implementations.
 * Various speed improvements for multiplications resulting in SDCC achieving the highest Coremark scores among STM8 C implementations.
 * Declarations in for loops (ISO C99).
-* 64-bit integers (long long) for the mcs51 backend.
+* 64-bit integers (long long) for the mcs51 and ds390 backends (now long long is fully supported in SDCC except for the pic14 and pic16 backends).
 * Full _Bool support for mcs51 and ds390 backend (now _Bool is fully supported in SDCC regardless of backend).
 * Additional wide character library functions: mbstowcs() and wcstombs(), btowc() and wctob(), wcscmp(), wcslen().
 * Changed PRNG for rand() from LCG to xorshift to improve speed and quality.
