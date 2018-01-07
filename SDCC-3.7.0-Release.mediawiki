@@ -172,7 +172,7 @@ If you think there is a functionality that should be included or a bug that need
 |  wrong code generated for a function call inside nested loops
 |  spth 
 |  
-|  
+|  epetrich
 |  DONE
 |- 
 |  [https://sourceforge.net/p/sdcc/feature-requests/451/ 451] 
@@ -242,7 +242,7 @@ If you think there is a functionality that should be included or a bug that need
 |  Invalid asm generated
 |  spth 
 |  
-|  
+|  benshi
 |  DONE
 |- 
 |  [https://sourceforge.net/p/sdcc/bugs/2643/ 2643] 
