@@ -291,8 +291,8 @@ If you think there is a functionality that should be included or a bug that need
 |  huge mcs51 memory model not working on 32-bit Windows
 |  spth 
 |  
-|  
-|  
+|  maarten
+|  DONE
 |}
 
 == Feature List ==
