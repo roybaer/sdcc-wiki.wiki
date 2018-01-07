@@ -214,14 +214,14 @@ If you think there is a functionality that should be included or a bug that need
 |  Wrong operand in left shift by literal
 |  spth 
 |  
-|  
+|  epetrich
 |  DONE
 |- 
 |  [https://sourceforge.net/p/sdcc/bugs/2539/ 2539] 
 |  expression with bool result assigned to bitfield generates wrong code
 |  spth 
 |  
-|  
+|  spth
 |  DONE
 |- 
 |  [https://sourceforge.net/p/sdcc/bugs/2542/ 2542] 
