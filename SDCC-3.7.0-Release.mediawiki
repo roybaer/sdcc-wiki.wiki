@@ -249,8 +249,8 @@ If you think there is a functionality that should be included or a bug that need
 |  Initialization of anonymous union inside struct broken
 |  spth 
 |  
-|  
-|  
+|  spth
+|  DONE
 |- 
 |  [https://sourceforge.net/p/sdcc/bugs/2560/ 2560] 
 |  _Bool addition issues in ds390 
