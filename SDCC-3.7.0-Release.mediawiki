@@ -74,7 +74,7 @@ If you think there is a functionality that should be included or a bug that need
 |  mcs51/ds390 bool fails when bit type is not allowed 
 |  spth 
 |  
-|  
+|  epetrich
 |  DONE
 |- 
 |  [https://sourceforge.net/tracker/?func=detail&aid=1710546&group_id=599&atid=350599 1710546] 
@@ -116,7 +116,7 @@ If you think there is a functionality that should be included or a bug that need
 |  gcc-torture-execute-20010224-1 fails for z80-related 
 |  spth 
 |  
-|  
+|  epetrich
 |  DONE
 |- 
 |  [https://sourceforge.net/tracker/?func=detail&aid=3289630&group_id=599&atid=350599 3289630] 
