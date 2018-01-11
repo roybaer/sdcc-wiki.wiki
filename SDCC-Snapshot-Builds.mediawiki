@@ -24,7 +24,7 @@ Current:
 |  AMD64 (Sempron) 
 |  GNU/Linux 3.6 (Fedora 17) 
 |  amd64&minus;unknown&minus;linux2.5,<br>x86_64&minus;w64&minus;mingw32,<br>x86_64&minus;w64&minus;mingw32&minus;setup,<br>sdcc&minus;extra&minus;src,<br>sdcc&minus;src,<br>docs 
-|  gcc (GCC) 4.7.2 20120921 (Red Hat 4.7.2-2),<br>x86_64&minus;w64&minus;mingw32&minus;gcc (GCC) 4.5.4 20110822 (prerelease) 
+|  gcc (GCC) 4.7.2 20120921 (Red Hat 4.7.2-2),<br>x86_64&minus;w64&minus;mingw32&minus;gcc (GCC) 4.9.0 20131228 (experimental) 
 |  2.15-57 
 |  1.47.0 
 |  0.8.6 
