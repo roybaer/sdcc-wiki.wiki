@@ -125,6 +125,20 @@ After the 3.7.0 release, all items from the 3.7.0 list not marked DONE should be
 |  
 |  
 | 
+|- 
+|  [https://sourceforge.net/p/sdcc/bugs/2700/ 2700] 
+|  Debug info for local variables that live in multiple iTemps
+|  spth 
+|  
+|  
+| 
+|- 
+|  [https://sourceforge.net/p/sdcc/bugs/2701/ 2701] 
+|  dwarf debugging: local variables has wrong scope
+|  spth 
+|  
+|  
+| 
 |}
 
 == Feature List ==
