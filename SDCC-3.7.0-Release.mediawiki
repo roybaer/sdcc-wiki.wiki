@@ -325,3 +325,4 @@ There is always a problem to create a list of new features when a new SDCC relea
 * tlcs90 is now a fully supported backend, no longer work in progress.
 * --data-seg to specify the segment for non-initialized data in the z80, z180, gbz80, tlcs90, r2k and r3ka backends.
 * New methods to obtain tree-decompositions of control-flow graphs improve compilation time / code-quality trade-off.
+* Additional general utility function: qsort().
