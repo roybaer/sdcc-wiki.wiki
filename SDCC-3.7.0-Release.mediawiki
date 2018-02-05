@@ -298,8 +298,8 @@ If you think there is a functionality that should be included or a bug that need
 |  collision with binutils /​usr/​share/​info/​bfd.info.bz2
 |  spth 
 |  
-|  
-|  
+|  spth
+|  DONE
 |}
 
 == Feature List ==
