@@ -13,8 +13,8 @@ gcc and command line tools will be used to build ports on all platforms. Windows
 == Processor targets ==
 Some targets are not ready or are no longer maintained. Any mature targets must be included and must pass the regression tests. Any others may be disabled in the binary to meet the acceptance criteria.
 
-*Mature, on-going maintenance: mcs51, ds390, z80, z180, r2k, r3ka, gbz80, hc08, s08 and stm8.
-*Preliminary, in development: pic14, pic16 and tlcs90.
+*Mature, on-going maintenance: mcs51, ds390, z80, z180, r2k, r3ka, gbz80, tlcs90, hc08, s08 and stm8.
+*Preliminary, in development: pic14 and pic16.
 *Unknown status: TININative, ds400.
 *No longer maintained: avr.
 
