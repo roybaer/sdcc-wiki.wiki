@@ -32,7 +32,7 @@ The schedule and approximate timings are:
 #Take feedback and wish list items '''DONE 2018-02-05'''
 #Change the version number in .version, sdcc.spec, doc/INSTALL.txt and everywhere else it appears '''DONE 2018-02-07'''
 #Announce a code freeze '''DONE 2018-02-07'''
-##The release candidate RC1 svn tag will be created. ''NOTE: the tag should be created on a complete sdcc trunk: http://svn.code.sf.net/p/sdcc/code/trunk'' '''2018-02-11'''
+##The release candidate RC1 svn tag will be created. ''NOTE: the tag should be created on a complete sdcc trunk: http://svn.code.sf.net/p/sdcc/code/trunk'' '''DONE 2018-02-11'''
 ##The release manager will make a release candidate RC1 '''2018-02-11'''
 ##RC1 deliverables will be released to the staging area so that people can test the installers. '''2018-02-11'''
 ##Update the NEWS section of sdcc-web/index.php: move previous release to Past News and add RC1 to News. '''2018-02-11'''
